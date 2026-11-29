@@ -50,7 +50,14 @@ await withLock(async()=>{
   .filter(item=>item.kind==='source_repost'&&approvedSource(item.source_post_url)&&!item.instagram_media_id&&!item.threads_media_id)
   .sort((a,b)=>{
    const rank=x=>x.status==='partial'?0:x.status==='ready'?1:x.status==='discovered'?2:3;
-   return rank(a)-rank(b)||Date.parse(a.discovered_at||0)-Date.parse(b.discovered_at||0);
+   const rankDelta=rank(a)-rank(b);
+   if(rankDelta)return rankDelta;
+   // Resume active delivery in FIFO order, but work the review backlog from
+   // newest to oldest.  When the queue is empty, newly collected clips are
+   // the best recovery candidates; putting them behind a large historical
+   // review backlog can otherwise starve publishing for hundreds of cycles.
+   if(rank(a)<3)return Date.parse(a.discovered_at||0)-Date.parse(b.discovered_at||0);
+   return Date.parse(b.updated_at||b.discovered_at||0)-Date.parse(a.updated_at||a.discovered_at||0);
   })
   .slice(0,6));
  for(const item of metadataBatch){
