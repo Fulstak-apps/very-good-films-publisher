@@ -242251,7 +242251,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-26T21:09:06.622Z",
       "key": "aa01d1a562d00279ed4ec4fb49eac21f965b685c50a02c1ce789da08c42aa0a0",
-      "metadata_retry_at": "2026-11-30T02:18:46.945Z"
+      "metadata_retry_at": "2026-11-30T02:22:35.040Z"
     },
     {
       "kind": "source_repost",
@@ -242301,7 +242301,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-27T14:25:35.218Z",
       "key": "8259a99a67339f04a971762c2e056cd8925c948af209f7b18b241b94609eee7c",
-      "metadata_retry_at": "2026-11-30T02:18:46.205Z"
+      "metadata_retry_at": "2026-11-30T02:22:34.579Z"
     },
     {
       "kind": "source_repost",
@@ -242457,7 +242457,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-27T21:04:55.745Z",
       "key": "d18ca635bf8ea2d4332da05a3a8d14aba922908239d4ab29851d1a241fad77d2",
-      "metadata_retry_at": "2026-11-30T02:18:45.650Z"
+      "metadata_retry_at": "2026-11-30T02:22:34.211Z"
     },
     {
       "kind": "source_repost",
@@ -242508,7 +242508,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-28T17:21:24.338Z",
       "key": "15445bda725d9b3bf43dc1e8ef46ca766e1573f7c94a34b1470dfb0ca5fa7f16",
-      "metadata_retry_at": "2026-11-30T02:18:45.200Z"
+      "metadata_retry_at": "2026-11-30T02:22:33.822Z"
     },
     {
       "kind": "source_repost",
@@ -242531,8 +242531,32 @@
         "source_year": 2016,
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "Fences (2016)"
+        "identity_verified": true,
+        "title_hint_verified": "Fences (2016)",
+        "title": "Fences",
+        "type": "movie",
+        "director": "Denzel Washington",
+        "cast": [
+          "Viola Davis",
+          "Stephen McKinley Henderson"
+        ],
+        "synopsis": "Fences is a 2016 American period drama film directed and co-produced by Denzel Washington from a screenplay by August Wilson, based on his 1985 play. It stars Washington, Viola Davis, Stephen McKinley Henderson, Jovan Adepo, Russell Hornsby, Mykelti Williamson, and Saniyya Sidney. It follows a working-class African-American father who tries to raise his family in the 1950s, while coming to terms with the events of his life. The film was theatrically released in the United States on December 16, 2016, by Paramount Pictures. It grossed over $64.4 million worldwide against a $24 million budget. It received widespread critical acclaim, with particular praise for Davis' performance, Wilson's scre",
+        "metadata_source": "https://en.wikipedia.org/wiki/Fences_(film)",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Fences",
+          "source_year": 2016,
+          "catalog_title": "Fences",
+          "catalog_year": 2016,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261128/42f925ca9054d1a3c06d9b90514dfdfd89bdec89d6184c6f43cf88cd97f6e94e.mp4?download=1",
       "asset_sha256": "42f925ca9054d1a3c06d9b90514dfdfd89bdec89d6184c6f43cf88cd97f6e94e",
@@ -242555,11 +242579,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-28T19:23:51.590Z",
       "key": "4ecb78c27a80cbb4b2bc8f50340b5faaf931f705201d343742bbc5add9e617e7",
-      "metadata_retry_at": "2026-11-30T02:18:44.754Z"
+      "metadata_retry_at": "2026-11-30T02:22:33.519Z"
     },
     {
       "kind": "source_repost",
@@ -242610,7 +242633,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-29T07:44:36.253Z",
       "key": "563b5e3a5e57c2eb25d2e4fef25b97ff88704fd775d856a178307ac8119e5ce7",
-      "metadata_retry_at": "2026-11-30T02:18:44.055Z"
+      "metadata_retry_at": "2026-11-30T02:22:32.824Z"
     }
   ],
   "discovery": [],
