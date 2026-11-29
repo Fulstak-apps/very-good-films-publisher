@@ -115,6 +115,11 @@ test('Wikipedia attribution fills credits when Wikidata has missing English labe
  assert.equal(tv.director,'Greg Daniels');
 });
 
+test('Wikipedia attribution accepts directed and co-produced wording',()=>{
+ const credits=fallbackCredits('Fences is a 2016 drama film directed and co-produced by Denzel Washington from a screenplay by August Wilson. It stars Viola Davis, Stephen McKinley Henderson.');
+ assert.equal(credits.director,'Denzel Washington');
+});
+
 test('TV metadata accepts a catalogued creator and premiere year',async()=>{
  const original=global.fetch,response=value=>({ok:true,json:async()=>value});
  global.fetch=async url=>{const target=String(url);

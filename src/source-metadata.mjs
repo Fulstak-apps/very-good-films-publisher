@@ -12,8 +12,8 @@ const structuredTitleMatch=(caption,title)=>String(caption||'').normalize('NFKC'
 });
 export function fallbackCredits(extract){
  const text=String(extract||'');
- const creditEnd='(?=\\s+(?:for|that|who|and)\\b|[,.]|$)';
- const director=clean(text.match(new RegExp(`(?:written and )?directed by ([A-Z][A-Za-z .'-]{2,80}?)${creditEnd}`,'i'))?.[1]||text.match(new RegExp(`(?:created|developed|adapted(?:\\s+for\\s+[^,.]{1,40})?)\\s+by\\s+([A-Z][A-Za-z .'-]{2,80}?)${creditEnd}`,'i'))?.[1]);
+ const creditEnd='(?=\\s+(?:for|from|that|who|and)\\b|[,.]|$)';
+ const director=clean(text.match(new RegExp(`(?:written and )?directed(?:\\s+and\\s+(?:co-)?produced)? by ([A-Z][A-Za-z .'-]{2,80}?)${creditEnd}`,'i'))?.[1]||text.match(new RegExp(`(?:created|developed|adapted(?:\\s+for\\s+[^,.]{1,40})?)\\s+by\\s+([A-Z][A-Za-z .'-]{2,80}?)${creditEnd}`,'i'))?.[1]);
  const castText=String(extract||'').match(/(?:stars?|features? an ensemble cast (?:including|that includes)|starring)\s+([^!\n]{3,500}?)(?:\.(?=\s+[A-Z]|$)|!|$)/i)?.[1];
  return {director,cast:names(castText||'')};
 }
@@ -160,7 +160,7 @@ export async function enrichSourceMetadata(caption,current={}){
  const castMatch=String(caption||'').match(/\bstarring\s*:\s*([^\n]+)/i)||String(caption||'').match(/\bstarring\s+([^!\n]+?)(?:\.\s*(?:$|\n)|$)/i);
  if(!base.cast?.length&&castMatch){base.cast=castMatch[1].split(/,\s*|\s+and\s+/).map(clean).filter(Boolean);}
  if(!base.title_hint)return base;
- if(!process.env.TMDB_READ_TOKEN){try{return await wikiMetadata(base);}catch{return base;}}
+ if(!process.env.TMDB_READ_TOKEN){try{return await wikiMetadata(base);}catch(error){return {...base,wiki_error:error.message};}}
  try{
   const headers={Authorization:`Bearer ${process.env.TMDB_READ_TOKEN}`};
   const query=new URL('https://api.themoviedb.org/3/search/multi');query.searchParams.set('query',base.title_hint);query.searchParams.set('include_adult','false');
