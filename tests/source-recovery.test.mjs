@@ -51,7 +51,7 @@ test('Wikipedia fallback ignores same-named soundtrack results',async()=>{
  const response=value=>({ok:true,json:async()=>value});
  global.fetch=async url=>{
   const target=String(url);
-  if(target.includes('list=search'))return response({query:{search:[{title:'Real Steel',pageid:1},{title:'Real Steel (soundtrack)',pageid:2}]}});
+  if(target.includes('list=search'))return response({query:{search:[{title:'Real Steel (soundtrack)',pageid:2},{title:'Real Steel',pageid:1}]}});
   if(target.includes('pageids=1'))return response({query:{pages:{1:{title:'Real Steel',pageprops:{wikibase_item:'Q1'},extract:'Real Steel is a 2011 American science fiction sports film directed by Shawn Levy and starring Hugh Jackman.'}}}});
   if(target.includes('EntityData/Q1'))return response({entities:{Q1:{claims:{P57:[{mainsnak:{datavalue:{value:{id:'Q2'}}}}],P161:[{mainsnak:{datavalue:{value:{id:'Q3'}}}}],P577:[{mainsnak:{datavalue:{value:{time:'+2011-01-01T00:00:00Z'}}}}]}}}});
   if(target.includes('wbgetentities'))return response({entities:{Q2:{labels:{en:{value:'Shawn Levy'}}},Q3:{labels:{en:{value:'Hugh Jackman'}}}}});
@@ -85,6 +85,8 @@ test('local recovery persists a repaired queue before dispatch',async()=>{
  assert.match(script,/spawn\(process\.execPath,\['scripts\/source-collector\.mjs'\]/);
  assert.match(script,/collector\.unref\(\)/);
  assert.match(script,/const ghDispatch=/);
+ assert.match(script,/const recoverableReview=/);
+ assert.match(script,/inboxPending\|\|recoverableReview/);
  assert.ok(script.indexOf("spawn(process.execPath,['scripts/source-collector.mjs']")<script.indexOf('try{ghDispatch();report.action'));
 });
 

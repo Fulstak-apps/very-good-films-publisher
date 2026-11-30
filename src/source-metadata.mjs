@@ -94,9 +94,12 @@ async function wikiMetadata(base){
  const search=new URL('https://en.wikipedia.org/w/api.php');search.search='action=query&format=json&origin=*&list=search&srlimit=5&srsearch='+encodeURIComponent(`intitle:${base.title_hint} ${base.year||''} ${workKind}`);
  const hits=(await (await fetch(search,{headers,signal:AbortSignal.timeout(5000)})).json()).query?.search||[];
  const matching=hits.filter(x=>normal(x.title).includes(normal(base.title_hint))||normal(base.title_hint).includes(normal(x.title)));
- // Prefer a film-specific result over a same-named novel, album, or general
- // article. This is common for titles such as Poor Things.
- const hit=matching.find(x=>base.media_type_hint==='tv'?/\([^)]*\b(?:tv|television) series\)/i.test(x.title):/\((?:\d{4}\s+)?film\)/i.test(x.title))||matching[0];if(!hit)return base;
+ // Prefer an explicitly typed work, then the exact bare-title article. Search
+ // often ranks a same-named soundtrack above the film (for example Uncut
+ // Gems); accepting the first result makes a valid queued clip unrecoverable.
+ const typed=matching.find(x=>base.media_type_hint==='tv'?/\([^)]*\b(?:tv|television) series\)/i.test(x.title):/\((?:\d{4}\s+)?film\)/i.test(x.title));
+ const bare=matching.find(x=>normal(x.title)===normal(base.title_hint));
+ const hit=typed||bare||matching.find(x=>! /\((?:soundtrack|album|novel|play|song|video game)\)/i.test(x.title));if(!hit)return base;
  const page=new URL('https://en.wikipedia.org/w/api.php');page.search='action=query&format=json&origin=*&prop=extracts|pageprops&exintro=1&explaintext=1&pageids='+hit.pageid;
  const entry=Object.values((await (await fetch(page,{headers,signal:AbortSignal.timeout(5000)})).json()).query?.pages||{})[0];if(!entry?.title)return base;
  const qid=entry.pageprops?.wikibase_item;

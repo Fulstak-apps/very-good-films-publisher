@@ -119,12 +119,18 @@ for(const name of (await fs.readdir('inbox').catch(error=>error.code==='ENOENT'?
 }
 const due=now-last>=brand.minimum_gap_minutes*60000;
 const withinCap=posted.filter(x=>now-Date.parse(x.instagram_published_at)<86400000).length<brand.daily_cap;
+// A collector import can be safely recoverable while still held for catalog
+// verification. Treat that state as pending work so the five-minute local
+// supervisor keeps dispatching metadata recovery instead of waiting for the
+// much less frequent hosted schedule with an empty queue.
+const verificationHolds=new Set(['Exact title, year, and media type must be verified before publishing','Source identity must pass current three-way verification']);
+const recoverableReview=memory.items.some(x=>x.status==='needs_review'&&x.kind==='source_repost'&&!x.instagram_media_id&&verificationHolds.has(x.review_reason)&&String(x.source_caption||'').trim());
 const report={at:new Date().toISOString(),active,ready,pending,due,lastPost:last?new Date(last).toISOString():null,action:'none'};
-Object.assign(report,{collectorStatus,collectorError,repairError,classicsError,workflowError,mediaCleanup,staleRebaseRecovered,inboxPending});
+Object.assign(report,{collectorStatus,collectorError,repairError,classicsError,workflowError,mediaCleanup,staleRebaseRecovered,inboxPending,recoverableReview});
 report.health=!brand.enabled?'paused':!ready&&!pending?'source_queue_empty':due&&!active?'overdue':'waiting';
 // Deterministic dispatch only. Local model output never executes commands.
 Object.assign(report,refillHealth(memory.items,brand,JSON.parse(await fs.readFile('monitor/source-ledger.json','utf8').catch(()=>'{}'))));
-if(brand.enabled&&shouldDispatch({active,ready,pending,due,withinCap,discovered:inboxPending||memory.items.some(x=>x.status==='discovered'&&!(Date.parse(x.prepare_retry_at)>now))})){
+if(brand.enabled&&shouldDispatch({active,ready,pending,due,withinCap,discovered:inboxPending||recoverableReview||memory.items.some(x=>x.status==='discovered'&&!(Date.parse(x.prepare_retry_at)>now))})){
  try{ghDispatch();report.action='dispatched';}
  catch(error){report.action='dispatch_failed';report.dispatchError=String(error.message||error).slice(0,500);}
 }

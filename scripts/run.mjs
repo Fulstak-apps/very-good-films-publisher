@@ -127,7 +127,7 @@ await withLock(async()=>{
   // Threads credential/cooldown issue prevent an eligible Instagram reel.
   const publication=!brand.enabled?{status:'paused'}:await publish(memory,brand,save);
   console.log(JSON.stringify({queue,publication}));
-  if(brand.enabled&&!memory.items.some(x=>['ready','partial','publishing','needs_review'].includes(x.status))&&publication.status!=='published')throw new Error('Publishing starved: no prepared videos available. Source ingestion requires repair.');
+  if(brand.enabled&&!memory.items.some(x=>['ready','partial','publishing','discovered'].includes(x.status))&&publication.status!=='published')throw new Error('Publishing starved: no eligible prepared videos available. Source ingestion or metadata recovery requires repair.');
  }
  else if(command==='doctor'){
   const checks={};for(const bin of ['ffmpeg','ffprobe']){try{execFileSync(bin,['-version'],{stdio:'pipe'});checks[bin]='available';}catch{checks[bin]='missing';}}
