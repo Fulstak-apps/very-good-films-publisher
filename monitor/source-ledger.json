@@ -20333,6 +20333,12 @@
       "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DgZ_Q1cudGL/",
       "queued_at": "2026-12-01T17:49:32.985Z",
       "asset_sha256": "0a3bd0d37cbc9c3e9babffbe80ea1056f1e446cb264691a04ca0539674ac8627"
+    },
+    "Dgai-s1NlVn": {
+      "source_handle": "the_goodfilms",
+      "source_url": "https://www.instagram.com/the_goodfilms/reel/Dgai-s1NlVn/",
+      "queued_at": "2026-12-01T17:59:28.151Z",
+      "asset_sha256": "715afead09e602e2ff485510805b5a015fabeb426246b3b4ec589e24931069eb"
     }
   },
   "checks": {
@@ -20352,10 +20358,10 @@
       "checked_at": "2026-12-01T17:48:31.355Z"
     },
     "theacenyc": {
-      "checked_at": "2026-12-01T10:09:25.240Z"
+      "checked_at": "2026-12-01T17:53:39.157Z"
     },
     "the_goodfilms": {
-      "checked_at": "2026-12-01T10:13:43.268Z"
+      "checked_at": "2026-12-01T17:58:59.258Z"
     },
     "film.fission": {
       "checked_at": "2026-12-01T10:18:54.671Z"
@@ -20392,78 +20398,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-11-30T04:51:50.973Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/De68xAPIpC0/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 1,
-      "inventory": 4388,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-11-30T04:51:58.100Z"
-    },
-    {
-      "started_at": "2026-11-30T04:56:55.829Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdB8F3vBd5g/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdB8F3vBd5g-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/Dc_xA94z9gC/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect Dc_xA94z9gC-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DfTphLrNZNH/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DfTphLrNZNH-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DQHl8mSjPIW/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DQFBYYcAgcg/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DPzCA8UAtIN/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DPhI3OzAZsO/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DOq37Irgmsm/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DOOr5R8ggVS/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 9,
-      "inventory": 4388,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-11-30T05:02:55.352Z"
-    },
     {
       "started_at": "2026-11-30T05:07:06.178Z",
       "queued": [],
@@ -25591,9 +25525,32 @@
       "inventory": 4394,
       "status": "candidates_on_hold",
       "finished_at": "2026-12-01T17:43:30.996Z"
+    },
+    {
+      "started_at": "2026-12-01T17:48:10.890Z",
+      "queued": [
+        "DgaUT-UTnDj",
+        "DgZ_Q1cudGL"
+      ],
+      "errors": [],
+      "discovered": 88,
+      "attempts": 2,
+      "inventory": 4396,
+      "status": "queued",
+      "finished_at": "2026-12-01T17:49:35.703Z"
+    },
+    {
+      "started_at": "2026-12-01T17:53:19.809Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 34,
+      "attempts": 0,
+      "inventory": 4396,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-01T17:53:39.169Z"
     }
   ],
-  "next_account_index": 2,
+  "next_account_index": 4,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -60336,13 +60293,18 @@
       "handle": "thecinemanerd.ig",
       "url": "https://www.instagram.com/thecinemanerd.ig/reel/DgZ_Q1cudGL/",
       "shortcode": "DgZ_Q1cudGL"
+    },
+    "Dgai-s1NlVn": {
+      "handle": "the_goodfilms",
+      "url": "https://www.instagram.com/the_goodfilms/reel/Dgai-s1NlVn/",
+      "shortcode": "Dgai-s1NlVn"
     }
   },
   "discovery_depth": {
     "reelgoodmovies": 40,
     "thecinemanerd.ig": 30,
-    "theacenyc": 20,
-    "the_goodfilms": 30,
+    "theacenyc": 30,
+    "the_goodfilms": 40,
     "film.fission": 30,
     "ellsoriaa": 40,
     "relatedfilms": 60,
