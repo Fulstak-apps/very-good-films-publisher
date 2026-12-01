@@ -20369,6 +20369,12 @@
       "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/Dga0U6YtgcY/",
       "queued_at": "2026-12-01T20:44:36.920Z",
       "asset_sha256": "f91a56e9287f17d72fba801cba3c2a348c0ee6881a637568494bc378960d4449"
+    },
+    "Dga3YuCCdzX": {
+      "source_handle": "popcorncutzz",
+      "source_url": "https://www.instagram.com/popcorncutzz/reel/Dga3YuCCdzX/",
+      "queued_at": "2026-12-01T20:56:39.176Z",
+      "asset_sha256": "809de8a46df0ff7de744efc26d83c6f707109f101a861740fbed82d5e156d0a7"
     }
   },
   "checks": {
@@ -20415,10 +20421,10 @@
       "checked_at": "2026-12-01T20:43:50.294Z"
     },
     "movie_vault_4u": {
-      "checked_at": "2026-12-01T18:39:54.353Z"
+      "checked_at": "2026-12-01T20:49:13.255Z"
     },
     "popcorncutzz": {
-      "checked_at": "2026-12-01T18:45:04.663Z"
+      "checked_at": "2026-12-01T20:54:19.510Z"
     },
     "cinamagiraffe41": {
       "checked_at": "2026-12-01T19:00:33.296Z"
@@ -20428,32 +20434,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-11-30T07:40:33.396Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 208,
-      "attempts": 0,
-      "inventory": 4388,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-11-30T07:41:18.748Z"
-    },
-    {
-      "started_at": "2026-11-30T07:45:37.767Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/popcorncutzz/reel/DbeTAW6CfGT/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 1,
-      "inventory": 4388,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-11-30T07:45:46.883Z"
-    },
     {
       "started_at": "2026-11-30T07:50:42.332Z",
       "queued": [],
@@ -25642,9 +25622,31 @@
       "inventory": 4401,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-01T20:41:23.590Z"
+    },
+    {
+      "started_at": "2026-12-01T20:43:23.898Z",
+      "queued": [
+        "Dga0U6YtgcY"
+      ],
+      "errors": [],
+      "discovered": 88,
+      "attempts": 1,
+      "inventory": 4402,
+      "status": "queued",
+      "finished_at": "2026-12-01T20:44:40.464Z"
+    },
+    {
+      "started_at": "2026-12-01T20:48:42.428Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 128,
+      "attempts": 0,
+      "inventory": 4402,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-01T20:49:13.270Z"
     }
   ],
-  "next_account_index": 11,
+  "next_account_index": 13,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -60417,6 +60419,11 @@
       "handle": "fuckinggoodmovies",
       "url": "https://www.instagram.com/fuckinggoodmovies/reel/Dga0U6YtgcY/",
       "shortcode": "Dga0U6YtgcY"
+    },
+    "Dga3YuCCdzX": {
+      "handle": "popcorncutzz",
+      "url": "https://www.instagram.com/popcorncutzz/reel/Dga3YuCCdzX/",
+      "shortcode": "Dga3YuCCdzX"
     }
   },
   "discovery_depth": {
@@ -60431,8 +60438,8 @@
     "cinemoviie": 30,
     "filmreelsvault": 40,
     "fuckinggoodmovies": 30,
-    "movie_vault_4u": 30,
-    "popcorncutzz": 30,
+    "movie_vault_4u": 40,
+    "popcorncutzz": 40,
     "cinamagiraffe41": 30,
     "primefilmtv": 30
   }
