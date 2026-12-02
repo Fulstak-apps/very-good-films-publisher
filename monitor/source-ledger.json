@@ -20429,6 +20429,12 @@
       "source_url": "https://www.instagram.com/film.fission/reel/DgdGX1iyUku/",
       "queued_at": "2026-12-02T17:59:58.656Z",
       "asset_sha256": "bdbc87b5507eeb265db86c926208a4d21be5751b0d20348ac3b07ddf19e8151d"
+    },
+    "DgdMYViN8SL": {
+      "source_handle": "fuckinggoodmovies",
+      "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DgdMYViN8SL/",
+      "queued_at": "2026-12-02T20:14:30.725Z",
+      "asset_sha256": "8bb8c819ce680cba82aea1a35ab5d9a4a44343d4e757609fdb2d1464f4346f50"
     }
   },
   "checks": {
@@ -20442,617 +20448,52 @@
       "checked_at": "2026-09-08T02:48:18.115Z"
     },
     "reelgoodmovies": {
-      "checked_at": "2026-12-02T17:38:50.073Z"
+      "checked_at": "2026-12-02T18:55:58.734Z"
     },
     "thecinemanerd.ig": {
-      "checked_at": "2026-12-02T17:43:55.573Z"
+      "checked_at": "2026-12-02T19:01:01.602Z"
     },
     "theacenyc": {
-      "checked_at": "2026-12-02T17:49:03.654Z"
+      "checked_at": "2026-12-02T19:06:12.714Z"
     },
     "the_goodfilms": {
-      "checked_at": "2026-12-02T17:54:19.301Z"
+      "checked_at": "2026-12-02T19:11:24.476Z"
     },
     "film.fission": {
-      "checked_at": "2026-12-02T17:59:32.316Z"
+      "checked_at": "2026-12-02T19:16:39.520Z"
     },
     "ellsoriaa": {
-      "checked_at": "2026-12-02T10:13:25.439Z"
+      "checked_at": "2026-12-02T19:26:58.839Z"
     },
     "relatedfilms": {
-      "checked_at": "2026-12-02T16:52:58.958Z"
+      "checked_at": "2026-12-02T19:36:29.941Z"
     },
     "uneedmink": {
-      "checked_at": "2026-12-02T16:57:15.264Z"
+      "checked_at": "2026-12-02T19:57:07.801Z"
     },
     "cinemoviie": {
-      "checked_at": "2026-12-02T17:02:27.623Z"
+      "checked_at": "2026-12-02T20:02:18.343Z"
     },
     "filmreelsvault": {
-      "checked_at": "2026-12-02T17:07:46.195Z"
+      "checked_at": "2026-12-02T20:07:40.884Z"
     },
     "fuckinggoodmovies": {
-      "checked_at": "2026-12-02T17:12:46.802Z"
+      "checked_at": "2026-12-02T20:12:38.305Z"
     },
     "movie_vault_4u": {
-      "checked_at": "2026-12-02T17:18:02.133Z"
+      "checked_at": "2026-12-02T18:35:12.328Z"
     },
     "popcorncutzz": {
-      "checked_at": "2026-12-02T17:23:09.477Z"
+      "checked_at": "2026-12-02T18:40:18.780Z"
     },
     "cinamagiraffe41": {
-      "checked_at": "2026-12-02T17:28:14.370Z"
+      "checked_at": "2026-12-02T18:45:21.996Z"
     },
     "primefilmtv": {
-      "checked_at": "2026-12-02T17:33:23.884Z"
+      "checked_at": "2026-12-02T18:50:34.320Z"
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-01T05:10:56.494Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 248,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T05:11:57.605Z"
-    },
-    {
-      "started_at": "2026-12-01T05:16:02.637Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 288,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T05:17:07.950Z"
-    },
-    {
-      "started_at": "2026-12-01T05:21:09.188Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 88,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T05:21:30.833Z"
-    },
-    {
-      "started_at": "2026-12-01T05:26:15.605Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 67,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T05:26:46.723Z"
-    },
-    {
-      "started_at": "2026-12-01T05:31:22.024Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DCeu2jgy3BO/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/uneedmink/reel/DZbqwhnT0Uq/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DdwxMJqsBrV/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/relatedfilms/reel/DeSPbeMzok2/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/theacenyc/reel/Dfpg5SORxLK/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdoYWyWzhP3/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdpvSGKh-c-/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdpvSGKh-c--capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/uneedmink/reel/DUBUmfFEVMU/",
-          "stage": "capture_or_queue",
-          "error": "Rendered Reel failed video/audio/duration QA"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DcDylRdC4eG/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/uneedmink/reel/DTpAeVyDvOR/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/Db-32TBSqym/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DcjEX6_gkI-/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DfMJOXmNKiX/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DadLUDmuYI1/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DadLUDmuYI1-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DZu0xWki6Qw/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DZsy5eRi0sy/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/relatedfilms/reel/DW5u0ZKk8t2/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DW5u0ZKk8t2-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DZvBdgZMNc0/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DZK0oboCxK4/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DYhpTKSuaaz/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DZLRpvlMPCE/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 21,
-      "inventory": 4394,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-01T05:36:39.549Z"
-    },
-    {
-      "started_at": "2026-12-01T05:41:34.832Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DbVG83mgRAS/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/film.fission/reel/DWny2sbEu7x/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/film.fission/reel/DVeCR8Wkpww/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DVeCR8Wkpww-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DYChd3MMKy5/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/popcorncutzz/reel/DbrxfavO00u/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DaDHOMUA5Pl/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DWmHJDLkw1Q/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/film.fission/reel/DULp5l1kje8/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DV8B_8tEzKt/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DXRhyOKjCDD/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DV6RMfjk0fb/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DV6RMfjk0fb-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/film.fission/reel/DTQsGPREvWy/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DXNS7YXDEy6/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/film.fission/reel/DS_4shUkuEq/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/popcorncutzz/reel/DbeTAW6CfGT/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/De68xAPIpC0/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdB8F3vBd5g/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdB8F3vBd5g-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/Dc_xA94z9gC/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect Dc_xA94z9gC-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DfTphLrNZNH/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DfTphLrNZNH-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DQHl8mSjPIW/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DQFBYYcAgcg/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DPzCA8UAtIN/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DPhI3OzAZsO/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DOq37Irgmsm/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 24,
-      "inventory": 4394,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-01T05:47:38.786Z"
-    },
-    {
-      "started_at": "2026-12-01T05:51:49.001Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DOOr5R8ggVS/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 1,
-      "inventory": 4394,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-01T05:51:57.611Z"
-    },
-    {
-      "started_at": "2026-12-01T05:57:00.330Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/Dc3R1XVhydC/",
-          "stage": "capture_or_queue",
-          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect Dc3R1XVhydC-capture-diagnostic.json"
-        },
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DXNCiAZgK3N/",
-          "stage": "capture_or_queue",
-          "error": "Rendered Reel failed video/audio/duration QA"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DNn9gZ6iEeT/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/DNd0mmFCzsU/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DUx1XlGjHKU/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/film.fission/reel/DfSoOPEytqP/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DfPcRCjhJbP/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 7,
-      "inventory": 4394,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-01T06:03:51.898Z"
-    },
-    {
-      "started_at": "2026-12-01T06:07:16.160Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 0,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:07:50.082Z"
-    },
-    {
-      "started_at": "2026-12-01T06:12:23.575Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 208,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:13:11.044Z"
-    },
-    {
-      "started_at": "2026-12-01T06:17:31.190Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 168,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:18:07.337Z"
-    },
-    {
-      "started_at": "2026-12-01T06:22:37.743Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DgIMvQnga2w/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DfYn_fQNRFd/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/Df89QjJNzHO/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DgBPU7ry8rb/",
-          "stage": "capture_or_queue",
-          "error": "Video exceeds GitHub media size limit"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DgEVM_Lt_bt/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DgEUzbaN5cM/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJlId3txg1/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJlDpxNZvI/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJik6cN8Is/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 9,
-      "inventory": 4394,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-01T06:25:32.930Z"
-    },
-    {
-      "started_at": "2026-12-01T06:27:44.077Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 208,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:28:32.838Z"
-    },
-    {
-      "started_at": "2026-12-01T06:32:51.153Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 208,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:33:40.967Z"
-    },
-    {
-      "started_at": "2026-12-01T06:37:57.762Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 0,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:38:38.529Z"
-    },
-    {
-      "started_at": "2026-12-01T06:43:17.204Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 208,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:44:07.162Z"
-    },
-    {
-      "started_at": "2026-12-01T06:48:23.906Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 8,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:49:32.683Z"
-    },
-    {
-      "started_at": "2026-12-01T06:53:30.470Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 244,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:54:30.843Z"
-    },
-    {
-      "started_at": "2026-12-01T06:58:37.158Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 34,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T06:59:34.987Z"
-    },
-    {
-      "started_at": "2026-12-01T07:03:44.077Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 288,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T07:04:52.536Z"
-    },
-    {
-      "started_at": "2026-12-01T07:08:50.836Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 288,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T07:09:54.710Z"
-    },
-    {
-      "started_at": "2026-12-01T07:13:57.886Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 328,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T07:15:15.909Z"
-    },
-    {
-      "started_at": "2026-12-01T07:19:04.872Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 128,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T07:19:35.461Z"
-    },
-    {
-      "started_at": "2026-12-01T07:24:12.286Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 67,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T07:24:52.501Z"
-    },
-    {
-      "started_at": "2026-12-01T07:29:19.591Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 0,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T07:30:00.327Z"
-    },
     {
       "started_at": "2026-12-01T07:34:26.701Z",
       "queued": [],
@@ -25872,9 +25313,583 @@
       "inventory": 4414,
       "status": "candidates_on_hold",
       "finished_at": "2026-12-02T17:54:19.316Z"
+    },
+    {
+      "started_at": "2026-12-02T17:58:32.965Z",
+      "queued": [
+        "DgdGX1iyUku"
+      ],
+      "errors": [],
+      "discovered": 248,
+      "attempts": 1,
+      "inventory": 4415,
+      "status": "queued",
+      "finished_at": "2026-12-02T18:00:04.110Z"
+    },
+    {
+      "started_at": "2026-12-02T18:03:39.930Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 288,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:04:47.095Z"
+    },
+    {
+      "started_at": "2026-12-02T18:08:47.171Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 88,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:09:06.240Z"
+    },
+    {
+      "started_at": "2026-12-02T18:13:54.940Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/Dgc2sY0ujAy/",
+          "stage": "capture_or_queue",
+          "error": "Source caption has no explicit movie or television title"
+        }
+      ],
+      "discovered": 67,
+      "attempts": 1,
+      "inventory": 4415,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-02T18:14:26.659Z"
+    },
+    {
+      "started_at": "2026-12-02T18:19:02.592Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 0,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:19:35.683Z"
+    },
+    {
+      "started_at": "2026-12-02T18:24:10.428Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 204,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:24:55.796Z"
+    },
+    {
+      "started_at": "2026-12-02T18:29:18.667Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 168,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:29:54.226Z"
+    },
+    {
+      "started_at": "2026-12-02T18:34:26.320Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 204,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:35:12.341Z"
+    },
+    {
+      "started_at": "2026-12-02T18:39:33.916Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 208,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:40:18.792Z"
+    },
+    {
+      "started_at": "2026-12-02T18:44:42.160Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 0,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:45:22.009Z"
+    },
+    {
+      "started_at": "2026-12-02T18:49:50.152Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 208,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:50:34.331Z"
+    },
+    {
+      "started_at": "2026-12-02T18:54:57.070Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 8,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T18:55:58.756Z"
+    },
+    {
+      "started_at": "2026-12-02T19:00:09.077Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 248,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T19:01:01.613Z"
+    },
+    {
+      "started_at": "2026-12-02T19:05:16.382Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 34,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T19:06:12.727Z"
+    },
+    {
+      "started_at": "2026-12-02T19:10:23.708Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 288,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T19:11:24.489Z"
+    },
+    {
+      "started_at": "2026-12-02T19:15:31.454Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DCeu2jgy3BO/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/uneedmink/reel/DZbqwhnT0Uq/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DdwxMJqsBrV/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/relatedfilms/reel/DeSPbeMzok2/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/theacenyc/reel/Dfpg5SORxLK/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdoYWyWzhP3/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdpvSGKh-c-/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdpvSGKh-c--capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/uneedmink/reel/DUBUmfFEVMU/",
+          "stage": "capture_or_queue",
+          "error": "Rendered Reel failed video/audio/duration QA"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DcDylRdC4eG/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/uneedmink/reel/DTpAeVyDvOR/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        }
+      ],
+      "discovered": 288,
+      "attempts": 10,
+      "inventory": 4415,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-02T19:18:41.601Z"
+    },
+    {
+      "started_at": "2026-12-02T19:20:38.133Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/Db-32TBSqym/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DcjEX6_gkI-/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DfMJOXmNKiX/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DadLUDmuYI1/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DadLUDmuYI1-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DZu0xWki6Qw/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DZsy5eRi0sy/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/relatedfilms/reel/DW5u0ZKk8t2/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DW5u0ZKk8t2-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DZvBdgZMNc0/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DZK0oboCxK4/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DYhpTKSuaaz/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 10,
+      "inventory": 4415,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-02T19:23:48.497Z"
+    },
+    {
+      "started_at": "2026-12-02T19:25:45.504Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DbVG83mgRAS/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DZLRpvlMPCE/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DWny2sbEu7x/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DVeCR8Wkpww/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DVeCR8Wkpww-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DYChd3MMKy5/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/popcorncutzz/reel/DbrxfavO00u/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DaDHOMUA5Pl/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DWmHJDLkw1Q/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DULp5l1kje8/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DV8B_8tEzKt/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DXRhyOKjCDD/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DV6RMfjk0fb/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DV6RMfjk0fb-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DTQsGPREvWy/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DXNS7YXDEy6/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DS_4shUkuEq/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/popcorncutzz/reel/DbeTAW6CfGT/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/De68xAPIpC0/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        }
+      ],
+      "discovered": 328,
+      "attempts": 17,
+      "inventory": 4415,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-02T19:29:54.440Z"
+    },
+    {
+      "started_at": "2026-12-02T19:30:53.149Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdB8F3vBd5g/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdB8F3vBd5g-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/Dc_xA94z9gC/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect Dc_xA94z9gC-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DfTphLrNZNH/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DfTphLrNZNH-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DQHl8mSjPIW/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 4,
+      "inventory": 4415,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-02T19:33:45.130Z"
+    },
+    {
+      "started_at": "2026-12-02T19:36:01.541Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 128,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T19:36:29.955Z"
+    },
+    {
+      "started_at": "2026-12-02T19:41:08.348Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DQFBYYcAgcg/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DPzCA8UAtIN/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DPhI3OzAZsO/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DOq37Irgmsm/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/Dc3R1XVhydC/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect Dc3R1XVhydC-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DOOr5R8ggVS/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DXNCiAZgK3N/",
+          "stage": "capture_or_queue",
+          "error": "Rendered Reel failed video/audio/duration QA"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DNn9gZ6iEeT/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DNd0mmFCzsU/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DUx1XlGjHKU/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DfSoOPEytqP/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DfPcRCjhJbP/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 12,
+      "inventory": 4415,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-02T19:48:14.102Z"
+    },
+    {
+      "started_at": "2026-12-02T19:51:22.590Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DgIMvQnga2w/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DfYn_fQNRFd/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/Df89QjJNzHO/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgBPU7ry8rb/",
+          "stage": "capture_or_queue",
+          "error": "Video exceeds GitHub media size limit"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgEVM_Lt_bt/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgEUzbaN5cM/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJlId3txg1/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJlDpxNZvI/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJik6cN8Is/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 9,
+      "inventory": 4415,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-02T19:55:52.618Z"
+    },
+    {
+      "started_at": "2026-12-02T19:56:30.295Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 67,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T19:57:07.813Z"
+    },
+    {
+      "started_at": "2026-12-02T20:01:37.849Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 0,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T20:02:18.357Z"
+    },
+    {
+      "started_at": "2026-12-02T20:06:45.822Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 248,
+      "attempts": 0,
+      "inventory": 4415,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T20:07:40.899Z"
     }
   ],
-  "next_account_index": 5,
+  "next_account_index": 11,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -25891,10 +25906,10 @@
     "DCeu2jgy3BO": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:16:01.682Z",
-      "failures": 322,
+      "failed_at": "2026-12-02T19:16:49.293Z",
+      "failures": 323,
       "terminal": false,
-      "retry_at": "2026-12-02T19:16:01.682Z"
+      "retry_at": "2026-12-02T22:16:49.293Z"
     },
     "DdEzwoeNeTI": {
       "collector_version": 7,
@@ -26019,10 +26034,10 @@
     "DZbqwhnT0Uq": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:16:09.325Z",
-      "failures": 314,
+      "failed_at": "2026-12-02T19:16:56.731Z",
+      "failures": 315,
       "terminal": false,
-      "retry_at": "2026-12-02T19:16:09.330Z"
+      "retry_at": "2026-12-02T22:16:56.733Z"
     },
     "Dcyg3cHOJWx": {
       "collector_version": 7,
@@ -26511,10 +26526,10 @@
     "DdoYWyWzhP3": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:17:04.888Z",
-      "failures": 311,
+      "failed_at": "2026-12-02T19:17:47.956Z",
+      "failures": 312,
       "terminal": false,
-      "retry_at": "2026-12-02T19:17:04.890Z"
+      "retry_at": "2026-12-02T22:17:47.956Z"
     },
     "DdoYK2ahxnK": {
       "collector_version": 12,
@@ -26553,10 +26568,10 @@
     "DdpvSGKh-c-": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdpvSGKh-c--capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:17:29.200Z",
-      "failures": 309,
+      "failed_at": "2026-12-02T19:18:09.825Z",
+      "failures": 310,
       "terminal": false,
-      "retry_at": "2026-12-02T19:17:29.203Z"
+      "retry_at": "2026-12-02T22:18:09.825Z"
     },
     "Ddq66owhDGl": {
       "collector_version": 14,
@@ -26605,10 +26620,10 @@
     "DdwxMJqsBrV": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:16:29.065Z",
-      "failures": 313,
+      "failed_at": "2026-12-02T19:17:15.601Z",
+      "failures": 314,
       "terminal": false,
-      "retry_at": "2026-12-02T19:16:29.065Z"
+      "retry_at": "2026-12-02T22:17:15.601Z"
     },
     "DdwymejMeG9": {
       "collector_version": 14,
@@ -27087,10 +27102,10 @@
     "DZvBdgZMNc0": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:21:26.397Z",
-      "failures": 255,
+      "failed_at": "2026-12-02T19:23:31.277Z",
+      "failures": 256,
       "terminal": false,
-      "retry_at": "2026-12-02T19:21:26.397Z"
+      "retry_at": "2026-12-02T22:23:31.277Z"
     },
     "DZpoyUsMidc": {
       "collector_version": 14,
@@ -27135,10 +27150,10 @@
     "DZLRpvlMPCE": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:26:35.874Z",
-      "failures": 234,
+      "failed_at": "2026-12-02T19:27:25.227Z",
+      "failures": 235,
       "terminal": false,
-      "retry_at": "2026-12-02T19:26:35.874Z"
+      "retry_at": "2026-12-02T22:27:25.227Z"
     },
     "DY9md3SssWF": {
       "collector_version": 14,
@@ -27191,10 +27206,10 @@
     "DYChd3MMKy5": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:27:05.726Z",
-      "failures": 216,
+      "failed_at": "2026-12-02T19:27:50.490Z",
+      "failures": 217,
       "terminal": false,
-      "retry_at": "2026-12-02T19:27:05.726Z"
+      "retry_at": "2026-12-02T22:27:50.490Z"
     },
     "DXopUfjDMPB": {
       "collector_version": 14,
@@ -27223,18 +27238,18 @@
     "DXRhyOKjCDD": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:27:55.500Z",
-      "failures": 199,
+      "failed_at": "2026-12-02T19:28:39.629Z",
+      "failures": 200,
       "terminal": false,
-      "retry_at": "2026-12-02T19:27:55.500Z"
+      "retry_at": "2026-12-02T22:28:39.629Z"
     },
     "DXNS7YXDEy6": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:28:24.379Z",
-      "failures": 199,
+      "failed_at": "2026-12-02T19:29:05.473Z",
+      "failures": 200,
       "terminal": false,
-      "retry_at": "2026-12-02T19:28:24.380Z"
+      "retry_at": "2026-12-02T22:29:05.476Z"
     },
     "DXMt4CsDBxA": {
       "collector_version": 14,
@@ -27447,10 +27462,10 @@
     "DUx1XlGjHKU": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:40:56.251Z",
-      "failures": 163,
+      "failed_at": "2026-12-02T19:45:53.483Z",
+      "failures": 164,
       "terminal": false,
-      "retry_at": "2026-12-02T19:40:56.251Z"
+      "retry_at": "2026-12-02T22:45:53.483Z"
     },
     "DUvJGPpjOpU": {
       "collector_version": 14,
@@ -27527,10 +27542,10 @@
     "DWny2sbEu7x": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:26:45.090Z",
-      "failures": 221,
+      "failed_at": "2026-12-02T19:27:34.179Z",
+      "failures": 222,
       "terminal": false,
-      "retry_at": "2026-12-02T19:26:45.090Z"
+      "retry_at": "2026-12-02T22:27:34.179Z"
     },
     "DWavjdgkqGq": {
       "collector_version": 14,
@@ -27551,10 +27566,10 @@
     "DVeCR8Wkpww": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DVeCR8Wkpww-capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:26:58.237Z",
-      "failures": 213,
+      "failed_at": "2026-12-02T19:27:43.339Z",
+      "failures": 214,
       "terminal": false,
-      "retry_at": "2026-12-02T19:26:58.237Z"
+      "retry_at": "2026-12-02T22:27:43.339Z"
     },
     "DVL_6Sxkli4": {
       "collector_version": 14,
@@ -27599,10 +27614,10 @@
     "DULp5l1kje8": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:27:41.489Z",
-      "failures": 200,
+      "failed_at": "2026-12-02T19:28:25.158Z",
+      "failures": 201,
       "terminal": false,
-      "retry_at": "2026-12-02T19:27:41.489Z"
+      "retry_at": "2026-12-02T22:28:25.158Z"
     },
     "DT3JjLeEr2i": {
       "collector_version": 14,
@@ -27639,10 +27654,10 @@
     "DTQsGPREvWy": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:28:16.229Z",
-      "failures": 193,
+      "failed_at": "2026-12-02T19:28:58.276Z",
+      "failures": 194,
       "terminal": false,
-      "retry_at": "2026-12-02T19:28:16.229Z"
+      "retry_at": "2026-12-02T22:28:58.276Z"
     },
     "DTA49oVjPAw": {
       "collector_version": 14,
@@ -27655,10 +27670,10 @@
     "DS_4shUkuEq": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:28:56.458Z",
-      "failures": 188,
+      "failed_at": "2026-12-02T19:29:35.295Z",
+      "failures": 189,
       "terminal": false,
-      "retry_at": "2026-12-02T19:28:56.458Z"
+      "retry_at": "2026-12-02T22:29:35.295Z"
     },
     "DS_BkxAEw4o": {
       "collector_version": 14,
@@ -27799,10 +27814,10 @@
     "DcDylRdC4eG": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:18:04.723Z",
-      "failures": 259,
+      "failed_at": "2026-12-02T19:18:34.435Z",
+      "failures": 260,
       "terminal": false,
-      "retry_at": "2026-12-02T19:18:04.723Z"
+      "retry_at": "2026-12-02T22:18:34.435Z"
     },
     "DcBF5wQCAON": {
       "collector_version": 14,
@@ -27815,10 +27830,10 @@
     "DeSPbeMzok2": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:16:37.379Z",
-      "failures": 269,
+      "failed_at": "2026-12-02T19:17:22.402Z",
+      "failures": 270,
       "terminal": false,
-      "retry_at": "2026-12-02T19:16:37.383Z"
+      "retry_at": "2026-12-02T22:17:22.402Z"
     },
     "DeOZ0YzJPrY": {
       "collector_version": 14,
@@ -27919,10 +27934,10 @@
     "DW5u0ZKk8t2": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DW5u0ZKk8t2-capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:21:06.694Z",
-      "failures": 235,
+      "failed_at": "2026-12-02T19:23:22.784Z",
+      "failures": 236,
       "terminal": false,
-      "retry_at": "2026-12-02T19:21:06.694Z"
+      "retry_at": "2026-12-02T22:23:22.784Z"
     },
     "DV1dpUbky4y": {
       "collector_version": 14,
@@ -28679,10 +28694,10 @@
     "DUBUmfFEVMU": {
       "collector_version": 14,
       "error": "Rendered Reel failed video/audio/duration QA",
-      "failed_at": "2026-12-02T16:17:47.071Z",
-      "failures": 254,
+      "failed_at": "2026-12-02T19:18:24.204Z",
+      "failures": 255,
       "terminal": false,
-      "retry_at": "2026-12-02T19:17:47.071Z"
+      "retry_at": "2026-12-02T22:18:24.204Z"
     },
     "DT9WILCEbSo": {
       "collector_version": 14,
@@ -28711,10 +28726,10 @@
     "DTpAeVyDvOR": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:17:55.154Z",
-      "failures": 250,
+      "failed_at": "2026-12-02T19:18:41.589Z",
+      "failures": 251,
       "terminal": false,
-      "retry_at": "2026-12-02T19:17:55.154Z"
+      "retry_at": "2026-12-02T22:18:41.589Z"
     },
     "DcdiyrKBgcL": {
       "collector_version": 14,
@@ -31031,10 +31046,10 @@
     "DcjEX6_gkI-": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:18:53.810Z",
-      "failures": 212,
+      "failed_at": "2026-12-02T19:21:25.460Z",
+      "failures": 213,
       "terminal": false,
-      "retry_at": "2026-12-02T19:18:53.811Z"
+      "retry_at": "2026-12-02T22:21:25.460Z"
     },
     "DcgPYVyALnb": {
       "collector_version": 14,
@@ -31223,10 +31238,10 @@
     "DbVG83mgRAS": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:26:28.759Z",
-      "failures": 194,
+      "failed_at": "2026-12-02T19:27:17.864Z",
+      "failures": 195,
       "terminal": false,
-      "retry_at": "2026-12-02T19:26:28.759Z"
+      "retry_at": "2026-12-02T22:27:17.864Z"
     },
     "DbNgVUvASQC": {
       "collector_version": 14,
@@ -31327,10 +31342,10 @@
     "DaDHOMUA5Pl": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:27:23.191Z",
-      "failures": 184,
+      "failed_at": "2026-12-02T19:28:06.942Z",
+      "failures": 185,
       "terminal": false,
-      "retry_at": "2026-12-02T19:27:23.191Z"
+      "retry_at": "2026-12-02T22:28:06.942Z"
     },
     "DZ-Nk-Nohfv": {
       "collector_version": 14,
@@ -31575,10 +31590,10 @@
     "DdB8F3vBd5g": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdB8F3vBd5g-capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:30:30.028Z",
-      "failures": 167,
+      "failed_at": "2026-12-02T19:32:06.139Z",
+      "failures": 168,
       "terminal": false,
-      "retry_at": "2026-12-02T19:30:30.029Z"
+      "retry_at": "2026-12-02T22:32:06.140Z"
     },
     "DdBxH3KhOfS": {
       "collector_version": 14,
@@ -31591,10 +31606,10 @@
     "Dc_xA94z9gC": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect Dc_xA94z9gC-capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:31:54.980Z",
-      "failures": 167,
+      "failed_at": "2026-12-02T19:33:27.519Z",
+      "failures": 168,
       "terminal": false,
-      "retry_at": "2026-12-02T19:31:54.980Z"
+      "retry_at": "2026-12-02T22:33:27.520Z"
     },
     "Dc-evxuhvsp": {
       "collector_version": 14,
@@ -31647,10 +31662,10 @@
     "Dc3R1XVhydC": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect Dc3R1XVhydC-capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:39:47.078Z",
-      "failures": 157,
+      "failed_at": "2026-12-02T19:44:29.233Z",
+      "failures": 158,
       "terminal": false,
-      "retry_at": "2026-12-02T19:39:47.079Z"
+      "retry_at": "2026-12-02T22:44:29.234Z"
     },
     "DczyscJBNxZ": {
       "collector_version": 14,
@@ -31735,10 +31750,10 @@
     "DbrxfavO00u": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:27:15.560Z",
-      "failures": 172,
+      "failed_at": "2026-12-02T19:27:59.558Z",
+      "failures": 173,
       "terminal": false,
-      "retry_at": "2026-12-02T19:27:15.563Z"
+      "retry_at": "2026-12-02T22:27:59.558Z"
     },
     "Dbka1H-iA81": {
       "collector_version": 14,
@@ -31751,10 +31766,10 @@
     "DbeTAW6CfGT": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:29:06.602Z",
-      "failures": 164,
+      "failed_at": "2026-12-02T19:29:47.222Z",
+      "failures": 165,
       "terminal": false,
-      "retry_at": "2026-12-02T19:29:06.602Z"
+      "retry_at": "2026-12-02T22:29:47.222Z"
     },
     "Da4k4eSugXl": {
       "collector_version": 14,
@@ -31799,10 +31814,10 @@
     "Db-32TBSqym": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:18:45.058Z",
-      "failures": 181,
+      "failed_at": "2026-12-02T19:21:18.227Z",
+      "failures": 182,
       "terminal": false,
-      "retry_at": "2026-12-02T19:18:45.058Z"
+      "retry_at": "2026-12-02T22:21:18.227Z"
     },
     "DbbMh31OKtX": {
       "collector_version": 14,
@@ -31815,10 +31830,10 @@
     "DadLUDmuYI1": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DadLUDmuYI1-capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:20:07.839Z",
-      "failures": 179,
+      "failed_at": "2026-12-02T19:22:25.257Z",
+      "failures": 180,
       "terminal": false,
-      "retry_at": "2026-12-02T19:20:07.841Z"
+      "retry_at": "2026-12-02T22:22:25.257Z"
     },
     "DZ2mS5nOq1c": {
       "collector_version": 14,
@@ -31847,18 +31862,18 @@
     "DYhpTKSuaaz": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:21:55.244Z",
-      "failures": 173,
+      "failed_at": "2026-12-02T19:23:48.487Z",
+      "failures": 174,
       "terminal": false,
-      "retry_at": "2026-12-02T19:21:55.244Z"
+      "retry_at": "2026-12-02T22:23:48.487Z"
     },
     "DWmHJDLkw1Q": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:27:32.476Z",
-      "failures": 165,
+      "failed_at": "2026-12-02T19:28:16.239Z",
+      "failures": 166,
       "terminal": false,
-      "retry_at": "2026-12-02T19:27:32.476Z"
+      "retry_at": "2026-12-02T22:28:16.239Z"
     },
     "DWgvk-8kwhX": {
       "collector_version": 14,
@@ -31887,10 +31902,10 @@
     "DV8B_8tEzKt": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:27:48.643Z",
-      "failures": 162,
+      "failed_at": "2026-12-02T19:28:32.583Z",
+      "failures": 163,
       "terminal": false,
-      "retry_at": "2026-12-02T19:27:48.643Z"
+      "retry_at": "2026-12-02T22:28:32.583Z"
     },
     "DV7e6xYE72j": {
       "collector_version": 14,
@@ -31903,10 +31918,10 @@
     "DV6RMfjk0fb": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DV6RMfjk0fb-capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:28:06.297Z",
-      "failures": 162,
+      "failed_at": "2026-12-02T19:28:48.850Z",
+      "failures": 163,
       "terminal": false,
-      "retry_at": "2026-12-02T19:28:06.297Z"
+      "retry_at": "2026-12-02T22:28:48.850Z"
     },
     "DVYxOCkE-C6": {
       "collector_version": 14,
@@ -32855,10 +32870,10 @@
     "De68xAPIpC0": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:29:13.468Z",
-      "failures": 154,
+      "failed_at": "2026-12-02T19:29:54.420Z",
+      "failures": 155,
       "terminal": false,
-      "retry_at": "2026-12-02T19:29:13.468Z"
+      "retry_at": "2026-12-02T22:29:54.420Z"
     },
     "De2bjs0zES3": {
       "collector_version": 14,
@@ -33223,10 +33238,10 @@
     "DfMJOXmNKiX": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:19:34.602Z",
-      "failures": 163,
+      "failed_at": "2026-12-02T19:22:05.663Z",
+      "failures": 164,
       "terminal": false,
-      "retry_at": "2026-12-02T19:19:34.602Z"
+      "retry_at": "2026-12-02T22:22:05.663Z"
     },
     "DfMI2rZNb1j": {
       "collector_version": 14,
@@ -33583,18 +33598,18 @@
     "DZu0xWki6Qw": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:20:50.142Z",
-      "failures": 158,
+      "failed_at": "2026-12-02T19:23:04.907Z",
+      "failures": 159,
       "terminal": false,
-      "retry_at": "2026-12-02T19:20:50.144Z"
+      "retry_at": "2026-12-02T22:23:04.907Z"
     },
     "DZsy5eRi0sy": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:21:18.475Z",
-      "failures": 158,
+      "failed_at": "2026-12-02T19:23:12.092Z",
+      "failures": 159,
       "terminal": false,
-      "retry_at": "2026-12-02T19:21:18.476Z"
+      "retry_at": "2026-12-02T22:23:12.092Z"
     },
     "DZmgjHZiYoW": {
       "collector_version": 14,
@@ -33615,10 +33630,10 @@
     "DZK0oboCxK4": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:21:42.748Z",
-      "failures": 158,
+      "failed_at": "2026-12-02T19:23:38.576Z",
+      "failures": 159,
       "terminal": false,
-      "retry_at": "2026-12-02T19:21:42.748Z"
+      "retry_at": "2026-12-02T22:23:38.577Z"
     },
     "DYzEaNTCGIa": {
       "collector_version": 14,
@@ -33807,10 +33822,10 @@
     "DXNCiAZgK3N": {
       "collector_version": 14,
       "error": "Rendered Reel failed video/audio/duration QA",
-      "failed_at": "2026-12-02T16:40:33.062Z",
-      "failures": 145,
+      "failed_at": "2026-12-02T19:45:30.527Z",
+      "failures": 146,
       "terminal": false,
-      "retry_at": "2026-12-02T19:40:33.062Z"
+      "retry_at": "2026-12-02T22:45:30.528Z"
     },
     "DXMMVU5CA2s": {
       "collector_version": 14,
@@ -33871,10 +33886,10 @@
     "DfPcRCjhJbP": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:43:02.489Z",
-      "failures": 145,
+      "failed_at": "2026-12-02T19:48:14.081Z",
+      "failures": 146,
       "terminal": false,
-      "retry_at": "2026-12-02T19:43:02.489Z"
+      "retry_at": "2026-12-02T22:48:14.084Z"
     },
     "DfR2OgZttOp": {
       "collector_version": 14,
@@ -34095,10 +34110,10 @@
     "DfSoOPEytqP": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:41:05.339Z",
-      "failures": 144,
+      "failed_at": "2026-12-02T19:46:03.098Z",
+      "failures": 145,
       "terminal": false,
-      "retry_at": "2026-12-02T19:41:05.339Z"
+      "retry_at": "2026-12-02T22:46:03.100Z"
     },
     "DX2ZGKkCqFh": {
       "collector_version": 14,
@@ -34303,10 +34318,10 @@
     "DfTphLrNZNH": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DfTphLrNZNH-capture-diagnostic.json",
-      "failed_at": "2026-12-02T16:32:05.424Z",
-      "failures": 145,
+      "failed_at": "2026-12-02T19:33:38.109Z",
+      "failures": 146,
       "terminal": false,
-      "retry_at": "2026-12-02T19:32:05.425Z"
+      "retry_at": "2026-12-02T22:33:38.109Z"
     },
     "DfTpcGgtRZ-": {
       "collector_version": 14,
@@ -34999,10 +35014,10 @@
     "DfYn_fQNRFd": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:47:39.303Z",
-      "failures": 135,
+      "failed_at": "2026-12-02T19:52:37.920Z",
+      "failures": 136,
       "terminal": false,
-      "retry_at": "2026-12-02T19:47:39.303Z"
+      "retry_at": "2026-12-02T22:52:37.920Z"
     },
     "DfYn7rCt125": {
       "collector_version": 14,
@@ -35143,34 +35158,34 @@
     "DQHl8mSjPIW": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:32:13.303Z",
-      "failures": 131,
+      "failed_at": "2026-12-02T19:33:45.122Z",
+      "failures": 132,
       "terminal": false,
-      "retry_at": "2026-12-02T19:32:13.303Z"
+      "retry_at": "2026-12-02T22:33:45.122Z"
     },
     "DQFBYYcAgcg": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:36:33.818Z",
-      "failures": 131,
+      "failed_at": "2026-12-02T19:41:15.641Z",
+      "failures": 132,
       "terminal": false,
-      "retry_at": "2026-12-02T19:36:33.818Z"
+      "retry_at": "2026-12-02T22:41:15.641Z"
     },
     "DPzCA8UAtIN": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:36:40.952Z",
-      "failures": 131,
+      "failed_at": "2026-12-02T19:41:22.695Z",
+      "failures": 132,
       "terminal": false,
-      "retry_at": "2026-12-02T19:36:40.952Z"
+      "retry_at": "2026-12-02T22:41:22.695Z"
     },
     "DPhI3OzAZsO": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:36:48.063Z",
-      "failures": 131,
+      "failed_at": "2026-12-02T19:41:29.841Z",
+      "failures": 132,
       "terminal": false,
-      "retry_at": "2026-12-02T19:36:48.063Z"
+      "retry_at": "2026-12-02T22:41:29.841Z"
     },
     "DPMXTYdgkTN": {
       "collector_version": 14,
@@ -35191,10 +35206,10 @@
     "DOq37Irgmsm": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:36:54.859Z",
-      "failures": 131,
+      "failed_at": "2026-12-02T19:41:36.672Z",
+      "failures": 132,
       "terminal": false,
-      "retry_at": "2026-12-02T19:36:54.859Z"
+      "retry_at": "2026-12-02T22:41:36.672Z"
     },
     "DOl8uDdAo2i": {
       "collector_version": 14,
@@ -35215,10 +35230,10 @@
     "DOOr5R8ggVS": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:39:54.051Z",
-      "failures": 130,
+      "failed_at": "2026-12-02T19:44:37.254Z",
+      "failures": 131,
       "terminal": false,
-      "retry_at": "2026-12-02T19:39:54.051Z"
+      "retry_at": "2026-12-02T22:44:37.255Z"
     },
     "DOL90tsghly": {
       "collector_version": 14,
@@ -35247,10 +35262,10 @@
     "DNn9gZ6iEeT": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:40:41.025Z",
-      "failures": 129,
+      "failed_at": "2026-12-02T19:45:38.401Z",
+      "failures": 130,
       "terminal": false,
-      "retry_at": "2026-12-02T19:40:41.028Z"
+      "retry_at": "2026-12-02T22:45:38.401Z"
     },
     "Dfcp95Zz6f8": {
       "collector_version": 14,
@@ -35263,10 +35278,10 @@
     "DNd0mmFCzsU": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:40:48.854Z",
-      "failures": 124,
+      "failed_at": "2026-12-02T19:45:45.684Z",
+      "failures": 125,
       "terminal": false,
-      "retry_at": "2026-12-02T19:40:48.855Z"
+      "retry_at": "2026-12-02T22:45:45.685Z"
     },
     "DNWHT2QsB_7": {
       "collector_version": 14,
@@ -35991,10 +36006,10 @@
     "Dfpg5SORxLK": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-02T16:16:45.403Z",
-      "failures": 117,
+      "failed_at": "2026-12-02T19:17:29.174Z",
+      "failures": 118,
       "terminal": false,
-      "retry_at": "2026-12-02T19:16:45.405Z"
+      "retry_at": "2026-12-02T22:17:29.174Z"
     },
     "DfkfcIyRHTD": {
       "collector_version": 14,
@@ -37071,10 +37086,10 @@
     "Df89QjJNzHO": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:47:57.679Z",
-      "failures": 76,
+      "failed_at": "2026-12-02T19:52:57.057Z",
+      "failures": 77,
       "terminal": false,
-      "retry_at": "2026-12-02T19:47:57.679Z"
+      "retry_at": "2026-12-02T22:52:57.057Z"
     },
     "Df86XsJtysU": {
       "collector_version": 14,
@@ -37295,10 +37310,10 @@
     "DgBPU7ry8rb": {
       "collector_version": 14,
       "error": "Video exceeds GitHub media size limit",
-      "failed_at": "2026-12-02T16:48:03.818Z",
-      "failures": 66,
+      "failed_at": "2026-12-02T19:54:14.718Z",
+      "failures": 67,
       "terminal": false,
-      "retry_at": "2026-12-02T19:48:03.818Z"
+      "retry_at": "2026-12-02T22:54:14.720Z"
     },
     "DgBPTWCSK67": {
       "collector_version": 14,
@@ -37703,10 +37718,10 @@
     "DgEVM_Lt_bt": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:48:22.563Z",
-      "failures": 59,
+      "failed_at": "2026-12-02T19:54:35.654Z",
+      "failures": 60,
       "terminal": false,
-      "retry_at": "2026-12-02T19:48:22.563Z"
+      "retry_at": "2026-12-02T22:54:35.654Z"
     },
     "DgEVQGXtNYH": {
       "collector_version": 14,
@@ -37735,10 +37750,10 @@
     "DgEUzbaN5cM": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:48:41.268Z",
-      "failures": 59,
+      "failed_at": "2026-12-02T19:54:54.448Z",
+      "failures": 60,
       "terminal": false,
-      "retry_at": "2026-12-02T19:48:41.268Z"
+      "retry_at": "2026-12-02T22:54:54.449Z"
     },
     "DgEUhtCt2Dl": {
       "collector_version": 14,
@@ -38015,10 +38030,10 @@
     "DgIMvQnga2w": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-02T16:46:59.436Z",
-      "failures": 52,
+      "failed_at": "2026-12-02T19:51:42.679Z",
+      "failures": 53,
       "terminal": false,
-      "retry_at": "2026-12-02T19:46:59.436Z"
+      "retry_at": "2026-12-02T22:51:42.679Z"
     },
     "DgH6UAugKO-": {
       "collector_version": 14,
@@ -38103,10 +38118,10 @@
     "DgJlId3txg1": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:48:59.723Z",
-      "failures": 48,
+      "failed_at": "2026-12-02T19:55:13.916Z",
+      "failures": 49,
       "terminal": false,
-      "retry_at": "2026-12-02T19:48:59.723Z"
+      "retry_at": "2026-12-02T22:55:13.919Z"
     },
     "DgJlPFetGHu": {
       "collector_version": 14,
@@ -38119,10 +38134,10 @@
     "DgJlDpxNZvI": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:49:18.119Z",
-      "failures": 48,
+      "failed_at": "2026-12-02T19:55:33.726Z",
+      "failures": 49,
       "terminal": false,
-      "retry_at": "2026-12-02T19:49:18.119Z"
+      "retry_at": "2026-12-02T22:55:33.726Z"
     },
     "DgJk2AYtmt9": {
       "collector_version": 14,
@@ -38319,10 +38334,10 @@
     "DgJik6cN8Is": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-02T16:49:36.650Z",
-      "failures": 48,
+      "failed_at": "2026-12-02T19:55:52.608Z",
+      "failures": 49,
       "terminal": false,
-      "retry_at": "2026-12-02T19:49:36.650Z"
+      "retry_at": "2026-12-02T22:55:52.608Z"
     },
     "DgJiinaNpFq": {
       "collector_version": 14,
@@ -38655,10 +38670,10 @@
     "Dgc2sY0ujAy": {
       "collector_version": 14,
       "error": "Source caption has no explicit movie or television title",
-      "failed_at": "2026-12-02T17:44:23.129Z",
-      "failures": 1,
-      "terminal": false,
-      "retry_at": "2026-12-02T18:14:23.129Z"
+      "failed_at": "2026-12-02T18:14:26.644Z",
+      "failures": 2,
+      "terminal": true,
+      "retry_at": null
     }
   },
   "candidates": {
@@ -60736,23 +60751,28 @@
       "handle": "film.fission",
       "url": "https://www.instagram.com/film.fission/reel/DgdGX1iyUku/",
       "shortcode": "DgdGX1iyUku"
+    },
+    "DgdMYViN8SL": {
+      "handle": "fuckinggoodmovies",
+      "url": "https://www.instagram.com/fuckinggoodmovies/reel/DgdMYViN8SL/",
+      "shortcode": "DgdMYViN8SL"
     }
   },
   "discovery_depth": {
-    "reelgoodmovies": 70,
-    "thecinemanerd.ig": 60,
-    "theacenyc": 60,
-    "the_goodfilms": 70,
-    "film.fission": 70,
-    "ellsoriaa": 70,
-    "relatedfilms": 20,
-    "uneedmink": 30,
-    "cinemoviie": 40,
-    "filmreelsvault": 50,
-    "fuckinggoodmovies": 40,
-    "movie_vault_4u": 50,
-    "popcorncutzz": 50,
-    "cinamagiraffe41": 50,
-    "primefilmtv": 50
+    "reelgoodmovies": 80,
+    "thecinemanerd.ig": 70,
+    "theacenyc": 70,
+    "the_goodfilms": 80,
+    "film.fission": 80,
+    "ellsoriaa": 20,
+    "relatedfilms": 40,
+    "uneedmink": 50,
+    "cinemoviie": 60,
+    "filmreelsvault": 70,
+    "fuckinggoodmovies": 60,
+    "movie_vault_4u": 60,
+    "popcorncutzz": 60,
+    "cinamagiraffe41": 60,
+    "primefilmtv": 60
   }
 }
