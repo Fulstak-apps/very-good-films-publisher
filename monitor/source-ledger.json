@@ -20411,6 +20411,12 @@
       "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/Dgcy5GKAdmw/",
       "queued_at": "2026-12-02T17:13:47.580Z",
       "asset_sha256": "9964887b0d35aeb9972c1b824b23e3512bfd97ec03c3ff0c47c0e16f6d7f39ba"
+    },
+    "DgchkuYxCvm": {
+      "source_handle": "popcorncutzz",
+      "source_url": "https://www.instagram.com/popcorncutzz/reel/DgchkuYxCvm/",
+      "queued_at": "2026-12-02T17:25:17.022Z",
+      "asset_sha256": "640d4486874cd9cad378b24f0ace87fa6c46f9165ffe6ab43de8296e687676ed"
     }
   },
   "checks": {
@@ -20457,10 +20463,10 @@
       "checked_at": "2026-12-02T17:12:46.802Z"
     },
     "movie_vault_4u": {
-      "checked_at": "2026-12-02T09:21:07.559Z"
+      "checked_at": "2026-12-02T17:18:02.133Z"
     },
     "popcorncutzz": {
-      "checked_at": "2026-12-02T09:26:13.542Z"
+      "checked_at": "2026-12-02T17:23:09.477Z"
     },
     "cinamagiraffe41": {
       "checked_at": "2026-12-02T09:31:16.906Z"
@@ -20470,26 +20476,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-01T04:24:54.712Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 128,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T04:25:23.294Z"
-    },
-    {
-      "started_at": "2026-12-01T04:30:01.498Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 168,
-      "attempts": 0,
-      "inventory": 4394,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-01T04:30:38.191Z"
-    },
     {
       "started_at": "2026-12-01T04:35:08.259Z",
       "queued": [],
@@ -25826,9 +25812,37 @@
       "inventory": 4408,
       "status": "candidates_on_hold",
       "finished_at": "2026-12-02T17:07:46.211Z"
+    },
+    {
+      "started_at": "2026-12-02T17:12:17.527Z",
+      "queued": [
+        "Dgcy5GKAdmw"
+      ],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DgcVsChgcTs/",
+          "stage": "capture_or_queue",
+          "error": "Source caption has no explicit movie or television title"
+        }
+      ],
+      "discovered": 128,
+      "attempts": 2,
+      "inventory": 4410,
+      "status": "queued",
+      "finished_at": "2026-12-02T17:14:02.534Z"
+    },
+    {
+      "started_at": "2026-12-02T17:17:25.282Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 168,
+      "attempts": 0,
+      "inventory": 4410,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-02T17:18:02.148Z"
     }
   ],
-  "next_account_index": 11,
+  "next_account_index": 13,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -38589,6 +38603,14 @@
       "failures": 1,
       "terminal": true,
       "retry_at": null
+    },
+    "DgcVsChgcTs": {
+      "collector_version": 14,
+      "error": "Source caption has no explicit movie or television title",
+      "failed_at": "2026-12-02T17:14:02.512Z",
+      "failures": 1,
+      "terminal": false,
+      "retry_at": "2026-12-02T17:44:02.512Z"
     }
   },
   "candidates": {
@@ -60641,6 +60663,21 @@
       "handle": "fuckinggoodmovies",
       "url": "https://www.instagram.com/fuckinggoodmovies/reel/DgcVsChgcTs/",
       "shortcode": "DgcVsChgcTs"
+    },
+    "DgchkuYxCvm": {
+      "handle": "popcorncutzz",
+      "url": "https://www.instagram.com/popcorncutzz/reel/DgchkuYxCvm/",
+      "shortcode": "DgchkuYxCvm"
+    },
+    "DgceZYARB4k": {
+      "handle": "popcorncutzz",
+      "url": "https://www.instagram.com/popcorncutzz/reel/DgceZYARB4k/",
+      "shortcode": "DgceZYARB4k"
+    },
+    "DgcYYLFxPQH": {
+      "handle": "popcorncutzz",
+      "url": "https://www.instagram.com/popcorncutzz/reel/DgcYYLFxPQH/",
+      "shortcode": "DgcYYLFxPQH"
     }
   },
   "discovery_depth": {
@@ -60655,8 +60692,8 @@
     "cinemoviie": 40,
     "filmreelsvault": 50,
     "fuckinggoodmovies": 40,
-    "movie_vault_4u": 40,
-    "popcorncutzz": 40,
+    "movie_vault_4u": 50,
+    "popcorncutzz": 50,
     "cinamagiraffe41": 40,
     "primefilmtv": 40
   }
