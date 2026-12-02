@@ -244162,6 +244162,78 @@
       "discovered_at": "2026-12-02T18:03:58.693Z",
       "key": "b6670d1184a1977688882f4ee0706c9627f98646dbb30ca0c6d87abdd6854977",
       "metadata_retry_at": "2026-12-03T02:12:17.822Z"
+    },
+    {
+      "kind": "source_repost",
+      "film": {
+        "id": "instagram:DgdMYViN8SL",
+        "title": "@fuckinggoodmovies clip"
+      },
+      "scene": {
+        "id": "DgdMYViN8SL",
+        "start": 0,
+        "end": 57.28
+      },
+      "source_post_url": "https://www.instagram.com/fuckinggoodmovies/reel/DgdMYViN8SL/",
+      "source_caption": "The look on her face when she realized what she just said to him. 🤣\n\nJohn Wayne’s parenting philosophy in Hondo (1953). They certainly don’t make swimming instructors like this anymore…\n\n#hondo #johnwayne #cowboy",
+      "source_details": {
+        "title_hint": "Hondo",
+        "year": 1953,
+        "source_title": "Hondo",
+        "source_year": 1953,
+        "structured_title_evidence": false,
+        "version": "source-caption-film-info-v8",
+        "identity_verified": true,
+        "title": "Hondo",
+        "type": "movie",
+        "director": "John Farrow",
+        "cast": [
+          "John Wayne",
+          "Geraldine Page",
+          "Ward Bond"
+        ],
+        "synopsis": "Hondo is a 1953 Warnercolor three-dimensional (3D) Western film directed by John Farrow and starring John Wayne and Geraldine Page. The screenplay is based on the 1952 Collier's short story \"The Gift of Cochise\" by Louis L'Amour. The supporting cast features Ward Bond, James Arness, and Leo Gordon. The shoot went over schedule, and Farrow had to leave the production, as he was contractually obligated to direct another movie. The final scenes featuring the Apache attack on the circled wagons of the Army and settlers were shot by John Ford, whom Wayne had asked to finish the film; Ford was not credited for this work.",
+        "metadata_source": "https://en.wikipedia.org/wiki/Hondo_(film)",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Hondo",
+          "source_year": 1953,
+          "catalog_title": "Hondo",
+          "catalog_year": 1953,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
+      },
+      "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261202/8bb8c819ce680cba82aea1a35ab5d9a4a44343d4e757609fdb2d1464f4346f50.mp4?download=1",
+      "asset_sha256": "8bb8c819ce680cba82aea1a35ab5d9a4a44343d4e757609fdb2d1464f4346f50",
+      "qa": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 57.214,
+        "audio": "aac",
+        "video": "h264",
+        "frame_preserved": true,
+        "layout": "full-frame-letterbox-v1",
+        "leading_black_trim_seconds": 0,
+        "first_frame_content": true,
+        "source_verified": true,
+        "media_verified": true,
+        "branding": "very-good-films-only-v1",
+        "reviewed_at": "2026-12-02T20:14:30.715Z",
+        "source_duration": 57.28077,
+        "media_match_method": "unique-complete-stream-duration-dimensions-v1"
+      },
+      "caption_style": "source_repost",
+      "metadata_pending": false,
+      "status": "ready",
+      "discovered_at": "2026-12-02T20:17:23.894Z",
+      "key": "c605d96b5c9ecbbe81a9142abe1f82287eb7edcc54a4f21e4e1420ac887d6350"
     }
   ],
   "discovery": [],
