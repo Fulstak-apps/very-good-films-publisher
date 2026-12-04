@@ -244430,6 +244430,79 @@
       "discovered_at": "2026-12-04T00:15:08.013Z",
       "key": "019e5c268feb49747812b29c83e770467601fd9c2412097e63bbb797454b9ef6",
       "metadata_retry_at": "2026-12-04T23:52:54.965Z"
+    },
+    {
+      "kind": "source_repost",
+      "film": {
+        "id": "instagram:DgiR1aeNFqr",
+        "title": "@fuckinggoodmovies clip"
+      },
+      "scene": {
+        "id": "DgiR1aeNFqr",
+        "start": 0,
+        "end": 29.904
+      },
+      "source_post_url": "https://www.instagram.com/fuckinggoodmovies/reel/DgiR1aeNFqr/",
+      "source_caption": "The movie title “I, Origins” has several meanings: “I” for “me/myself”, but also “I” pronounced [ai] similar to “eye”. Eyes are the main subject of the story.\n\nRate this movie out of ten. 🔟",
+      "source_details": {
+        "title_hint_verified": "I, Origins",
+        "title_hint": "I, Origins",
+        "year": 2014,
+        "media_type_hint": "movie",
+        "source_title": "I, Origins",
+        "structured_title_evidence": false,
+        "version": "source-caption-film-info-v8",
+        "identity_verified": true,
+        "title": "I Origins",
+        "type": "movie",
+        "director": "Mike Cahill",
+        "cast": [
+          "Archie Panjabi",
+          "Astrid Berges-Frisbey",
+          "Brit Marling"
+        ],
+        "synopsis": "I Origins is a 2014 American science fiction romantic drama film written and directed by Mike Cahill. The independent production premiered at the 2014 Sundance Film Festival on January 18, 2014. It is distributed by Fox Searchlight Pictures, and opened in limited release on July 18, 2014. It won the Best Feature Length Film Award at the Festival Internacional de Cinema Fantàstic de Catalunya on October 11, 2014.",
+        "metadata_source": "https://en.wikipedia.org/wiki/I_Origins",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "I, Origins",
+          "source_year": null,
+          "catalog_title": "I Origins",
+          "catalog_year": 2014,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_type_match"
+          ]
+        }
+      },
+      "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261204/1bde093b42fa2093cba441217c89c492666d2ba64d293dc6276f74f355d7bba4.mp4?download=1",
+      "asset_sha256": "1bde093b42fa2093cba441217c89c492666d2ba64d293dc6276f74f355d7bba4",
+      "qa": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 29.814,
+        "audio": "aac",
+        "video": "h264",
+        "frame_preserved": true,
+        "layout": "full-frame-letterbox-v1",
+        "leading_black_trim_seconds": 0,
+        "first_frame_content": true,
+        "source_verified": true,
+        "media_verified": true,
+        "branding": "very-good-films-only-v1",
+        "reviewed_at": "2026-12-04T17:56:05.523Z",
+        "source_duration": 29.904444,
+        "media_match_method": "unique-complete-stream-duration-dimensions-v1"
+      },
+      "caption_style": "source_repost",
+      "metadata_pending": false,
+      "status": "ready",
+      "discovered_at": "2026-12-04T17:57:58.484Z",
+      "key": "af44c1b98a11800a816501cf003b8601f66153ae2665a18ea6feeef992e4a53d"
     }
   ],
   "discovery": [],
