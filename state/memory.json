@@ -221227,7 +221227,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T07:09:48.238Z",
-      "key": "aa7827f44beeb698fae6531a0ec5b246ae3cae5bb0a96fa14437566ebcb23595"
+      "key": "aa7827f44beeb698fae6531a0ec5b246ae3cae5bb0a96fa14437566ebcb23595",
+      "metadata_retry_at": "2026-12-05T11:41:26.392Z"
     },
     {
       "kind": "source_repost",
@@ -221278,7 +221279,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T07:37:50.427Z",
-      "key": "22551a145811bc6fc8ae3a5c03065eae742d3d6abc8b8cb6d8df60bbeab62d97"
+      "key": "22551a145811bc6fc8ae3a5c03065eae742d3d6abc8b8cb6d8df60bbeab62d97",
+      "metadata_retry_at": "2026-12-05T11:41:26.117Z"
     },
     {
       "kind": "source_repost",
@@ -221495,7 +221497,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T08:53:01.471Z",
-      "key": "ab64b0f8f32312500d4b06e1f055b982c9d386aa788f90a1017883e909dcd595"
+      "key": "ab64b0f8f32312500d4b06e1f055b982c9d386aa788f90a1017883e909dcd595",
+      "metadata_retry_at": "2026-12-05T11:41:25.677Z"
     },
     {
       "kind": "source_repost",
@@ -221735,7 +221738,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T09:03:12.241Z",
-      "key": "2063d03da38ffe9e83819917d37586cd70565d147288500d25136b1f9929746b"
+      "key": "2063d03da38ffe9e83819917d37586cd70565d147288500d25136b1f9929746b",
+      "metadata_retry_at": "2026-12-05T11:41:25.191Z"
     },
     {
       "kind": "source_repost",
@@ -221788,7 +221792,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T09:08:33.312Z",
-      "key": "57bf8a2fa3be3b171d421d4ffdbb8edf8f03cbdf37d5a0b3aef3a5cf420c1e14"
+      "key": "57bf8a2fa3be3b171d421d4ffdbb8edf8f03cbdf37d5a0b3aef3a5cf420c1e14",
+      "metadata_retry_at": "2026-12-05T11:41:24.885Z"
     },
     {
       "kind": "source_repost",
@@ -221980,8 +221985,33 @@
         "source_year": 1979,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "Breaking Away"
+        "identity_verified": true,
+        "title_hint_verified": "Breaking Away",
+        "title": "Breaking Away",
+        "type": "movie",
+        "director": "Peter Yates",
+        "cast": [
+          "Dennis Christopher",
+          "Dennis Quaid",
+          "Daniel Stern"
+        ],
+        "synopsis": "Breaking Away is a 1979 American coming-of-age comedy-drama film produced and directed by Peter Yates and written by Steve Tesich. It follows a group of four male teenagers in Bloomington, Indiana, who have recently graduated from high school. The film stars Dennis Christopher, Dennis Quaid, Daniel Stern (in his film debut), Jackie Earle Haley, Barbara Barrie, Paul Dooley, and Robyn Douglass. Breaking Away won the 1979 Academy Award for Best Original Screenplay for Tesich, and received nominations in four other categories, including Best Picture and Best Supporting Actress (Barbara Barrie). It also won the 1979 Golden Globe Award for Best Film (Comedy or Musical) and received nominations in ",
+        "metadata_source": "https://en.wikipedia.org/wiki/Breaking_Away",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Breaking Away",
+          "source_year": 1979,
+          "catalog_title": "Breaking Away",
+          "catalog_year": 1979,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261113/947e4fe3e3b0959773fcd32432836e9f00f48e26e3846e4194ca1b831feddf0c.mp4?download=1",
       "asset_sha256": "947e4fe3e3b0959773fcd32432836e9f00f48e26e3846e4194ca1b831feddf0c",
@@ -222004,10 +222034,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-13T09:18:33.457Z",
-      "key": "58b58650e833054e25d7e1575754346772170d0fa24301351235558383bf2f48"
+      "key": "58b58650e833054e25d7e1575754346772170d0fa24301351235558383bf2f48",
+      "metadata_retry_at": "2026-12-05T11:41:24.485Z"
     },
     {
       "kind": "source_repost",
