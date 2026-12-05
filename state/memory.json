@@ -228726,7 +228726,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-19T01:04:55.713Z",
-      "key": "8063e3860ce551dd0399509e1344d90f887e4ec54d2f815ff82e886e442ec6d9"
+      "key": "8063e3860ce551dd0399509e1344d90f887e4ec54d2f815ff82e886e442ec6d9",
+      "metadata_retry_at": "2026-12-05T11:12:58.298Z"
     },
     {
       "kind": "source_repost",
@@ -228773,7 +228774,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-19T01:10:01.149Z",
-      "key": "3ec55d12082e8482d6ca179654af776223b10179924d4c0b66b06ec9903fa4db"
+      "key": "3ec55d12082e8482d6ca179654af776223b10179924d4c0b66b06ec9903fa4db",
+      "metadata_retry_at": "2026-12-05T11:12:57.912Z"
     },
     {
       "kind": "source_repost",
@@ -228907,7 +228909,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-19T02:21:23.091Z",
-      "key": "01ed2e231eaf6846a8c09067cd42d1f39fafc9079cada37bc7f37032201c857c"
+      "key": "01ed2e231eaf6846a8c09067cd42d1f39fafc9079cada37bc7f37032201c857c",
+      "metadata_retry_at": "2026-12-05T11:12:57.593Z"
     },
     {
       "kind": "source_repost",
@@ -228956,7 +228959,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-19T02:26:32.607Z",
-      "key": "fefd6a3d8b41a0d3e60e1334a04011df5c2329becfa5f6592155152ba6109415"
+      "key": "fefd6a3d8b41a0d3e60e1334a04011df5c2329becfa5f6592155152ba6109415",
+      "metadata_retry_at": "2026-12-05T11:12:57.321Z"
     },
     {
       "kind": "source_repost",
@@ -228979,16 +228983,33 @@
         "source_year": 1972,
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "cast": [
-          "Marlon Brando as Don Vito Corleone",
-          "the powerful head of a respected Italian-American crime family. Behind his image as a successful businessman",
-          "family man",
-          "Vito controls an extensive criminal empire built on loyalty",
-          "influence",
-          "and fear"
+          "Marlon Brando",
+          "Al Pacino",
+          "James Caan"
         ],
-        "title_hint_verified": "The Godfather"
+        "title_hint_verified": "The Godfather",
+        "title": "The Godfather",
+        "type": "movie",
+        "director": "Francis Ford Coppola",
+        "synopsis": "The Godfather is a 1972 American epic gangster film directed by Francis Ford Coppola, who co-wrote the screenplay with Mario Puzo based on Puzo's best-selling 1969 novel. The film features an ensemble cast that includes Marlon Brando, Al Pacino, James Caan, Richard Castellano, Robert Duvall, Sterling Hayden, John Marley, Richard Conte and Diane Keaton. It is the first installment in The Godfather trilogy, which chronicles the Corleone family under patriarch Vito Corleone (Brando) and the transformation of his youngest son, Michael Corleone (Pacino), from reluctant family outsider to ruthless Mafia boss. Paramount Pictures obtained the rights to the novel for $80,000, before it gained popular",
+        "metadata_source": "https://en.wikipedia.org/wiki/The_Godfather",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "The Godfather",
+          "source_year": 1972,
+          "catalog_title": "The Godfather",
+          "catalog_year": 1972,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261119/f3645929c3ea1eb75edb903e75fad7ebac82a44d39e8f6b3e30003c3584acfb6.mp4?download=1",
       "asset_sha256": "f3645929c3ea1eb75edb903e75fad7ebac82a44d39e8f6b3e30003c3584acfb6",
@@ -229011,10 +229032,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-19T02:37:08.755Z",
-      "key": "d1b62f3ed9af15da19eddbe9972671b6db999a18eb10a8b0a85a7342228399a8"
+      "key": "d1b62f3ed9af15da19eddbe9972671b6db999a18eb10a8b0a85a7342228399a8",
+      "metadata_retry_at": "2026-12-05T11:12:57.184Z"
     },
     {
       "kind": "source_repost",
@@ -229063,7 +229084,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-19T02:42:24.711Z",
-      "key": "2320cee4e3919e13f47096b2199bebc4b9fa0d8f8b2c32ded50728b6fd721234"
+      "key": "2320cee4e3919e13f47096b2199bebc4b9fa0d8f8b2c32ded50728b6fd721234",
+      "metadata_retry_at": "2026-12-05T11:12:56.729Z"
     },
     {
       "kind": "source_repost",
