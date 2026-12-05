@@ -120610,7 +120610,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-20T21:36:46.577Z",
       "key": "e97758b28faba8e2c5227f4c487e27bbac15435b0e1d761aed369a588a82ced5",
-      "metadata_retry_at": "2026-10-29T23:46:46.493Z"
+      "metadata_retry_at": "2026-12-05T21:57:40.302Z"
     },
     {
       "kind": "source_repost",
@@ -120661,7 +120661,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-20T21:36:47.374Z",
       "key": "d768078a47c9006550c40eb957f644e08d64c42fcc29ff7cc9619a9f01ed42fd",
-      "metadata_retry_at": "2026-10-29T23:46:46.510Z"
+      "metadata_retry_at": "2026-12-05T21:57:40.973Z"
     },
     {
       "kind": "source_repost",
@@ -120711,7 +120711,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-20T21:48:54.211Z",
       "key": "507abb61fdc8daea61e85db60642fede362a66ffdc91b79b3cd7a609e9cb8846",
-      "metadata_retry_at": "2026-10-29T23:46:46.527Z"
+      "metadata_retry_at": "2026-12-05T21:57:41.148Z"
     },
     {
       "kind": "source_repost",
@@ -121634,8 +121634,33 @@
         "source_year": 1972,
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "The Godfather"
+        "identity_verified": true,
+        "title_hint_verified": "The Godfather",
+        "title": "The Godfather",
+        "type": "movie",
+        "director": "Francis Ford Coppola",
+        "cast": [
+          "Marlon Brando",
+          "Al Pacino",
+          "James Caan"
+        ],
+        "synopsis": "The Godfather is a 1972 American epic gangster film directed by Francis Ford Coppola, who co-wrote the screenplay with Mario Puzo based on Puzo's best-selling 1969 novel. The film features an ensemble cast that includes Marlon Brando, Al Pacino, James Caan, Richard Castellano, Robert Duvall, Sterling Hayden, John Marley, Richard Conte and Diane Keaton. It is the first installment in The Godfather trilogy, which chronicles the Corleone family under patriarch Vito Corleone (Brando) and the transformation of his youngest son, Michael Corleone (Pacino), from reluctant family outsider to ruthless Mafia boss. Paramount Pictures obtained the rights to the novel for $80,000, before it gained popular",
+        "metadata_source": "https://en.wikipedia.org/wiki/The_Godfather",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "The Godfather",
+          "source_year": 1972,
+          "catalog_title": "The Godfather",
+          "catalog_year": 1972,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261021/2b770344703a71a6190cbdad0935d7db9f85b6fd6d42d6b8af480a544e6451e9.mp4?download=1",
       "asset_sha256": "2b770344703a71a6190cbdad0935d7db9f85b6fd6d42d6b8af480a544e6451e9",
@@ -121658,11 +121683,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-21T00:40:34.235Z",
       "key": "d98c31dbd102ea26c023a57cb9bd3f719ce136c555ea8b10fdae7ec031eb66b2",
-      "metadata_retry_at": "2026-10-29T23:46:46.544Z"
+      "metadata_retry_at": "2026-12-05T21:57:42.035Z"
     },
     {
       "kind": "source_repost",
@@ -121787,7 +121811,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T01:08:15.680Z",
       "key": "4376e9512f0e2f548619ef871bfbb405116d530097471daa4217bf6782fa81fa",
-      "metadata_retry_at": "2026-10-29T23:46:46.561Z"
+      "metadata_retry_at": "2026-12-05T21:57:42.624Z"
     },
     {
       "kind": "source_repost",
