@@ -212281,7 +212281,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-07T09:30:32.281Z",
-      "key": "d46814f465e20aa02f10d9d5f3d9f87fa3091d7fdbad4ed488c873df057bfcea"
+      "key": "d46814f465e20aa02f10d9d5f3d9f87fa3091d7fdbad4ed488c873df057bfcea",
+      "metadata_retry_at": "2026-12-05T12:45:27.956Z"
     },
     {
       "kind": "source_repost",
@@ -212491,7 +212492,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-07T09:40:43.880Z",
-      "key": "5c0306ce1096b50964bd17d64391b490c1e6c88b98bf98d29f9b57e33a2ff7bf"
+      "key": "5c0306ce1096b50964bd17d64391b490c1e6c88b98bf98d29f9b57e33a2ff7bf",
+      "metadata_retry_at": "2026-12-05T12:45:27.713Z"
     },
     {
       "kind": "source_repost",
@@ -212595,8 +212597,33 @@
         "source_year": 1957,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "Funny Face (1957)"
+        "identity_verified": true,
+        "title_hint_verified": "Funny Face (1957)",
+        "title": "Funny Face",
+        "type": "movie",
+        "director": "Stanley Donen",
+        "cast": [
+          "Audrey Hepburn",
+          "Fred Astaire",
+          "Kay Thompson"
+        ],
+        "synopsis": "Funny Face is a 1957 American musical romantic comedy film directed by Stanley Donen and written by Leonard Gershe, containing assorted songs by George and Ira Gershwin. Although having the same title as the 1927 Broadway musical Funny Face by the Gershwin brothers, and featuring the same male star (Fred Astaire), the plot is completely different and only four of the songs from the stage musical are included. Alongside Astaire, the film stars Audrey Hepburn and Kay Thompson.",
+        "metadata_source": "https://en.wikipedia.org/wiki/Funny_Face",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Funny Face",
+          "source_year": 1957,
+          "catalog_title": "Funny Face",
+          "catalog_year": 1957,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261107/14c9a5de0c70251c8c8a15fa0a3262de856976237d9c2dfac3420fb7ea635411.mp4?download=1",
       "asset_sha256": "14c9a5de0c70251c8c8a15fa0a3262de856976237d9c2dfac3420fb7ea635411",
@@ -212619,10 +212646,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-07T09:50:54.856Z",
-      "key": "0d1e3ee585bcd3ff7651df07edbd2e0bc6a8e7f7ee3278f0428b4e194f94a3fc"
+      "key": "0d1e3ee585bcd3ff7651df07edbd2e0bc6a8e7f7ee3278f0428b4e194f94a3fc",
+      "metadata_retry_at": "2026-12-05T12:45:27.165Z"
     },
     {
       "kind": "source_repost",
@@ -212669,7 +212696,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-07T09:50:55.014Z",
-      "key": "1571c6ac05982ce467e5a7e0228e36fbd801097486ac5fd97221ecac7325ad5d"
+      "key": "1571c6ac05982ce467e5a7e0228e36fbd801097486ac5fd97221ecac7325ad5d",
+      "metadata_retry_at": "2026-12-05T12:45:26.309Z"
     },
     {
       "kind": "source_repost",
@@ -212798,7 +212826,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-07T17:03:43.435Z",
-      "key": "fff857784d276b9263a2b8895022bfa0151c3dee1f6c58801879c277a51b193f"
+      "key": "fff857784d276b9263a2b8895022bfa0151c3dee1f6c58801879c277a51b193f",
+      "metadata_retry_at": "2026-12-05T12:45:26.126Z"
     },
     {
       "kind": "source_repost",
