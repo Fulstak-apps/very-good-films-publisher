@@ -207637,7 +207637,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-06T01:02:48.161Z",
-      "key": "d58f27d325e670e52103d768bbfc437feaf1e8dce3d7d33b5f00034d0032d6c0"
+      "key": "d58f27d325e670e52103d768bbfc437feaf1e8dce3d7d33b5f00034d0032d6c0",
+      "metadata_retry_at": "2026-12-05T13:05:57.860Z"
     },
     {
       "kind": "source_repost",
@@ -208021,21 +208022,33 @@
         "source_year": 1979,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "cast": [
           "Dennis Christopher",
           "Dennis Quaid",
-          "Daniel Stern",
-          "Jackie Earle Haley",
-          "and Barbara Barrie",
-          "the film received five Academy Award nominations",
-          "including Best Picture",
-          "and won the Oscar for Best Original Screenplay. Celebrated for its authentic portrayal of working-class youth",
-          "memorable performances",
-          "and inspiring cycling sequences",
-          "it remains one of the most acclaimed coming-of-age sports films of the 1970s"
+          "Daniel Stern"
         ],
-        "title_hint_verified": "Breaking Away"
+        "title_hint_verified": "Breaking Away",
+        "title": "Breaking Away",
+        "type": "movie",
+        "director": "Peter Yates",
+        "synopsis": "Breaking Away is a 1979 American coming-of-age comedy-drama film produced and directed by Peter Yates and written by Steve Tesich. It follows a group of four male teenagers in Bloomington, Indiana, who have recently graduated from high school. The film stars Dennis Christopher, Dennis Quaid, Daniel Stern (in his film debut), Jackie Earle Haley, Barbara Barrie, Paul Dooley, and Robyn Douglass. Breaking Away won the 1979 Academy Award for Best Original Screenplay for Tesich, and received nominations in four other categories, including Best Picture and Best Supporting Actress (Barbara Barrie). It also won the 1979 Golden Globe Award for Best Film (Comedy or Musical) and received nominations in ",
+        "metadata_source": "https://en.wikipedia.org/wiki/Breaking_Away",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Breaking Away",
+          "source_year": 1979,
+          "catalog_title": "Breaking Away",
+          "catalog_year": 1979,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261106/7a954add5b932fa60e6e1c501557c74427cc19ca2c89178683c8d81e9c8902b1.mp4?download=1",
       "asset_sha256": "7a954add5b932fa60e6e1c501557c74427cc19ca2c89178683c8d81e9c8902b1",
@@ -208058,10 +208071,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-06T02:35:04.642Z",
-      "key": "22299e71cec2556c8867b3e23bf4ea19c31f1b203a2c01f811a42d384c4c1806"
+      "key": "22299e71cec2556c8867b3e23bf4ea19c31f1b203a2c01f811a42d384c4c1806",
+      "metadata_retry_at": "2026-12-05T13:05:57.485Z"
     },
     {
       "kind": "source_repost",
@@ -208199,7 +208212,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-06T04:42:35.942Z",
-      "key": "6fa7a925230512247208fc4ece1cddbbb11a05f9208fca2231bffab628a028df"
+      "key": "6fa7a925230512247208fc4ece1cddbbb11a05f9208fca2231bffab628a028df",
+      "metadata_retry_at": "2026-12-05T13:05:57.079Z"
     },
     {
       "kind": "source_repost",
@@ -208248,7 +208262,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-06T04:42:36.300Z",
-      "key": "e545a53dfdffaee2d4994dcb8c6c516411531f96657f6cec06429d5a4f77a88d"
+      "key": "e545a53dfdffaee2d4994dcb8c6c516411531f96657f6cec06429d5a4f77a88d",
+      "metadata_retry_at": "2026-12-05T13:05:56.813Z"
     },
     {
       "kind": "source_repost",
