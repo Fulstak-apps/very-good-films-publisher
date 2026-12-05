@@ -147,6 +147,39 @@ async function wikiMetadata(base){
  return {...base,title,year,type,director,cast:cast.length?cast:(base.cast||[]),synopsis:extract.slice(0,700),metadata_source:`https://en.wikipedia.org/wiki/${encodeURIComponent(entry.title.replace(/ /g,'_'))}`,identity_verified:true,identity:{version:'source-catalog-identity-v2',method:'wikipedia_exact_title',source_title:base.source_title,source_year:base.source_year||null,catalog_title:title,catalog_year:year,catalog_type:type,exact_matches:exact.length,evidence:['caption_literal_title','catalog_exact_title',disambiguator]}};
 }
 
+export const sourceMetadataVersion='source-caption-film-info-v8';
+const metadataReviewHoldReasons=new Set([
+ 'Exact title, year, and media type must be verified before publishing',
+ 'Source identity must pass current three-way verification',
+]);
+export const releasableMetadataHold=(reason)=>typeof reason==='string'&&(reason.startsWith('Verified')||metadataReviewHoldReasons.has(reason));
+
+// Never spend the limited catalog lookup budget on already-settled items or
+// on candidates still cooling down. Rotate the review queue before taking
+// the batch so six old failures cannot permanently block all other clips.
+export function selectSourceMetadataBatch(items,{now=Date.now(),limit=6,alreadyPosted=()=>false}={}){
+ const rank={partial:0,ready:1,discovered:2,needs_review:3};
+ const time=value=>Date.parse(value)||0;
+ return items.filter(item=>{
+  if(!Object.hasOwn(rank,item.status)||item.instagram_media_id||item.threads_media_id)return false;
+  if(item.status==='needs_review'&&!releasableMetadataHold(item.review_reason))return false;
+  const verified=verifiedSourceIdentity(item.source_details,item.source_caption);
+  if(verified)return !alreadyPosted(item);
+  if(item.source_details?.version===sourceMetadataVersion&&time(item.metadata_retry_at)>now)return false;
+  const trusted=normal(item.source_details?.title_hint_verified);
+  return Boolean(sourceHints(item.source_caption).title_hint||(trusted&&normal(item.source_caption).includes(trusted)));
+ }).sort((a,b)=>{
+  const status=rank[a.status]-rank[b.status];
+  if(status)return status;
+  if(a.status!=='needs_review')return time(a.discovered_at)-time(b.discovered_at);
+  const verified=(x)=>Number(Boolean(verifiedSourceIdentity(x.source_details,x.source_caption)));
+  const fast=verified(b)-verified(a);
+  if(fast)return fast;
+  const retry=(x)=>x.source_details?.version===sourceMetadataVersion?time(x.metadata_retry_at):0;
+  return retry(a)-retry(b)||time(b.updated_at||b.discovered_at)-time(a.updated_at||a.discovered_at);
+ }).slice(0,limit);
+}
+
 export async function enrichSourceMetadata(caption,current={}){
  const hints=sourceHints(caption);
  // Always derive identity evidence from the current source caption. Never let
@@ -158,7 +191,7 @@ export async function enrichSourceMetadata(caption,current={}){
  // permanently prevent an exact catalog match.
  const trustedTitle=clean(current.title_hint_verified).replace(trailingReleaseYears,'');
  const titleHint=trustedTitle&&normal(caption).includes(normal(trustedTitle))?trustedTitle:hints.title_hint;
- const base={...current,...hints,source_title:titleHint,source_year:hints.year,title_hint:titleHint,structured_title_evidence:structuredTitleMatch(caption,titleHint),version:'source-caption-film-info-v8',identity_verified:false};
+ const base={...current,...hints,source_title:titleHint,source_year:hints.year,title_hint:titleHint,structured_title_evidence:structuredTitleMatch(caption,titleHint),version:sourceMetadataVersion,identity_verified:false};
  // A verified source caption can supply credits missing from the metadata API.
  const castMatch=String(caption||'').match(/\bstarring\s*:\s*([^\n]+)/i)||String(caption||'').match(/\bstarring\s+([^!\n]+?)(?:\.\s*(?:$|\n)|$)/i);
  if(!base.cast?.length&&castMatch){base.cast=castMatch[1].split(/,\s*|\s+and\s+/).map(clean).filter(Boolean);}
