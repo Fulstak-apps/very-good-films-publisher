@@ -138840,7 +138840,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-23T03:36:11.279Z",
       "key": "2f690908f25e95e25bba3e6dbf5b54fe64957ac7df4690996b64a223ad7c6327",
-      "metadata_retry_at": "2026-10-29T23:46:48.104Z"
+      "metadata_retry_at": "2026-12-05T23:16:32.607Z"
     },
     {
       "kind": "source_repost",
@@ -138890,7 +138890,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-23T03:36:11.868Z",
       "key": "875d7e86c7af7e2ceb0e8b9c59730aec13847a1106608d536b03ce2a3ae1d262",
-      "metadata_retry_at": "2026-10-29T23:46:48.121Z"
+      "metadata_retry_at": "2026-12-05T23:16:33.047Z"
     },
     {
       "kind": "source_repost",
@@ -138912,8 +138912,33 @@
         "source_year": 2016,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "This Is Us"
+        "identity_verified": true,
+        "title_hint_verified": "This Is Us",
+        "title": "This Is Us",
+        "type": "tv",
+        "director": "Dan Fogelman",
+        "cast": [
+          "Milo Ventimiglia",
+          "Mandy Moore",
+          "Sterling K. Brown"
+        ],
+        "synopsis": "This Is Us is an American drama television series created by Dan Fogelman that aired on NBC from September 20, 2016, to May 24, 2022. The series follows the lives and families of two parents and their three children in several different timeframes. It stars an ensemble cast featuring Milo Ventimiglia, Mandy Moore, Sterling K. Brown, Chrissy Metz, Justin Hartley, Susan Kelechi Watson, Chris Sullivan, Ron Cephas Jones, Jon Huertas, Alexandra Breckenridge, Niles Fitch, Logan Shroyer, Hannah Zeile, Mackenzie Hancsicsak, Parker Bates, Eris Baker, Faithe Herman, Lonnie Chavis, Melanie Liburd, Lyric Ross, Asante Blackk, Griffin Dunne, Caitlin Thompson and Chris Geere. This Is Us was filmed in Los A",
+        "metadata_source": "https://en.wikipedia.org/wiki/This_Is_Us",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "This Is Us",
+          "source_year": 2016,
+          "catalog_title": "This Is Us",
+          "catalog_year": 2016,
+          "catalog_type": "tv",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261023/2b86cd45da9326b4356dd5e7c0c887eaa89ae450333611d18b800fe1ba21fb7a.mp4?download=1",
       "asset_sha256": "2b86cd45da9326b4356dd5e7c0c887eaa89ae450333611d18b800fe1ba21fb7a",
@@ -138936,11 +138961,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-23T03:36:12.572Z",
       "key": "ced8a004b14e28e46543e5fa525554b6227746870294962b3dd254b62967c51b",
-      "metadata_retry_at": "2026-10-29T23:46:48.138Z"
+      "metadata_retry_at": "2026-12-05T23:16:33.640Z"
     },
     {
       "kind": "source_repost",
@@ -139062,7 +139086,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-23T03:45:33.373Z",
       "key": "69b90f8c9dee470392a3b9519f99549b9257f945d7b624ab8ff15478aa505a3e",
-      "metadata_retry_at": "2026-10-29T23:46:48.155Z"
+      "metadata_retry_at": "2026-12-05T23:16:34.063Z"
     },
     {
       "kind": "source_repost",
@@ -139358,7 +139382,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-23T04:49:11.598Z",
       "key": "1e77b47d36af5a29eb97c5fef7b050f9288a5571d9e5b6c8168adac601566e4e",
-      "metadata_retry_at": "2026-10-29T23:46:48.172Z"
+      "metadata_retry_at": "2026-12-05T23:16:34.472Z"
     },
     {
       "kind": "source_repost",
@@ -139408,7 +139432,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-23T04:49:11.959Z",
       "key": "395d26573639abc71c5aa4fbbbf3429b36e0888eae01cfbe21c01715d56eef35",
-      "metadata_retry_at": "2026-10-29T23:46:48.189Z"
+      "metadata_retry_at": "2026-12-05T23:16:34.953Z"
     },
     {
       "kind": "source_repost",
