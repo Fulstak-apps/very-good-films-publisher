@@ -188753,7 +188753,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T05:54:25.377Z",
-      "key": "c816562d74826ba9bf8497c08a41517f3e5989402320f7893c9d08bfaaf634f6"
+      "key": "c816562d74826ba9bf8497c08a41517f3e5989402320f7893c9d08bfaaf634f6",
+      "metadata_retry_at": "2026-12-05T15:08:50.814Z"
     },
     {
       "kind": "source_repost",
@@ -188894,7 +188895,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T06:09:46.363Z",
-      "key": "c31bad260395e96afa38d91038797bc12fcfea4412b9b26e5cf7bf0caf8fa05b"
+      "key": "c31bad260395e96afa38d91038797bc12fcfea4412b9b26e5cf7bf0caf8fa05b",
+      "metadata_retry_at": "2026-12-05T15:08:50.188Z"
     },
     {
       "kind": "source_repost",
@@ -188918,8 +188920,33 @@
         "source_year": 2010,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "Blue Bloods"
+        "identity_verified": true,
+        "title_hint_verified": "Blue Bloods",
+        "title": "Blue Bloods",
+        "type": "tv",
+        "director": "Robin Green",
+        "cast": [
+          "Donnie Wahlberg",
+          "Vanessa Ray",
+          "Tom Selleck"
+        ],
+        "synopsis": "Blue Bloods is an American police procedural drama television series that aired on CBS from September 24, 2010, to December 13, 2024, across 14 seasons and 293 episodes. Its main characters are the fictional Reagan family, an Irish-American Catholic family in New York City with a history of work in law enforcement. Blue Bloods stars Tom Selleck as New York City Police Commissioner Frank Reagan; other main cast members include Donnie Wahlberg, Bridget Moynahan, Will Estes and Len Cariou for all 14 seasons, plus Amy Carlson (seasons 1–7), Sami Gayle (seasons 1–10), as well as Marisa Ramirez (regular since season 4) and Vanessa Ray (regular since season 5). The show was filmed on location in Ne",
+        "metadata_source": "https://en.wikipedia.org/wiki/Blue_Bloods",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Blue Bloods",
+          "source_year": 2010,
+          "catalog_title": "Blue Bloods",
+          "catalog_year": 2010,
+          "catalog_type": "tv",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261102/46ecaba7b95491ef8bf233ae3d87de4571efa1dfdb0d2c7d3054c53ed16ea473.mp4?download=1",
       "asset_sha256": "46ecaba7b95491ef8bf233ae3d87de4571efa1dfdb0d2c7d3054c53ed16ea473",
@@ -188942,10 +188969,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-02T06:30:10.279Z",
-      "key": "593b26e0501e59592583ed41e20c0d19b91fa06eadbb7d668118198ca169c60d"
+      "key": "593b26e0501e59592583ed41e20c0d19b91fa06eadbb7d668118198ca169c60d",
+      "metadata_retry_at": "2026-12-05T15:08:49.977Z"
     },
     {
       "kind": "source_repost",
@@ -189086,7 +189113,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T06:45:28.253Z",
-      "key": "fb12235534e1a73654498d5cb9030a54afbf04b51285d1db681e937789cd986e"
+      "key": "fb12235534e1a73654498d5cb9030a54afbf04b51285d1db681e937789cd986e",
+      "metadata_retry_at": "2026-12-05T15:08:49.327Z"
     },
     {
       "kind": "source_repost",
