@@ -42738,9 +42738,34 @@
         "source_title": "Toy Story",
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "identity_error": "Title needs an explicit year or media type to disambiguate it",
-        "title_hint_verified": "Toy Story"
+        "title_hint_verified": "Toy Story",
+        "year": 1995,
+        "title": "Toy Story",
+        "type": "movie",
+        "director": "John Lasseter",
+        "cast": [
+          "Tom Hanks",
+          "Don Rickles"
+        ],
+        "synopsis": "Toy Story is a 1995 American animated adventure comedy film directed by John Lasseter, and written by Joss Whedon, Andrew Stanton, Joel Cohen, and Alec Sokolow. The first entirely computer-animated feature film, as well as the first feature film produced by Pixar Animation Studios for Walt Disney Pictures, it stars the voices of Tom Hanks, Tim Allen, Annie Potts, John Ratzenberger, Don Rickles, Wallace Shawn, and Jim Varney. Set in a world in which toys come to life, Toy Story follows an old-fashioned cowboy doll named Woody (Hanks), who becomes jealous that a space cadet action figure, Buzz Lightyear (Allen), is replacing him as the favorite toy of their owner Andy. Following the success of",
+        "metadata_source": "https://en.wikipedia.org/wiki/Toy_Story",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Toy Story",
+          "source_year": null,
+          "catalog_title": "Toy Story",
+          "catalog_year": 1995,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_type_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media/c13bdce4bf03ba09a92091141197d0b9e0c981812f7e4ba089319567a0550180.mp4?download=1",
       "asset_sha256": "c13bdce4bf03ba09a92091141197d0b9e0c981812f7e4ba089319567a0550180",
@@ -42761,11 +42786,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-06T20:22:38.776Z",
       "key": "ff35be4f5e250fbca0f8260ce3f41af285b5d8bf21858fdc1489d5a56c695018",
-      "metadata_retry_at": "2026-10-29T23:46:07.697Z"
+      "metadata_retry_at": "2026-12-05T17:26:46.772Z"
     },
     {
       "kind": "source_repost",
@@ -42786,7 +42810,8 @@
         "source_title": "Off Campus",
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false
+        "identity_verified": false,
+        "identity_error": "Title needs an explicit year or media type to disambiguate it"
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media/106c436805525bce4c0d484e2d5c55fa8eda2cf1253c86c2004634c21f577f56.mp4?download=1",
       "asset_sha256": "106c436805525bce4c0d484e2d5c55fa8eda2cf1253c86c2004634c21f577f56",
@@ -42811,7 +42836,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-06T20:22:39.206Z",
       "key": "8acaaea58c68e13c8641c5dd4c0ac0e823f7555b0a382abab34282e363f49574",
-      "metadata_retry_at": "2026-10-29T23:46:08.144Z"
+      "metadata_retry_at": "2026-12-05T17:26:47.365Z"
     },
     {
       "kind": "source_repost",
@@ -42832,7 +42857,8 @@
         "source_title": "Off Campus",
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false
+        "identity_verified": false,
+        "identity_error": "Title needs an explicit year or media type to disambiguate it"
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media/3d14ae45573af5ea233bc4573e9f846542c5274ccaf9f9b518646bdb35b7800a.mp4?download=1",
       "asset_sha256": "3d14ae45573af5ea233bc4573e9f846542c5274ccaf9f9b518646bdb35b7800a",
@@ -42857,7 +42883,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-06T20:22:39.627Z",
       "key": "e4211300d604c5cdae597bf94d0e07eaa692500f9354d46baeea1ddd5ac596c2",
-      "metadata_retry_at": "2026-10-29T23:46:08.481Z"
+      "metadata_retry_at": "2026-12-05T17:26:47.952Z"
     },
     {
       "kind": "source_repost",
@@ -42903,7 +42929,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-06T20:22:39.841Z",
       "key": "a1d4256b9d72f9e8a50ed0b0e4e97e504af251feb4f697b605337b98479aaaf9",
-      "metadata_retry_at": "2026-10-29T23:46:08.765Z"
+      "metadata_retry_at": "2026-12-05T17:26:48.146Z"
     },
     {
       "kind": "source_repost",
@@ -43124,7 +43150,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-06T20:22:41.955Z",
       "key": "f18c42b9bdbef4b82a9f32ff6386685fd98f229883cb9755ac77158e12cd0027",
-      "metadata_retry_at": "2026-10-29T23:46:09.378Z"
+      "metadata_retry_at": "2026-12-05T17:26:48.789Z"
     },
     {
       "kind": "source_repost",
