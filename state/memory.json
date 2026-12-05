@@ -40317,8 +40317,33 @@
         "source_title": "Toy Story",
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "identity_error": "Title needs an explicit year or media type to disambiguate it"
+        "identity_verified": true,
+        "identity_error": "Title needs an explicit year or media type to disambiguate it",
+        "year": 1995,
+        "title": "Toy Story",
+        "type": "movie",
+        "director": "John Lasseter",
+        "cast": [
+          "Tom Hanks",
+          "Don Rickles"
+        ],
+        "synopsis": "Toy Story is a 1995 American animated adventure comedy film directed by John Lasseter, and written by Joss Whedon, Andrew Stanton, Joel Cohen, and Alec Sokolow. The first entirely computer-animated feature film, as well as the first feature film produced by Pixar Animation Studios for Walt Disney Pictures, it stars the voices of Tom Hanks, Tim Allen, Annie Potts, John Ratzenberger, Don Rickles, Wallace Shawn, and Jim Varney. Set in a world in which toys come to life, Toy Story follows an old-fashioned cowboy doll named Woody (Hanks), who becomes jealous that a space cadet action figure, Buzz Lightyear (Allen), is replacing him as the favorite toy of their owner Andy. Following the success of",
+        "metadata_source": "https://en.wikipedia.org/wiki/Toy_Story",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Toy Story",
+          "source_year": null,
+          "catalog_title": "Toy Story",
+          "catalog_year": 1995,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_type_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media/a26a05ac139600a5bdf05180bd72211e13bb2cf2cc5d8a7ab51cb0b8a61ebf7c.mp4?download=1",
       "asset_sha256": "a26a05ac139600a5bdf05180bd72211e13bb2cf2cc5d8a7ab51cb0b8a61ebf7c",
@@ -40339,11 +40364,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-06T20:22:17.508Z",
       "key": "610ce1a121d959d55c68237eb5249f7faf3dc46d9a242c6c9a284fd9dfcc57b8",
-      "metadata_retry_at": "2026-10-29T23:46:03.934Z"
+      "metadata_retry_at": "2026-12-05T17:21:34.580Z"
     },
     {
       "kind": "source_repost",
@@ -41539,7 +41563,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-06T20:22:27.718Z",
       "key": "10fda1704752e7241b83706977cead108d438c6147dff0a882105ba53d925daa",
-      "metadata_retry_at": "2026-10-29T23:46:04.509Z"
+      "metadata_retry_at": "2026-12-05T17:21:34.968Z"
     },
     {
       "kind": "source_repost",
@@ -41595,7 +41619,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-06T20:22:28.290Z",
       "key": "af89d960873b0f1e97a2d566d293083f83c1c890a458853a509a73395ba26ff6",
-      "metadata_retry_at": "2026-10-29T23:46:05.047Z"
+      "metadata_retry_at": "2026-12-05T17:21:35.413Z"
     },
     {
       "kind": "source_repost",
@@ -42040,15 +42064,20 @@
         "title": "Catch Me If You Can",
         "type": "movie",
         "director": "Steven Spielberg",
-        "cast": [],
-        "synopsis": "Catch Me If You Can is a 2002 film directed by Steven Spielberg. Catch Me If You Can may also refer to: Catch Me If You Can (book), by Frank Abagnale, the basis of the 2002 film",
-        "metadata_source": "https://en.wikipedia.org/wiki/Catch_Me_If_You_Can_(disambiguation)",
+        "cast": [
+          "Leonardo DiCaprio",
+          "Tom Hanks",
+          "Christopher Walken"
+        ],
+        "synopsis": "Catch Me If You Can is a 2002 American biographical black comedy crime film directed and produced by Steven Spielberg and starring Leonardo DiCaprio and Tom Hanks with Christopher Walken, Martin Sheen, Nathalie Baye, Amy Adams and James Brolin in supporting roles. The screenplay by Jeff Nathanson is based on the semi-autobiographical book by Frank Abagnale Jr., who claims that prior to his 19th birthday, he successfully performed cons worth millions of dollars by posing as a Pan American World Airways pilot, a Georgia doctor, and a Louisiana parish prosecutor. However, the truth of his story has since been heavily disputed. A movie version of Abagnale's book was contemplated soon after it wa",
+        "metadata_source": "https://en.wikipedia.org/wiki/Catch_Me_If_You_Can",
         "identity": {
           "version": "source-catalog-identity-v2",
           "method": "wikipedia_exact_title",
           "source_title": "Catch Me If You Can",
           "source_year": null,
           "catalog_title": "Catch Me If You Can",
+          "catalog_year": 2002,
           "catalog_type": "movie",
           "exact_matches": 1,
           "evidence": [
@@ -42057,7 +42086,8 @@
             "source_type_match"
           ]
         },
-        "title_hint_verified": "Catch Me If You Can"
+        "title_hint_verified": "Catch Me If You Can",
+        "year": 2002
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media/5edc2a1fab347d112fe5a00d964f301f306c317d7f9bd769edcfd6dcd190742a.mp4?download=1",
       "asset_sha256": "5edc2a1fab347d112fe5a00d964f301f306c317d7f9bd769edcfd6dcd190742a",
@@ -42078,11 +42108,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-06T20:22:32.635Z",
       "key": "5bd1a077de703b00d38bd848f2f10df20586fbcf7730afb6d74f1185b3555c68",
-      "metadata_retry_at": "2026-10-29T23:46:05.395Z"
+      "metadata_retry_at": "2026-12-05T17:21:36.052Z"
     },
     {
       "kind": "source_repost",
@@ -42308,7 +42337,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-06T20:22:34.682Z",
       "key": "e200c4bd22479d7c86b62aed188fea555791d01a18f1732fcbe4f82c7bb928ba",
-      "metadata_retry_at": "2026-10-29T23:46:05.957Z"
+      "metadata_retry_at": "2026-12-05T17:21:36.587Z"
     },
     {
       "kind": "source_repost",
@@ -42687,7 +42716,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-06T20:22:38.108Z",
       "key": "013de379a060868457a0dcf1aae47ca69836678df62210e52ae7dda51a2ec046",
-      "metadata_retry_at": "2026-10-29T23:46:07.121Z"
+      "metadata_retry_at": "2026-12-05T17:21:37.153Z"
     },
     {
       "kind": "source_repost",
