@@ -237938,7 +237938,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-24T07:45:50.364Z",
-      "key": "4be1a7147c40344cbc17ea6c556448aaec9ee7466cda2519b996c20abcbd4504"
+      "key": "4be1a7147c40344cbc17ea6c556448aaec9ee7466cda2519b996c20abcbd4504",
+      "metadata_retry_at": "2026-12-05T10:26:45.695Z"
     },
     {
       "kind": "source_repost",
@@ -237999,7 +238000,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-24T07:57:14.152Z",
-      "key": "dc68e08224ff69b6d245fd70ae6289ee9c4bb7f67221f3d6a08bdbd2a1cf36e4"
+      "key": "dc68e08224ff69b6d245fd70ae6289ee9c4bb7f67221f3d6a08bdbd2a1cf36e4",
+      "metadata_retry_at": "2026-12-05T10:26:45.231Z"
     },
     {
       "kind": "source_repost",
@@ -238144,7 +238146,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-24T08:07:47.843Z",
-      "key": "abc81cc3fa98581c35ba57b82d75ba64487b9245d2068548b1f18c1f0dc1b204"
+      "key": "abc81cc3fa98581c35ba57b82d75ba64487b9245d2068548b1f18c1f0dc1b204",
+      "metadata_retry_at": "2026-12-05T10:26:44.678Z"
     },
     {
       "kind": "source_repost",
@@ -238206,7 +238209,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-24T08:07:48.688Z",
-      "key": "ff779ef3e3d0be6e329b4ffaa5ede7de307627af277226c5e36a95e6851b1c76"
+      "key": "ff779ef3e3d0be6e329b4ffaa5ede7de307627af277226c5e36a95e6851b1c76",
+      "metadata_retry_at": "2026-12-05T10:26:44.549Z"
     },
     {
       "kind": "source_repost",
@@ -238312,21 +238316,34 @@
         "source_title": "Law & Order: Special Victims Unit",
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "cast": [
           "Mariska Hargitay",
-          "Christopher Meloni",
-          "and Ice-T",
-          "the series delivers gripping investigations",
-          "powerful performances",
-          "and thought-provoking storytelling while exploring justice",
-          "trauma",
-          "resilience",
-          "compassion",
-          "accountability",
-          "and the importance of giving survivors a voice"
+          "Richard Belzer",
+          "Dann Florek"
         ],
-        "title_hint_verified": "Law & Order: Special Victims Unit"
+        "title_hint_verified": "Law & Order: Special Victims Unit",
+        "year": 1999,
+        "title": "Law & Order: Special Victims Unit",
+        "type": "tv",
+        "director": "Dick Wolf",
+        "synopsis": "Law & Order: Special Victims Unit (often shortened to Law & Order: SVU or SVU) is an American police procedural crime drama television series created by Dick Wolf for NBC. The first spin-off of Law & Order, expanding it into the Law & Order franchise, it originally starred Christopher Meloni as Detective Elliot Stabler (until Meloni left the series in 2011 after 12 seasons, moving to CBS Studios, formerly known as CBS Television Studios) and Mariska Hargitay as Detective (now promoted to Captain) Olivia Benson remaining the longest starring character in the series. Law & Order: Special Victims Unit follows the detectives of the Special Victims Unit as they investigate and prosecute sex-based",
+        "metadata_source": "https://en.wikipedia.org/wiki/Law_%26_Order%3A_Special_Victims_Unit",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Law & Order: Special Victims Unit",
+          "source_year": null,
+          "catalog_title": "Law & Order: Special Victims Unit",
+          "catalog_year": 1999,
+          "catalog_type": "tv",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_type_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261124/f1d60174bb3b55e5494a5673ab9fc2b2beac9472248a54d12afbeb9b45c2ab3d.mp4?download=1",
       "asset_sha256": "f1d60174bb3b55e5494a5673ab9fc2b2beac9472248a54d12afbeb9b45c2ab3d",
@@ -238349,10 +238366,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-24T15:35:04.622Z",
-      "key": "7682a1e47d577a21d8cb1a3f26364f6780f20a55fd5d958ac22fc8174200cec4"
+      "key": "7682a1e47d577a21d8cb1a3f26364f6780f20a55fd5d958ac22fc8174200cec4",
+      "metadata_retry_at": "2026-12-05T10:26:43.961Z"
     },
     {
       "kind": "source_repost",
@@ -238579,7 +238596,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-24T15:55:26.872Z",
-      "key": "6929c5f33614596e52efe782258bbe8b61c931bbaac64ecf1552b622f0ecc111"
+      "key": "6929c5f33614596e52efe782258bbe8b61c931bbaac64ecf1552b622f0ecc111",
+      "metadata_retry_at": "2026-12-05T10:26:43.399Z"
     },
     {
       "kind": "source_repost",
