@@ -124251,7 +124251,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T05:07:21.225Z",
       "key": "4db771d3699d6e85c4ae52e94c76025b94d3a8b3386d11d9d0248ba2597ce382",
-      "metadata_retry_at": "2026-10-29T23:46:46.644Z"
+      "metadata_retry_at": "2026-12-05T22:04:19.228Z"
     },
     {
       "kind": "source_repost",
@@ -124546,18 +124546,33 @@
         "source_year": 1972,
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "cast": [
-          "Marlon Brando as Don Vito Corleone",
-          "the powerful head of a prominent Italian-American crime family. Respected",
-          "feared throughout the underworld",
-          "Vito maintains his influence through loyalty",
-          "strategic alliances",
-          "and a strict code of honor. However",
-          "when a rival family threatens his empire",
-          "the Corleones are pulled into a dangerous struggle for power"
+          "Marlon Brando",
+          "Al Pacino",
+          "James Caan"
         ],
-        "title_hint_verified": "The Godfather"
+        "title_hint_verified": "The Godfather",
+        "title": "The Godfather",
+        "type": "movie",
+        "director": "Francis Ford Coppola",
+        "synopsis": "The Godfather is a 1972 American epic gangster film directed by Francis Ford Coppola, who co-wrote the screenplay with Mario Puzo based on Puzo's best-selling 1969 novel. The film features an ensemble cast that includes Marlon Brando, Al Pacino, James Caan, Richard Castellano, Robert Duvall, Sterling Hayden, John Marley, Richard Conte and Diane Keaton. It is the first installment in The Godfather trilogy, which chronicles the Corleone family under patriarch Vito Corleone (Brando) and the transformation of his youngest son, Michael Corleone (Pacino), from reluctant family outsider to ruthless Mafia boss. Paramount Pictures obtained the rights to the novel for $80,000, before it gained popular",
+        "metadata_source": "https://en.wikipedia.org/wiki/The_Godfather",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "The Godfather",
+          "source_year": 1972,
+          "catalog_title": "The Godfather",
+          "catalog_year": 1972,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261021/aa46611a99441b42f88afdac3bb1529c1ed63002f7a8d366992c79c686c6b608.mp4?download=1",
       "asset_sha256": "aa46611a99441b42f88afdac3bb1529c1ed63002f7a8d366992c79c686c6b608",
@@ -124580,11 +124595,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-21T05:46:04.053Z",
       "key": "14b1291aff18e82be0d543452f7514b782d920948bfec97e6a88906738effe3b",
-      "metadata_retry_at": "2026-10-29T23:46:46.678Z"
+      "metadata_retry_at": "2026-12-05T22:04:19.731Z"
     },
     {
       "kind": "source_repost",
@@ -124859,7 +124873,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T06:11:23.305Z",
       "key": "92d565c026261640ae024a508b9de54b841077ffd869a49432a810deb7f39fd9",
-      "metadata_retry_at": "2026-10-29T23:46:46.715Z"
+      "metadata_retry_at": "2026-12-05T22:04:19.854Z"
     },
     {
       "kind": "source_repost",
@@ -125651,8 +125665,33 @@
         "source_year": 1972,
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "The Godfather"
+        "identity_verified": true,
+        "title_hint_verified": "The Godfather",
+        "title": "The Godfather",
+        "type": "movie",
+        "director": "Francis Ford Coppola",
+        "cast": [
+          "Marlon Brando",
+          "Al Pacino",
+          "James Caan"
+        ],
+        "synopsis": "The Godfather is a 1972 American epic gangster film directed by Francis Ford Coppola, who co-wrote the screenplay with Mario Puzo based on Puzo's best-selling 1969 novel. The film features an ensemble cast that includes Marlon Brando, Al Pacino, James Caan, Richard Castellano, Robert Duvall, Sterling Hayden, John Marley, Richard Conte and Diane Keaton. It is the first installment in The Godfather trilogy, which chronicles the Corleone family under patriarch Vito Corleone (Brando) and the transformation of his youngest son, Michael Corleone (Pacino), from reluctant family outsider to ruthless Mafia boss. Paramount Pictures obtained the rights to the novel for $80,000, before it gained popular",
+        "metadata_source": "https://en.wikipedia.org/wiki/The_Godfather",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "The Godfather",
+          "source_year": 1972,
+          "catalog_title": "The Godfather",
+          "catalog_year": 1972,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261021/efb1f96c446580969a18c1305a7477a92fc37da6b69d514d3cde6fae9dab2be3.mp4?download=1",
       "asset_sha256": "efb1f96c446580969a18c1305a7477a92fc37da6b69d514d3cde6fae9dab2be3",
@@ -125675,11 +125714,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-21T07:23:20.131Z",
       "key": "b057346d1b7c70175069513df9bcbd25cb3a1706a843576cc1645960aa0d3075",
-      "metadata_retry_at": "2026-10-29T23:46:46.749Z"
+      "metadata_retry_at": "2026-12-05T22:04:20.337Z"
     },
     {
       "kind": "source_repost",
@@ -125951,7 +125989,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T07:48:35.058Z",
       "key": "8b25cf241302c3aeb8a87492b8c6d926fd12c9b9e714b4394de0b2e9c8999981",
-      "metadata_retry_at": "2026-10-29T23:46:46.766Z"
+      "metadata_retry_at": "2026-12-05T22:04:20.496Z"
     },
     {
       "kind": "source_repost",
