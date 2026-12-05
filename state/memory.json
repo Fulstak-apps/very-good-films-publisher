@@ -152950,7 +152950,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-24T21:33:45.044Z",
       "key": "49babdac7a5f59e97a680ce9172a76d895b3602569a83bc6eb48cb1c97c32390",
-      "metadata_retry_at": "2026-10-29T23:46:49.120Z"
+      "metadata_retry_at": "2026-12-06T00:01:26.943Z"
     },
     {
       "kind": "source_repost",
@@ -153089,7 +153089,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-24T21:33:45.472Z",
       "key": "c8515ae27e4eef076046e7ab50fe0b8c68891319522108dc151660d3e64b443f",
-      "metadata_retry_at": "2026-10-29T23:46:49.137Z"
+      "metadata_retry_at": "2026-12-06T00:01:27.092Z"
     },
     {
       "kind": "source_repost",
@@ -153139,7 +153139,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-24T21:33:45.669Z",
       "key": "2363a01072ac0df6e920613beeaebf72ebd9ffa66cd92f057832e9cee08f510c",
-      "metadata_retry_at": "2026-10-29T23:46:49.153Z"
+      "metadata_retry_at": "2026-12-06T00:01:27.287Z"
     },
     {
       "kind": "source_repost",
@@ -153510,19 +153510,24 @@
         "source_title": "Crocodile Dundee",
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "title": "Crocodile Dundee",
         "type": "movie",
-        "director": "Paul Hogan",
-        "cast": [],
-        "synopsis": "Michael J. \"Crocodile\" Dundee (also called Mick), played by Paul Hogan, is a fictional protagonist in the Crocodile Dundee film series consisting of Crocodile Dundee, Crocodile Dundee II, and Crocodile Dundee in Los Angeles. The character is a crocodile hunter, hence the nickname and is modeled on Rod Ansell.",
-        "metadata_source": "https://en.wikipedia.org/wiki/Crocodile_Dundee_(character)",
+        "director": "Peter Faiman",
+        "cast": [
+          "Paul Hogan",
+          "Linda Kozlowski",
+          "Mark Blum"
+        ],
+        "synopsis": "Crocodile Dundee is a 1986 romantic action-adventure comedy film directed by Peter Faiman and starring Paul Hogan as the namesake character and American actress Linda Kozlowski as reporter Sue Charlton. Inspired by the true-life exploits of Rod Ansell, the film was made on a budget of under $10 million as a deliberate attempt to make a commercial Australian film that would appeal to a mainstream American audience, but it proved to be a worldwide phenomenon. Released on 30 April 1986 in Australia, and on 26 September in the United States, it was a critical and commercial success, grossing $328 million, being the highest-grossing film of all time in Australia, the highest-grossing Australian f",
+        "metadata_source": "https://en.wikipedia.org/wiki/Crocodile_Dundee",
         "identity": {
           "version": "source-catalog-identity-v2",
           "method": "wikipedia_exact_title",
           "source_title": "Crocodile Dundee",
           "source_year": null,
           "catalog_title": "Crocodile Dundee",
+          "catalog_year": 1986,
           "catalog_type": "movie",
           "exact_matches": 1,
           "evidence": [
@@ -153531,7 +153536,8 @@
             "structured_title_match"
           ]
         },
-        "title_hint_verified": "Crocodile Dundee"
+        "title_hint_verified": "Crocodile Dundee",
+        "year": 1986
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261025/06f6192ede7818fd7d13ab64f2305e89e5ceeb20b333e17df98f6f7ac76bd7a6.mp4?download=1",
       "asset_sha256": "06f6192ede7818fd7d13ab64f2305e89e5ceeb20b333e17df98f6f7ac76bd7a6",
@@ -153554,11 +153560,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-25T19:15:15.984Z",
       "key": "9640660d42d49afef26d6c9edf5c95fbe92b752fc36eb0e2314361999c1dbf6b",
-      "metadata_retry_at": "2026-10-29T23:46:49.170Z"
+      "metadata_retry_at": "2026-12-06T00:01:28.028Z"
     },
     {
       "kind": "source_repost",
@@ -153677,7 +153682,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-25T20:56:35.386Z",
       "key": "9f7a9c49e453a8bb4cb285335e96823875b7fa6ea2e308a41c4b71fa5c236788",
-      "metadata_retry_at": "2026-10-29T23:46:49.187Z"
+      "metadata_retry_at": "2026-12-06T00:01:28.228Z"
     },
     {
       "kind": "source_repost",
@@ -154503,7 +154508,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-25T22:33:04.094Z",
       "key": "f9b227f42d142bf5565370c41fc545c701054f2daf2b0ee0472f3f5a44e74b75",
-      "metadata_retry_at": "2026-10-29T23:46:49.205Z"
+      "metadata_retry_at": "2026-12-06T00:01:28.607Z"
     },
     {
       "kind": "source_repost",
