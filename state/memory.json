@@ -215874,7 +215874,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-12T19:27:03.956Z",
-      "key": "a842f0ae7c749b1315b96c6cdc1b34445c9bc8adadd26d61933b021d8f2ebc4c"
+      "key": "a842f0ae7c749b1315b96c6cdc1b34445c9bc8adadd26d61933b021d8f2ebc4c",
+      "metadata_retry_at": "2026-12-05T12:14:44.674Z"
     },
     {
       "kind": "source_repost",
@@ -215897,17 +215898,33 @@
         "source_year": 2026,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "cast": [
           "Brad Pitt",
-          "Elizabeth Debicki",
           "Scott Caan",
-          "Carla Gugino",
-          "Yahya Abdul-Mateen II",
-          "and Timothy Olyphant. Directed by David Fincher",
-          "written by Quentin Tarantino"
+          "Elizabeth Debicki"
         ],
-        "title_hint_verified": "The Further Mis-Adventures of Cliff Booth (2026)"
+        "title_hint_verified": "The Further Mis-Adventures of Cliff Booth (2026)",
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "type": "movie",
+        "director": "David Fincher",
+        "synopsis": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a spin-off to Once Upon a Time in Hollywood (2019), with Pitt reprising his role as stunt double Cliff Booth. The ensemble cast also features Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, and Karren Karagulian. In April 2025, it was reported that Netflix acquired the script from Tarantino. Pitt approached Fincher, with whom he had previously worked on Seven (1995), Fight Club (1999) and The Curious Case of Be",
+        "metadata_source": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "The Further Mis-Adventures of Cliff Booth",
+          "source_year": 2026,
+          "catalog_title": "The Further Mis-Adventures of Cliff Booth",
+          "catalog_year": 2026,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261112/03a666d3476a7d114961d6191be4aa70cf92f2ca927773c8e7a6226aff49d5f0.mp4?download=1",
       "asset_sha256": "03a666d3476a7d114961d6191be4aa70cf92f2ca927773c8e7a6226aff49d5f0",
@@ -215930,10 +215947,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-12T19:27:04.272Z",
-      "key": "37027c0054623b98085852f9519a8e273ebf369641596c19d70a35e2d1e5e55e"
+      "key": "37027c0054623b98085852f9519a8e273ebf369641596c19d70a35e2d1e5e55e",
+      "metadata_retry_at": "2026-12-05T12:14:44.535Z"
     },
     {
       "kind": "source_repost",
@@ -215956,13 +215973,33 @@
         "source_year": 2026,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "cast": [
           "Brad Pitt",
-          "directed by David Fincher",
-          "with a screenplay by Quentin Tarantino"
+          "Scott Caan",
+          "Elizabeth Debicki"
         ],
-        "title_hint_verified": "The Further Mis-Adventures of Cliff Booth (2026)"
+        "title_hint_verified": "The Further Mis-Adventures of Cliff Booth (2026)",
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "type": "movie",
+        "director": "David Fincher",
+        "synopsis": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a spin-off to Once Upon a Time in Hollywood (2019), with Pitt reprising his role as stunt double Cliff Booth. The ensemble cast also features Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, and Karren Karagulian. In April 2025, it was reported that Netflix acquired the script from Tarantino. Pitt approached Fincher, with whom he had previously worked on Seven (1995), Fight Club (1999) and The Curious Case of Be",
+        "metadata_source": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "The Further Mis-Adventures of Cliff Booth",
+          "source_year": 2026,
+          "catalog_title": "The Further Mis-Adventures of Cliff Booth",
+          "catalog_year": 2026,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261112/b80d344144e1ebfb38d6b5a303f23066687faff75c776cd2264d95c1e38e4393.mp4?download=1",
       "asset_sha256": "b80d344144e1ebfb38d6b5a303f23066687faff75c776cd2264d95c1e38e4393",
@@ -215985,10 +216022,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-12T19:27:04.521Z",
-      "key": "009dcb3889a11f5d87646dbc100e5884306bee0965d204580f90754c5f374cef"
+      "key": "009dcb3889a11f5d87646dbc100e5884306bee0965d204580f90754c5f374cef",
+      "metadata_retry_at": "2026-12-05T12:14:43.963Z"
     },
     {
       "kind": "source_repost",
@@ -216011,8 +216048,33 @@
         "source_year": 2026,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "The Further Mis-Adventures of Cliff Booth (2026)"
+        "identity_verified": true,
+        "title_hint_verified": "The Further Mis-Adventures of Cliff Booth (2026)",
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "type": "movie",
+        "director": "David Fincher",
+        "cast": [
+          "Brad Pitt",
+          "Scott Caan",
+          "Elizabeth Debicki"
+        ],
+        "synopsis": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a spin-off to Once Upon a Time in Hollywood (2019), with Pitt reprising his role as stunt double Cliff Booth. The ensemble cast also features Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, and Karren Karagulian. In April 2025, it was reported that Netflix acquired the script from Tarantino. Pitt approached Fincher, with whom he had previously worked on Seven (1995), Fight Club (1999) and The Curious Case of Be",
+        "metadata_source": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "The Further Mis-Adventures of Cliff Booth",
+          "source_year": 2026,
+          "catalog_title": "The Further Mis-Adventures of Cliff Booth",
+          "catalog_year": 2026,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261112/c3c9cfccaf6269afdc7faa45cb441f717a0bf498d0e6505965b51ba11aa88859.mp4?download=1",
       "asset_sha256": "c3c9cfccaf6269afdc7faa45cb441f717a0bf498d0e6505965b51ba11aa88859",
@@ -216035,10 +216097,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-12T19:27:04.794Z",
-      "key": "51d1ba687dfeae299986d56dfeef68427fd868cdeae287ffb8ccb5edb54af238"
+      "key": "51d1ba687dfeae299986d56dfeef68427fd868cdeae287ffb8ccb5edb54af238",
+      "metadata_retry_at": "2026-12-05T12:14:43.462Z"
     },
     {
       "kind": "source_repost",
@@ -216061,8 +216123,33 @@
         "source_year": 2026,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "The Further Mis-Adventures of Cliff Booth (2026)"
+        "identity_verified": true,
+        "title_hint_verified": "The Further Mis-Adventures of Cliff Booth (2026)",
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "type": "movie",
+        "director": "David Fincher",
+        "cast": [
+          "Brad Pitt",
+          "Scott Caan",
+          "Elizabeth Debicki"
+        ],
+        "synopsis": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a spin-off to Once Upon a Time in Hollywood (2019), with Pitt reprising his role as stunt double Cliff Booth. The ensemble cast also features Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, and Karren Karagulian. In April 2025, it was reported that Netflix acquired the script from Tarantino. Pitt approached Fincher, with whom he had previously worked on Seven (1995), Fight Club (1999) and The Curious Case of Be",
+        "metadata_source": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "The Further Mis-Adventures of Cliff Booth",
+          "source_year": 2026,
+          "catalog_title": "The Further Mis-Adventures of Cliff Booth",
+          "catalog_year": 2026,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261112/5149cf48db26ea1678802a54da21592880407c0a5d8142ccdd88b4217917165a.mp4?download=1",
       "asset_sha256": "5149cf48db26ea1678802a54da21592880407c0a5d8142ccdd88b4217917165a",
@@ -216085,10 +216172,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-12T19:27:05.018Z",
-      "key": "7dd59fdabbab0332912ca5fd46ca462dd0c281a05623669acb65fb1592e18404"
+      "key": "7dd59fdabbab0332912ca5fd46ca462dd0c281a05623669acb65fb1592e18404",
+      "metadata_retry_at": "2026-12-05T12:14:42.910Z"
     },
     {
       "kind": "source_repost",
