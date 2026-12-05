@@ -103471,10 +103471,15 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "ready",
+      "status": "publishing",
       "discovered_at": "2026-10-18T06:28:59.812Z",
       "key": "8fdfebeaf10d28abceb439b1f18481dc5a7428dd77bb424ceb024af51c1ffaab",
-      "metadata_retry_at": "2026-12-05T20:50:18.358Z"
+      "metadata_retry_at": "2026-12-05T20:50:18.358Z",
+      "scene_first_trial": {
+        "lane": null,
+        "cover_offset_ms": null
+      },
+      "updated_at": "2026-12-05T15:26:36.230Z"
     },
     {
       "kind": "source_repost",
@@ -245963,7 +245968,7 @@
       "last_error": "Meta HTTP 401, code 190, subcode 0: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     },
     "threads": {
-      "retry_at": "2026-12-05T15:05:25.685Z",
+      "retry_at": "2026-12-05T15:41:36.214Z",
       "last_error": "Meta HTTP 401, code 190, subcode 0: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   },
