@@ -126191,7 +126191,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T08:12:25.221Z",
       "key": "3405e56cafed1c5538134fc51461464d2573f9ed60c535f06af563bf2f111df3",
-      "metadata_retry_at": "2026-10-29T23:46:46.783Z"
+      "metadata_retry_at": "2026-12-05T22:05:35.458Z"
     },
     {
       "kind": "source_repost",
@@ -126555,7 +126555,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T08:23:49.223Z",
       "key": "bbfdd8fdaf4920818ff7e1d3c8ac758ad4ffa217041c2708fb555687c4c22fc7",
-      "metadata_retry_at": "2026-10-29T23:46:46.850Z"
+      "metadata_retry_at": "2026-12-05T22:05:35.624Z"
     },
     {
       "kind": "source_repost",
@@ -127038,7 +127038,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T10:23:45.067Z",
       "key": "256b98c050e1c995470e299a3a79255f82572e599427337478d33535b4f5144d",
-      "metadata_retry_at": "2026-10-29T23:46:46.866Z"
+      "metadata_retry_at": "2026-12-05T22:05:35.978Z"
     },
     {
       "kind": "source_repost",
@@ -127535,15 +127535,33 @@
         "source_year": 2010,
         "structured_title_evidence": false,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "cast": [
-          "Samuel L. Jackson as Henry “H” Humphries",
-          "a government interrogator brought in to deal with an extreme national security crisis. The situation begins when a suspected terrorist",
-          "Yusuf Atta Mohammed",
-          "claims to have planted three nuclear bombs in major American cities. With time running out",
-          "authorities are desperate to discover their locations before millions of lives are put at risk"
+          "Carrie-Anne Moss",
+          "Samuel L. Jackson",
+          "Michael Sheen"
         ],
-        "title_hint_verified": "Unthinkable (2010)"
+        "title_hint_verified": "Unthinkable (2010)",
+        "title": "Unthinkable",
+        "type": "movie",
+        "director": "Gregor Jordan",
+        "synopsis": "Unthinkable is a 2010 American thriller film directed by Gregor Jordan and starring Samuel L. Jackson, Michael Sheen, and Carrie-Anne Moss. It was released direct-to-video on June 14, 2010. The film focuses on the sanctioned torture of a man who has threatened to detonate three nuclear bombs, planted in three large U.S. cities.",
+        "metadata_source": "https://en.wikipedia.org/wiki/Unthinkable",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Unthinkable",
+          "source_year": 2010,
+          "catalog_title": "Unthinkable",
+          "catalog_year": 2010,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261021/749939b9062421f25bd927b7a810f70685e239610d3892fba4410836edd98e53.mp4?download=1",
       "asset_sha256": "749939b9062421f25bd927b7a810f70685e239610d3892fba4410836edd98e53",
@@ -127566,11 +127584,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-21T11:30:19.266Z",
       "key": "d7527ada92df052e1b0defc4242bf75b9a4958d170fea5e0aa9814f8d3bd2f57",
-      "metadata_retry_at": "2026-10-29T23:46:46.884Z"
+      "metadata_retry_at": "2026-12-05T22:05:36.313Z"
     },
     {
       "kind": "source_repost",
@@ -127930,7 +127947,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T12:19:23.415Z",
       "key": "312b77ae032186916cf904c4448288703bca84ef0b6e4554a1b071a3a326cf49",
-      "metadata_retry_at": "2026-10-29T23:46:46.901Z"
+      "metadata_retry_at": "2026-12-05T22:05:36.636Z"
     },
     {
       "kind": "source_repost",
