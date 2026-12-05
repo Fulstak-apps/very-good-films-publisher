@@ -240163,7 +240163,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-25T05:15:36.525Z",
-      "key": "b81213aea40203e9eb1b6473192e7c73d06f841d7ab650cbd5910859327b4355"
+      "key": "b81213aea40203e9eb1b6473192e7c73d06f841d7ab650cbd5910859327b4355",
+      "metadata_retry_at": "2026-12-05T10:16:28.196Z"
     },
     {
       "kind": "source_repost",
@@ -240227,7 +240228,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-25T05:43:33.296Z",
-      "key": "da0f00571cd0079e22789abc5ba6da1f2c8b352876cda166cd3c159ca2249502"
+      "key": "da0f00571cd0079e22789abc5ba6da1f2c8b352876cda166cd3c159ca2249502",
+      "metadata_retry_at": "2026-12-05T10:16:27.897Z"
     },
     {
       "kind": "source_repost",
@@ -240502,19 +240504,33 @@
         "source_year": 2002,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "identity_verified": true,
         "cast": [
           "Bow Wow",
           "Morris Chestnut",
-          "and Jonathan Lipnicki",
-          "the film combines entertaining basketball action",
-          "comedy",
-          "and heartfelt storytelling while exploring friendship",
-          "perseverance",
-          "family",
-          "and the importance of believing in yourself"
+          "Jonathan Lipnicki"
         ],
-        "title_hint_verified": "Like Mike"
+        "title_hint_verified": "Like Mike",
+        "title": "Like Mike",
+        "type": "movie",
+        "director": "John Schultz",
+        "synopsis": "Like Mike is a 2002 American sports comedy film directed by John Schultz and written by Michael Elliot and Jordan Moffet. Starring Lil' Bow Wow, Morris Chestnut, Jonathan Lipnicki, Brenda Song, Robert Forster, Crispin Glover, and Eugene Levy, the film follows an orphan who gets basketball talents after finding an old pair of sneakers that once belonged to Michael Jordan. It was produced by NBA Productions, and features cameo appearances by NBA players. The film was released on July 3, 2002, by 20th Century Fox, three years after Jordan left the Chicago Bulls, one year before Jordan retired for the third (and last) time from the NBA, and during his playing career with the Washington Wizards (",
+        "metadata_source": "https://en.wikipedia.org/wiki/Like_Mike",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Like Mike",
+          "source_year": 2002,
+          "catalog_title": "Like Mike",
+          "catalog_year": 2002,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261125/a79092350dd6c7fbd121bb6d194c459836f2033ddb91f2dae4e89eb62280a108.mp4?download=1",
       "asset_sha256": "a79092350dd6c7fbd121bb6d194c459836f2033ddb91f2dae4e89eb62280a108",
@@ -240537,10 +240553,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-25T06:04:01.251Z",
-      "key": "3c7e7c5676357c3b3f1291cf68869fd64ee3c818bc7e39838125ded5f855af91"
+      "key": "3c7e7c5676357c3b3f1291cf68869fd64ee3c818bc7e39838125ded5f855af91",
+      "metadata_retry_at": "2026-12-05T10:16:27.437Z"
     },
     {
       "kind": "source_repost",
@@ -241191,7 +241207,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-25T16:43:52.900Z",
-      "key": "3ccbc6f77bc9c5e2807b85f35b21704efb5ab5a3af682a6bfb5a08f3f6ee40cc"
+      "key": "3ccbc6f77bc9c5e2807b85f35b21704efb5ab5a3af682a6bfb5a08f3f6ee40cc",
+      "metadata_retry_at": "2026-12-05T10:16:26.798Z"
     },
     {
       "kind": "source_repost",
@@ -241237,7 +241254,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-25T17:30:05.160Z",
-      "key": "d5bca7ef2472588ae1b7b51db86bdd38c322ee19332f1ea8c6e02d9bf3fc8318"
+      "key": "d5bca7ef2472588ae1b7b51db86bdd38c322ee19332f1ea8c6e02d9bf3fc8318",
+      "metadata_retry_at": "2026-12-05T10:16:26.064Z"
     },
     {
       "kind": "source_repost",
@@ -241287,7 +241305,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-25T17:31:34.797Z",
-      "key": "aa1edcf60aba223f3ccf97e1c0a00fed717d8c0d0c2515ab6f16e5eceb90c747"
+      "key": "aa1edcf60aba223f3ccf97e1c0a00fed717d8c0d0c2515ab6f16e5eceb90c747",
+      "metadata_retry_at": "2026-12-05T10:16:25.425Z"
     },
     {
       "kind": "source_repost",
