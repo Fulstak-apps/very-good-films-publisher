@@ -191270,7 +191270,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T12:26:59.338Z",
-      "key": "1aab39dfee34c79c204b0992aa93e43c09767a1530a54a14d890dedd83adea5a"
+      "key": "1aab39dfee34c79c204b0992aa93e43c09767a1530a54a14d890dedd83adea5a",
+      "metadata_retry_at": "2026-12-05T14:40:50.667Z"
     },
     {
       "kind": "source_repost",
@@ -191588,7 +191589,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T13:53:41.182Z",
-      "key": "501e6c3f6cf7aded0512ad603c18faa6d15fdcf540c340309418df87ea32db5c"
+      "key": "501e6c3f6cf7aded0512ad603c18faa6d15fdcf540c340309418df87ea32db5c",
+      "metadata_retry_at": "2026-12-05T14:40:49.780Z"
     },
     {
       "kind": "source_repost",
@@ -191729,7 +191731,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T14:54:43.438Z",
-      "key": "63bfa1227e18902d42c035af6166881cb3c5a48f66714f332e3851fc16f95cc6"
+      "key": "63bfa1227e18902d42c035af6166881cb3c5a48f66714f332e3851fc16f95cc6",
+      "metadata_retry_at": "2026-12-05T14:40:48.793Z"
     },
     {
       "kind": "source_repost",
@@ -191844,7 +191847,32 @@
         "source_year": 2024,
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false
+        "identity_verified": true,
+        "title": "Dinner with the Parents",
+        "type": "tv",
+        "director": "Jon Beckerman",
+        "cast": [
+          "Michaela Watkins",
+          "Dan Bakkedahl",
+          "Henry Hall"
+        ],
+        "synopsis": "Dinner with the Parents is an American television sitcom. Adapted by Jon Beckerman from the British sitcom Friday Night Dinner, the series centers on the Shabbat dinners of the Langer family. The series ran for one season of ten episodes on Amazon Freevee, from April 18 to May 9, 2024. The series stars Michaela Watkins, Dan Bakkedahl, Henry Hall, Daniel Thrasher and Carol Kane as members of the Langer family, and Jon Glaser as their nuisance neighbor Donnie. Though inspired by Friday Night Dinner, Beckerman based the characters on his own family from Pittsburgh, including the addition of a live-in grandmother. The series was produced by CBS Studios and Big Talk Studios and filmed in England.",
+        "metadata_source": "https://en.wikipedia.org/wiki/Dinner_with_the_Parents",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Dinner with the Parents",
+          "source_year": 2024,
+          "catalog_title": "Dinner with the Parents",
+          "catalog_year": 2024,
+          "catalog_type": "tv",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261102/5623f75aeaa48c75fc48b4e8517b0848e1177c0376e9ccfb6ef963471fc12953.mp4?download=1",
       "asset_sha256": "5623f75aeaa48c75fc48b4e8517b0848e1177c0376e9ccfb6ef963471fc12953",
@@ -191867,10 +191895,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-02T15:25:30.719Z",
-      "key": "39e8f5e09042a39f44fb9a3121e889efa2c5259dda2f2a2474937678321541d6"
+      "key": "39e8f5e09042a39f44fb9a3121e889efa2c5259dda2f2a2474937678321541d6",
+      "metadata_retry_at": "2026-12-05T14:40:48.214Z"
     },
     {
       "kind": "source_repost",
@@ -191942,7 +191970,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T16:06:55.908Z",
-      "key": "92f7589121ee21dcccb60520dc010c1d0af10c141dcb276560395c69697fd5b3"
+      "key": "92f7589121ee21dcccb60520dc010c1d0af10c141dcb276560395c69697fd5b3",
+      "metadata_retry_at": "2026-12-05T14:40:47.888Z"
     },
     {
       "kind": "source_repost",
@@ -192524,7 +192553,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T20:49:00.856Z",
-      "key": "75accf836031a95dd2594ef4af0b89ee95723653f818933abbb77040a035da75"
+      "key": "75accf836031a95dd2594ef4af0b89ee95723653f818933abbb77040a035da75",
+      "metadata_retry_at": "2026-12-05T14:40:46.668Z"
     },
     {
       "kind": "source_repost",
