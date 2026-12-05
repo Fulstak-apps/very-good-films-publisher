@@ -2,6 +2,7 @@ import {createHash} from 'node:crypto';
 import {approvedSource} from './source-policy.mjs';
 import {sourceDetailsComplete,verifiedSourceIdentity} from './source-metadata.mjs';
 import {isClassic,classicDailyProgress} from './classics.mjs';
+import {sceneFirstMetadata,sceneFirstCompare} from './scene-first.mjs';
 export const styles=['film_info','scene_context','did_you_know','hidden_gem','performance','director','quote_scene'];
 export function sceneKey(x){return createHash('sha256').update(`${x.film.id}|${x.scene.id}`).digest('hex');}
 export function evidenceValid(e){return !!e && typeof e.text==='string' && e.text.trim().length>0 && /^https:\/\//.test(e.source_url||'');}
@@ -27,7 +28,21 @@ export function validate(x,ready=false){
  if(ready&&(!x.video_url||!/^https:\/\//.test(x.video_url)||!x.asset_sha256||x.qa?.media_verified!==true)) errors.push('Formatted and verified video required');
  return errors;
 }
-export function caption(x,preferred='film_info',threads=false){
+export function caption(x,preferred='film_info',threads=false,sceneFirstSettings=null){
+ const sceneFirst=sceneFirstMetadata(x,sceneFirstSettings);
+ if(sceneFirst){
+  const d=x.source_details||{};
+  const title=x.kind==='source_repost'?verifiedSourceIdentity(d,x.source_caption):x.film?.title;
+  const year=x.kind==='source_repost'?d.year:x.film?.year;
+  if(!title)throw new Error('Verified movie title required before caption rendering');
+  // No film synopsis, invented scene claim, or borrowed source-caption copy.
+  // With no reviewed hook, use the verified ID instead of making one up.
+  const heading=`${title}${year?` (${year})`:''} 🎬`;
+  const text=sceneFirst.hook?`${sceneFirst.hook}
+
+${heading}`:heading;
+  return {style:'scene_first',text:[...text].slice(0,threads?500:2200).join('')};
+ }
  if(x.kind==='source_repost'){
   // Source posts often contain advertisements, hashtags, account mentions,
   // and stale promotion copy. Captions use the verified catalog record only,
@@ -95,14 +110,16 @@ export function eligible(items,brand,now=Date.now()){
  const diversified=candidates.filter(x=>{const source=x.source_post_url?.split('/')[3];return !source||recentSources.filter(y=>y===source).length<2;});
  const progress=classicDailyProgress(items,brand,now);
  if(progress.confirmed<progress.due){const classic=candidates.find(isClassic);if(classic)return classic;}
+ const compare=sceneFirstCompare(items,brand.scene_first);
+ const choose=(a,b)=>(a.status==='ready'?0:1)-(b.status==='ready'?0:1)||(compare?.(a,b)??0)||(b.priority||0)-(a.priority||0);
  const modern=diversified.filter(x=>!isClassic(x));
- if(modern.length)return modern.sort((a,b)=>(a.status==='ready'?0:1)-(b.status==='ready'?0:1)||(b.priority||0)-(a.priority||0))[0];
+ if(modern.length)return modern.sort(choose)[0];
  // Public-domain films have explicit daily slots. Never use them as an
  // unlimited fallback when the modern approved-source queue is empty. A
  // valid modern clip from a recently used source is still better than an
  // idle account, so only relax source diversity as a final fallback.
  const anyModern=candidates.filter(x=>!isClassic(x));
- const nextModern=anyModern.sort((a,b)=>(a.status==='ready'?0:1)-(b.status==='ready'?0:1)||(b.priority||0)-(a.priority||0))[0];
+ const nextModern=anyModern.sort(choose)[0];
  if(nextModern)return nextModern;
  // Emergency continuity reserve: when every approved-source clip is gone,
  // use an already prepared classic rather than leaving both feeds silent.

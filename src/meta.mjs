@@ -1,5 +1,6 @@
 import {advanceContainer} from './container-state.mjs';
 import {caption,eligible,validate} from './editorial.mjs';
+import {sceneFirstMetadata} from './scene-first.mjs';
 import {cleanupLocalMedia} from './media.mjs';
 export async function graph(base,token,path,params={},method='GET'){
  const url=new URL(`${base}/${path}`); const init={method,headers:{Authorization:`Bearer ${token}`},signal:AbortSignal.timeout(60000)};
@@ -86,7 +87,13 @@ export async function publish(memory,brand,save){
  const item=selection.item;
  if(selection.quarantined.length||backlogQuarantined)await save();
  if(!item)return {status:'no_eligible_scene',quarantined:selection.quarantined};
- if(!threadsBacklog){item.status='publishing';item.updated_at=new Date().toISOString();await save();}
+ const existingDelivery=['instagram','threads','facebook'].some(p=>item[`${p}_container_id`]||item[`${p}_media_id`]||item[`${p}_reconcile_required`]);
+ const sceneFirstSettings=brand.scene_first?.enabled&&(!existingDelivery||item.scene_first_trial)?brand.scene_first:null;
+ const sceneFirst=sceneFirstMetadata(item,sceneFirstSettings);
+ if(!threadsBacklog){
+  if(sceneFirst&&!existingDelivery)item.scene_first_trial={lane:sceneFirst.lane,cover_offset_ms:sceneFirst.cover_offset_ms};
+  item.status='publishing';item.updated_at=new Date().toISOString();await save();
+ }
  for(const a of aa){
   if(item[`${a.name}_media_id`]||item[`${a.name}_abandoned_at`])continue;
   memory.platforms[a.name]??={};const state=memory.platforms[a.name];if(Date.parse(state.retry_at||'')>Date.now())continue;
@@ -94,7 +101,7 @@ export async function publish(memory,brand,save){
    if(a.name==='instagram'){
     const q=await graph(a.base,a.token,`${a.id}/content_publishing_limit`,{fields:'quota_usage,config'});const d=q.data?.[0];if(!d||!Number.isFinite(d.quota_usage)||!d.config?.quota_total)throw new Error('Cannot verify Instagram quota');if(d.quota_usage>=d.config.quota_total){state.retry_at=new Date(Date.now()+3600000).toISOString();await save();continue;}
    }
-   const text=caption(item,item.caption_style,a.name==='threads').text;
+   const text=caption(item,item.caption_style,a.name==='threads',sceneFirstSettings).text;
    if(a.name==='facebook'){
     if(!item.facebook_media_id){
      const posted=await graph(a.base,a.token,`${a.id}/videos`,{file_url:item.video_url,description:text},'POST');
@@ -104,7 +111,7 @@ export async function publish(memory,brand,save){
     continue;
    }
    await advanceContainer({item,prefix:a.name,save,
-    create:()=>graph(a.base,a.token,`${a.id}/${a.name==='instagram'?'media':'threads'}`,a.name==='instagram'?{media_type:'REELS',video_url:item.video_url,caption:text,share_to_feed:'true'}:{media_type:'VIDEO',video_url:item.video_url,text},'POST'),
+    create:()=>graph(a.base,a.token,`${a.id}/${a.name==='instagram'?'media':'threads'}`,a.name==='instagram'?{media_type:'REELS',video_url:item.video_url,caption:text,share_to_feed:'true',...(Number.isInteger(sceneFirst?.cover_offset_ms)?{thumb_offset:String(sceneFirst.cover_offset_ms)}:{})}:{media_type:'VIDEO',video_url:item.video_url,text},'POST'),
     inspect:id=>graph(a.base,a.token,id,{fields:a.name==='instagram'?'status_code,status':'status,error_message'}),
     publish:id=>graph(a.base,a.token,`${a.id}/${a.name==='instagram'?'media_publish':'threads_publish'}`,{creation_id:id},'POST')});
   }catch(e){const kind=classifyMetaError(e);item[`${a.name}_error`]=e.message;item[`${a.name}_error_class`]=kind;state.retry_at=new Date(Date.now()+(kind==='rate_limited'?3600000:kind==='transient'?15*60000:0)).toISOString();if(['caption_too_long','permanent'].includes(kind)){item.status='needs_review';item.review_reason=`${a.name} rejected this item: ${kind}`;}await save();}
