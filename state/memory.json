@@ -155241,7 +155241,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-25T23:27:35.515Z",
       "key": "80cfb0fdd9ee74add6be04f2d89f7a9c3c5abea4b4cd4e699d052676a5fc2755",
-      "metadata_retry_at": "2026-10-29T23:46:49.323Z"
+      "metadata_retry_at": "2026-12-06T00:04:02.425Z"
     },
     {
       "kind": "source_repost",
@@ -155289,7 +155289,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-25T23:27:35.736Z",
       "key": "cd9974c7e2e1c0362de8a88295b175a0695c3e2aaa7fd0200aee7311b41bd466",
-      "metadata_retry_at": "2026-10-29T23:46:49.340Z"
+      "metadata_retry_at": "2026-12-06T00:04:02.593Z"
     },
     {
       "kind": "source_repost",
@@ -155309,8 +155309,34 @@
         "source_title": "I Play Rocky",
         "structured_title_evidence": true,
         "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "I Play Rocky"
+        "identity_verified": true,
+        "title_hint_verified": "I Play Rocky",
+        "year": 2026,
+        "title": "I Play Rocky",
+        "type": "movie",
+        "director": "Peter Farrelly",
+        "cast": [
+          "Anthony Ippolito",
+          "Stephan James",
+          "AnnaSophia Robb"
+        ],
+        "synopsis": "I Play Rocky is a 2026 American biographical drama film directed by Peter Farrelly and written by Peter Gamble. It stars Anthony Ippolito, AnnaSophia Robb, Toby Kebbell, P. J. Byrne, Jay Duplass, Matt Dillon, Stephan James, and Tracy Letts. In the film, Sylvester Stallone (Ippolito) battles tumultuous production to portray the title character of his self-written film, Rocky (1976). Development on the film began in May 2024, with Farrelly and Gamble attached. Ippolito was cast in August 2025, and the rest of the main cast was rounded out by that October. Stallone was not involved in the film's production, claiming he had not been contacted: this was disputed by Farrelly, who claimed he advise",
+        "metadata_source": "https://en.wikipedia.org/wiki/I_Play_Rocky",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "I Play Rocky",
+          "source_year": null,
+          "catalog_title": "I Play Rocky",
+          "catalog_year": 2026,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "structured_title_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261025/3b96d166b27d67b2e6e2701615d54d5bcd5ccff97922dcefd8d0b46f45a1ddc4.mp4?download=1",
       "asset_sha256": "3b96d166b27d67b2e6e2701615d54d5bcd5ccff97922dcefd8d0b46f45a1ddc4",
@@ -155333,11 +155359,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-25T23:40:45.752Z",
       "key": "eabdfed6035fffa538dbe955a16bd66c64787f02e3a5e1cd247bd4a75e76e28e",
-      "metadata_retry_at": "2026-10-29T23:46:49.357Z"
+      "metadata_retry_at": "2026-12-06T00:04:03.284Z"
     },
     {
       "kind": "source_repost",
@@ -155384,7 +155409,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-25T23:40:46.160Z",
       "key": "977ae170e89aa4b119f9b90a8eb7863266921d1d875779e59a8b18a86ae7d099",
-      "metadata_retry_at": "2026-10-29T23:46:49.373Z"
+      "metadata_retry_at": "2026-12-06T00:04:03.892Z"
     },
     {
       "kind": "source_repost",
@@ -155432,7 +155457,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-25T23:40:46.308Z",
       "key": "b97b09dc52978831fe697474f44dd4cab6dcf8110ed8e153d4316ad7e67451bb",
-      "metadata_retry_at": "2026-10-29T23:46:49.390Z"
+      "metadata_retry_at": "2026-12-06T00:04:04.064Z"
     },
     {
       "kind": "source_repost",
@@ -155575,7 +155600,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-25T23:51:59.806Z",
       "key": "352776ae4ea64831413965d66ae6b51d60ad1cb83331081e9b140366c428449f",
-      "metadata_retry_at": "2026-10-29T23:46:49.407Z"
+      "metadata_retry_at": "2026-12-06T00:04:04.673Z"
     },
     {
       "kind": "source_repost",
