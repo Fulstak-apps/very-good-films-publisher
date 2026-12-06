@@ -101,17 +101,21 @@ export async function publish(memory,brand,save){
    if(a.name==='instagram'){
     const q=await graph(a.base,a.token,`${a.id}/content_publishing_limit`,{fields:'quota_usage,config'});const d=q.data?.[0];if(!d||!Number.isFinite(d.quota_usage)||!d.config?.quota_total)throw new Error('Cannot verify Instagram quota');if(d.quota_usage>=d.config.quota_total){state.retry_at=new Date(Date.now()+3600000).toISOString();await save();continue;}
    }
-   const text=caption(item,item.caption_style,a.name==='threads',sceneFirstSettings).text;
+   const text=caption(item,item.caption_style,a.name==='threads').text;
    if(a.name==='facebook'){
     if(!item.facebook_media_id){
      const posted=await graph(a.base,a.token,`${a.id}/videos`,{file_url:item.video_url,description:text},'POST');
      if(!posted?.id)throw new Error('facebook: publish response missing ID');
-     item.facebook_media_id=posted.id;item.facebook_published_at=new Date().toISOString();item.updated_at=new Date().toISOString();await save();
+     item.facebook_caption=text;item.facebook_media_id=posted.id;item.facebook_published_at=new Date().toISOString();item.updated_at=new Date().toISOString();await save();
     }
     continue;
    }
    await advanceContainer({item,prefix:a.name,save,
-    create:()=>graph(a.base,a.token,`${a.id}/${a.name==='instagram'?'media':'threads'}`,a.name==='instagram'?{media_type:'REELS',video_url:item.video_url,caption:text,share_to_feed:'true',...(Number.isInteger(sceneFirst?.cover_offset_ms)?{thumb_offset:String(sceneFirst.cover_offset_ms)}:{})}:{media_type:'VIDEO',video_url:item.video_url,text},'POST'),
+    create:async()=>{
+     const created=await graph(a.base,a.token,`${a.id}/${a.name==='instagram'?'media':'threads'}`,a.name==='instagram'?{media_type:'REELS',video_url:item.video_url,caption:text,share_to_feed:'true',...(Number.isInteger(sceneFirst?.cover_offset_ms)?{thumb_offset:String(sceneFirst.cover_offset_ms)}:{})}:{media_type:'VIDEO',video_url:item.video_url,text},'POST');
+     if(created?.id)item[`${a.name}_caption`]=text;
+     return created;
+    },
     inspect:id=>graph(a.base,a.token,id,{fields:a.name==='instagram'?'status_code,status':'status,error_message'}),
     publish:id=>graph(a.base,a.token,`${a.id}/${a.name==='instagram'?'media_publish':'threads_publish'}`,{creation_id:id},'POST')});
   }catch(e){const kind=classifyMetaError(e);item[`${a.name}_error`]=e.message;item[`${a.name}_error_class`]=kind;state.retry_at=new Date(Date.now()+(kind==='rate_limited'?3600000:kind==='transient'?15*60000:0)).toISOString();if(['caption_too_long','permanent'].includes(kind)){item.status='needs_review';item.review_reason=`${a.name} rejected this item: ${kind}`;}await save();}
