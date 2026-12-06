@@ -38,7 +38,7 @@ test('definite platform failure releases the item with backoff; processing stays
 });
 
 test('Instagram Reel creation sends and records long-form caption with the scene-first trial enabled',async t=>{
- const item={kind:'source_repost',key:'sunshine-test',status:'ready',film:{id:'instagram:sunshine'},scene:{id:'scene',start:0,end:33},source_post_url:'https://www.instagram.com/film.fission/reel/sunshine-test/',source_caption:'Sunshine (2007) #not-our-caption',source_details:{title:'Sunshine',year:2007,type:'movie',director:'Danny Boyle',cast:['Cillian Murphy'],synopsis:'A crew sets out to reignite the dying sun. The mission is humanity’s last chance to turn back a global freeze.',metadata_source:'https://www.themoviedb.org/movie/1272',identity_verified:true,identity:{version:'source-catalog-identity-v2',evidence:['caption_literal_title','catalog_exact_title','source_year_match'],source_title:'Sunshine',catalog_title:'Sunshine',source_year:2007,catalog_year:2007,catalog_type:'movie'}},video_url:'https://example.org/v.mp4',asset_sha256:'a'.repeat(64),qa:{source_verified:true,media_verified:true,branding:'very-good-films-only-v1',frame_preserved:true}};
+ const item={kind:'source_repost',key:'sunshine-test',status:'ready',film:{id:'instagram:sunshine'},scene:{id:'scene',start:0,end:33},source_post_url:'https://www.instagram.com/film.fission/reel/sunshine-test/',source_caption:'Sunshine (2007) #not-our-caption',source_details:{title:'Sunshine',year:2007,type:'movie',director:'Danny Boyle',cast:['Cillian Murphy'],synopsis:'A crew sets out to reignite the dying sun. The mission is humanity’s last chance to turn back a global freeze. A production note that was cut off midsente',metadata_source:'https://en.wikipedia.org/wiki/Sunshine_(2007_film)',identity_verified:true,identity:{version:'source-catalog-identity-v2',evidence:['caption_literal_title','catalog_exact_title','source_year_match'],source_title:'Sunshine',catalog_title:'Sunshine',source_year:2007,catalog_year:2007,catalog_type:'movie'}},video_url:'https://example.org/v.mp4',asset_sha256:'a'.repeat(64),qa:{source_verified:true,media_verified:true,branding:'very-good-films-only-v1',frame_preserved:true}};
  const previous={INSTAGRAM_USER_ID:process.env.INSTAGRAM_USER_ID,INSTAGRAM_ACCESS_TOKEN:process.env.INSTAGRAM_ACCESS_TOKEN};
  Object.assign(process.env,{INSTAGRAM_USER_ID:'test-account',INSTAGRAM_ACCESS_TOKEN:'test-token'});
  t.after(()=>{for(const [k,v]of Object.entries(previous)){if(v===undefined)delete process.env[k];else process.env[k]=v;}});
@@ -59,7 +59,7 @@ test('Instagram Reel creation sends and records long-form caption with the scene
  assert.match(text,/^SUNSHINE \(2007\) 🎬\n\nA crew sets out/);
  assert.match(text,/Directed by Danny Boyle/);
  assert.match(text,/Follow Very Good Films\.$/);
- assert.doesNotMatch(text,/Watch the pause|not-our-caption/);
+ assert.doesNotMatch(text,/Watch the pause|not-our-caption|midsente/);
  assert.equal(form.get('thumb_offset'),'1700');
  assert.equal(item.instagram_caption,text);
 });

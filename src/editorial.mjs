@@ -43,7 +43,13 @@ export function caption(x,_preferred='film_info',threads=false){
  const repost=x.kind==='source_repost', f=repost?x.source_details||{}:x.film||{};
  const title=repost?verifiedSourceIdentity(f,x.source_caption):f.title;
  if(!title||!Number.isInteger(f.year))throw new Error('Verified movie title and year required before caption rendering');
- const synopsis=captionText(repost?f.synopsis:f.synopsis?.text);
+ let synopsis=captionText(repost?f.synopsis:f.synopsis?.text);
+ // Older Wikipedia imports are cut at a fixed character count upstream.
+ // Drop the truncated final fragment when there is a complete sentence.
+ if(repost&&/^https:\/\/en\.wikipedia\.org\/wiki\//.test(f.metadata_source||'')&&!/[.!?]$/.test(synopsis)){
+  const boundary=[...synopsis.matchAll(/[.!?](?=\s+[\p{Lu}\d])/gu)].at(-1);
+  if(boundary&&boundary.index>=synopsis.length*.45)synopsis=synopsis.slice(0,boundary.index+1);
+ }
  const director=captionText(Array.isArray(f.director)?f.director.join(' & '):f.director);
  if(!synopsis||!director)throw new Error('Verified synopsis and director or series credit required before caption rendering');
  const cast=(Array.isArray(f.cast)?f.cast:[]).slice(0,3).map(captionText).filter(Boolean).join(', ');
