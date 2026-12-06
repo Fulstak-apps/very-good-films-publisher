@@ -14,11 +14,16 @@ test('only a trusted asset review supplies scene text, lane and cover timestamp'
  for(const invalid of ['Use @fake social handle','Visit https://example.org/caption','A good scene\nGo follow now'])assert.equal(sceneFirstReview(a,{reviews:{[a.asset_sha256]:{...review,hook:invalid}}}),null);
  assert.equal(sceneFirstReview({...a,scene:{start:0,end:1}},base).offset,null);
 });
-test('new captions lead with a verified scene hook or use only verified title and year',()=>{
- const a=content('a'), b={...content('b'),source_caption:'unverified quote',film:{title:'Other Film',year:2002,synopsis:{text:'Do not include the synopsis'}}};
- assert.equal(caption(a,'film_info',false,base).text,moment+'\n\nFilm a (1999) 🎬');
- assert.equal(caption(b,'film_info',false,base).text,'Other Film (2002) 🎬');
- assert.throws(()=>caption({...b,kind:'source_repost',source_details:{title:'Unverified',year:2003}},'source_repost',false,base),/Verified movie title/);
+test('cover trial never reduces a caption to a hook or bare title',()=>{
+ const a=content('a');
+ Object.assign(a.film,{type:'movie',director:['Test Director'],synopsis:{text:'The film follows two friends on a road trip.'}});
+ const text=caption(a,'film_info',false,base).text;
+ assert.match(text,/^FILM A \(1999\) 🎬/);
+ assert.match(text,/The film follows two friends/);
+ assert.match(text,/Directed by Test Director/);
+ assert.match(text,/Follow Very Good Films\.$/);
+ assert.doesNotMatch(text,/Watch the pause/);
+ assert.throws(()=>caption({...a,kind:'source_repost',source_details:{title:'Unverified',year:2003}},'source_repost',false,base),/Verified movie title/);
 });
 test('prefer a reviewed scene and preserve spacing and current in-flight work',()=>{
  const a=content('a'),b={...content('b'),priority:10};

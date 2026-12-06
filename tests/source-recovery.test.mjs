@@ -166,7 +166,7 @@ test('Threads keeps title year and credits when synopsis is long',()=>{
  const x={kind:'source_repost',source_caption:'Barbershop (2002)\nA scene.\nAvailable on Prime',source_details:{title:'Barbershop',year:2002,type:'movie',director:'Tim Story',cast:['Ice Cube','Anthony Anderson'],synopsis:'Calvin runs a neighborhood barbershop. '.repeat(30),metadata_source:'https://www.themoviedb.org/movie/10683',identity_verified:true,identity:{version:'source-catalog-identity-v2',evidence:['caption_literal_title','catalog_exact_title','source_year_match'],source_title:'Barbershop',catalog_title:'Barbershop',source_year:2002,catalog_year:2002,catalog_type:'movie'}}};
  const text=caption(x,'film_info',true).text;
  assert.ok([...text].length<=500);assert.match(text,/BARBERSHOP \(2002\)/);
- assert.match(text,/Directed by Tim Story/);assert.match(text,/Starring Ice Cube, Anthony Anderson/);
+ assert.match(text,/Directed by Tim Story/);assert.match(text,/Follow Very Good Films\.$/);assert.match(text,/Starring Ice Cube, Anthony Anderson/);
  assert.doesNotMatch(text,/Available on Prime/);
  assert.doesNotMatch(text,/Scene context/);
 });

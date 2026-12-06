@@ -1,8 +1,8 @@
 import {createHash} from 'node:crypto';
 import {approvedSource} from './source-policy.mjs';
-import {sourceDetailsComplete,verifiedSourceIdentity} from './source-metadata.mjs';
+import {verifiedSourceIdentity} from './source-metadata.mjs';
 import {isClassic,classicDailyProgress} from './classics.mjs';
-import {sceneFirstMetadata,sceneFirstCompare} from './scene-first.mjs';
+import {sceneFirstCompare} from './scene-first.mjs';
 export const styles=['film_info','scene_context','did_you_know','hidden_gem','performance','director','quote_scene'];
 export function sceneKey(x){return createHash('sha256').update(`${x.film.id}|${x.scene.id}`).digest('hex');}
 export function evidenceValid(e){return !!e && typeof e.text==='string' && e.text.trim().length>0 && /^https:\/\//.test(e.source_url||'');}
@@ -28,62 +28,39 @@ export function validate(x,ready=false){
  if(ready&&(!x.video_url||!/^https:\/\//.test(x.video_url)||!x.asset_sha256||x.qa?.media_verified!==true)) errors.push('Formatted and verified video required');
  return errors;
 }
-export function caption(x,preferred='film_info',threads=false,sceneFirstSettings=null){
- const sceneFirst=sceneFirstMetadata(x,sceneFirstSettings);
- if(sceneFirst){
-  const d=x.source_details||{};
-  const title=x.kind==='source_repost'?verifiedSourceIdentity(d,x.source_caption):x.film?.title;
-  const year=x.kind==='source_repost'?d.year:x.film?.year;
-  if(!title)throw new Error('Verified movie title required before caption rendering');
-  // No film synopsis, invented scene claim, or borrowed source-caption copy.
-  // With no reviewed hook, use the verified ID instead of making one up.
-  const heading=`${title}${year?` (${year})`:''} 🎬`;
-  const text=sceneFirst.hook?`${sceneFirst.hook}
-
-${heading}`:heading;
-  return {style:'scene_first',text:[...text].slice(0,threads?500:2200).join('')};
- }
- if(x.kind==='source_repost'){
-  // Source posts often contain advertisements, hashtags, account mentions,
-  // and stale promotion copy. Captions use the verified catalog record only,
-  // so the page never republishes that noise as film context.
-  const d=x.source_details||{};
-  const truncate=(value,n)=>[...value].length<=n?value:[...value].slice(0,Math.max(0,n-1)).join('').trimEnd()+'…';
-  // Threads accepts 500 characters. Instagram retains the exact caption;
-  // Threads only trims when its platform limit makes that unavoidable.
-  const title=verifiedSourceIdentity(d,x.source_caption);
-  if(!title)throw new Error('Verified movie title required before caption rendering');
-  const limit=threads?500:2200;
-  const heading=`${title.toUpperCase()}${d.year?` (${d.year})`:''} 🎬`;
-  const creditLines=[];
-  if(d.director)creditLines.push(`Directed by ${d.director}`);
-  if(Array.isArray(d.cast)&&d.cast.length)creditLines.push(`Starring ${d.cast.join(', ')}`);
-  const credits=creditLines.length?`\n\n${creditLines.join('\n')}`:'';
-  const synopsisRoom=Math.max(0,limit-[...heading+credits].length-18);
-  const overview=d.synopsis&&synopsisRoom>1?`\n\nAbout the film:\n${truncate(d.synopsis,synopsisRoom)}`:'';
-  let rendered=`${heading}${overview}${credits}`;
-  rendered=truncate(rendered,limit);
-  return {style:'source_repost',text:rendered};
- }
- const f=x.film,s=x.scene; let style=preferred;
- const needed={did_you_know:s.trivia,hidden_gem:s.why_watch,performance:s.performance,director:s.direction,quote_scene:s.quote};
- if(style in needed&&!evidenceValid(needed[style])) style='film_info';
- let heading=`${f.title.toUpperCase()} (${f.year}) 🎬`, body;
- switch(style){
- case 'scene_context':body=s.context.text;break;
- case 'did_you_know':body=`Did you know? ${s.trivia.text}`;break;
- case 'hidden_gem':body=s.why_watch.text;break;
- case 'performance':body=s.performance.text;break;
- case 'director':body=s.direction.text;break;
- case 'quote_scene':body=`“${s.quote.text}”`;break;
- default:body=f.synopsis.text;
- }
- const credits=style==='film_info'?`\n\nDirected by ${f.director.join(' & ')}\nStarring ${f.cast.slice(0,3).join(', ')}`:'';
- const rating=f.imdb_rating!=null?`\n\n⭐ IMDb: ${f.imdb_rating}`:'';
- let text=`${heading}\n\n${body}${credits}${rating}\n\nVery Good Films.`;
+const captionFooter='Follow Very Good Films.';
+const captionText=value=>String(value??'').replace(/<[^>]*>/g,' ').replace(/https?:\/\/\S+|(?:^|\s)[@#][\p{L}\p{N}_.]+/gu,' ').replace(/\s+/gu,' ').trim();
+const length=text=>[...text].length;
+function fitText(text,limit){
+ if(length(text)<=limit)return text;
+ const clipped=[...text].slice(0,Math.max(0,limit-1)).join('');
+ // Prefer a complete sentence instead of leaving half a plot sentence.
+ const ended=[...clipped.matchAll(/[.!?](?=\s|$)/g)].at(-1);
+ if(ended&&ended.index>=clipped.length*.62)return clipped.slice(0,ended.index+1);
+ return clipped.replace(/\s+\S*$/,'').trimEnd()+'…';
+}
+export function caption(x,_preferred='film_info',threads=false){
+ const repost=x.kind==='source_repost', f=repost?x.source_details||{}:x.film||{};
+ const title=repost?verifiedSourceIdentity(f,x.source_caption):f.title;
+ if(!title||!Number.isInteger(f.year))throw new Error('Verified movie title and year required before caption rendering');
+ const synopsis=captionText(repost?f.synopsis:f.synopsis?.text);
+ const director=captionText(Array.isArray(f.director)?f.director.join(' & '):f.director);
+ if(!synopsis||!director)throw new Error('Verified synopsis and director or series credit required before caption rendering');
+ const cast=(Array.isArray(f.cast)?f.cast:[]).slice(0,3).map(captionText).filter(Boolean).join(', ');
+ const heading=captionText(title).toUpperCase()+` (${f.year}) 🎬`;
+ const credit=f.type==='tv'?`Series credit: ${director}`:`Directed by ${director}`;
+ // Keep the original editorial byline layout. Only add a second editorial
+ // paragraph when an editor has supplied sourced direction notes.
+ const direction=!repost&&evidenceValid(x.scene?.direction)?captionText(x.scene.direction.text):'';
  const limit=threads?500:2200;
- if([...text].length>limit){const tail='\n\nVery Good Films.'; const prefix=heading+'\n\n';text=prefix+[...body].slice(0,limit-[...prefix+tail].length-1).join('').trimEnd()+'…'+tail;}
- return {text,style};
+ const prefix=heading+'\n\n';
+ const tail='\n\n'+captionFooter;
+ let credits='\n\n'+credit+(cast?'\nStarring '+cast:'');
+ if(length(prefix+credits+tail)>limit-80)credits='\n\n'+credit;
+ const room=limit-length(prefix+credits+tail);
+ if(room<=0)throw new Error('Credit line is too long for caption rendering');
+ const second=!threads&&direction&&length(synopsis)+length(direction)+2<=room?'\n\n'+direction:'';
+ return {style:'film_info',text:prefix+fitText(synopsis,room-length(second))+second+credits+tail};
 }
 const workValue=x=>({title:x.source_details?.title||x.film?.title,year:x.source_details?.year||x.film?.year,type:x.source_details?.type||x.film?.type});
 export function sameWork(a,b){
