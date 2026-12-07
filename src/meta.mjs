@@ -101,7 +101,7 @@ export async function publish(memory,brand,save){
    if(a.name==='instagram'){
     const q=await graph(a.base,a.token,`${a.id}/content_publishing_limit`,{fields:'quota_usage,config'});const d=q.data?.[0];if(!d||!Number.isFinite(d.quota_usage)||!d.config?.quota_total)throw new Error('Cannot verify Instagram quota');if(d.quota_usage>=d.config.quota_total){state.retry_at=new Date(Date.now()+3600000).toISOString();await save();continue;}
    }
-   const text=caption(item,item.caption_style,a.name==='threads').text;
+   const text=caption(item,item.caption_style,a.name==='threads',a.name).text;
    if(a.name==='facebook'){
     if(!item.facebook_media_id){
      const posted=await graph(a.base,a.token,`${a.id}/videos`,{file_url:item.video_url,description:text},'POST');

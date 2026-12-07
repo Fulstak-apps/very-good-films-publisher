@@ -32,6 +32,6 @@ for(const provider of ['wikidata','tmdb']){
   assert.equal(details.director,nameList);
   const text=caption({kind:'source_repost',source_details:details,source_caption:source}).text;
   assert.ok(text.includes('Directed by '+nameList));
-  assert.ok(text.endsWith('Follow Very Good Films.'));
+  assert.ok(text.endsWith('Follow @verygood.films'));
  });
 }

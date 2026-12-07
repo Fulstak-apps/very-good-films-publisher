@@ -56,9 +56,9 @@ test('Instagram Reel creation sends and records long-form caption with the scene
  const brand={enabled:true,instagram_handle:'verygood.films',platforms:{threads:false,facebook:false},daily_cap:48,minimum_gap_minutes:30,scene_first:{enabled:true,reviews:{[item.asset_sha256]:{verified:true,hook:'Watch the pause.',lane:'awkward',cover_offset_ms:1700}}}};
  await publish({platforms:{},items:[item]},brand,async()=>{});
  const text=form.get('caption');
- assert.match(text,/^SUNSHINE \(2007\) 🎬\n\nA crew sets out/);
+ assert.match(text,/^SUNSHINE \(2007\) 🎬\n\nAbout the film\nA crew sets out/);
  assert.match(text,/Directed by Danny Boyle/);
- assert.match(text,/Follow Very Good Films\.$/);
+ assert.match(text,/Follow @verygood\.films$/);
  assert.doesNotMatch(text,/Watch the pause|not-our-caption|midsente/);
  assert.equal(form.get('thumb_offset'),'1700');
  assert.equal(item.instagram_caption,text);

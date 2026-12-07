@@ -28,7 +28,7 @@ export function validate(x,ready=false){
  if(ready&&(!x.video_url||!/^https:\/\//.test(x.video_url)||!x.asset_sha256||x.qa?.media_verified!==true)) errors.push('Formatted and verified video required');
  return errors;
 }
-const captionFooter='Follow Very Good Films.';
+const profileHandle='verygood.films';
 const captionText=value=>String(value??'').replace(/<[^>]*>/g,' ').replace(/https?:\/\/\S+|(?:^|\s)[@#][\p{L}\p{N}_.]+/gu,' ').replace(/\s+/gu,' ').trim();
 const length=text=>[...text].length;
 function fitText(text,limit){
@@ -39,7 +39,7 @@ function fitText(text,limit){
  if(ended&&ended.index>=clipped.length*.62)return clipped.slice(0,ended.index+1);
  return clipped.replace(/\s+\S*$/,'').trimEnd()+'…';
 }
-export function caption(x,_preferred='film_info',threads=false){
+export function caption(x,_preferred='film_info',threads=false,destination=threads?'threads':'instagram'){
  const repost=x.kind==='source_repost', f=repost?x.source_details||{}:x.film||{};
  const title=repost?verifiedSourceIdentity(f,x.source_caption):f.title;
  if(!title||!Number.isInteger(f.year))throw new Error('Verified movie title and year required before caption rendering');
@@ -52,17 +52,21 @@ export function caption(x,_preferred='film_info',threads=false){
  }
  const director=captionText(Array.isArray(f.director)?f.director.join(' & '):f.director);
  if(!synopsis||!director)throw new Error('Verified synopsis and director or series credit required before caption rendering');
- const cast=(Array.isArray(f.cast)?f.cast:[]).slice(0,3).map(captionText).filter(Boolean).join(', ');
  const heading=captionText(title).toUpperCase()+` (${f.year}) 🎬`;
  const credit=f.type==='tv'?`Series credit: ${director}`:`Directed by ${director}`;
  // Keep the original editorial byline layout. Only add a second editorial
  // paragraph when an editor has supplied sourced direction notes.
  const direction=!repost&&evidenceValid(x.scene?.direction)?captionText(x.scene.direction.text):'';
  const limit=threads?500:2200;
- const prefix=heading+'\n\n';
- const tail='\n\n'+captionFooter;
- let credits='\n\n'+credit+(cast?'\nStarring '+cast:'');
- if(length(prefix+credits+tail)>limit-80)credits='\n\n'+credit;
+ const section=f.type==='tv'?'About the series':'About the film';
+ const prefix=heading+'\n\n'+section+'\n';
+ // Instagram and Threads link native @mentions. Facebook's video description
+ // uses the full Instagram link rather than relying on plain text tagging.
+ const footer=destination==='facebook'
+  ?`Follow @${profileHandle}: https://www.instagram.com/${profileHandle}/`
+  :`Follow @${profileHandle}`;
+ const tail='\n\n'+footer;
+ const credits='\n\n'+credit;
  const room=limit-length(prefix+credits+tail);
  if(room<=0)throw new Error('Credit line is too long for caption rendering');
  const second=!threads&&direction&&length(synopsis)+length(direction)+2<=room?'\n\n'+direction:'';
