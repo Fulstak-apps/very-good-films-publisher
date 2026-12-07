@@ -21,7 +21,7 @@ test('cover trial never reduces a caption to a hook or bare title',()=>{
  assert.match(text,/^FILM A \(1999\) 🎬/);
  assert.match(text,/The film follows two friends/);
  assert.match(text,/Directed by Test Director/);
- assert.match(text,/Follow Very Good Films\.$/);
+ assert.match(text,/Follow @verygood\.films$/);
  assert.doesNotMatch(text,/Watch the pause/);
  assert.throws(()=>caption({...a,kind:'source_repost',source_details:{title:'Unverified',year:2003}},'source_repost',false,base),/Verified movie title/);
 });
