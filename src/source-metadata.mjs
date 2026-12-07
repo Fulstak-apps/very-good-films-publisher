@@ -2,6 +2,8 @@
 // NFKC turns those presentation characters back into ordinary searchable text.
 const clean=value=>String(value||'').normalize('NFKC').replace(/\s+/g,' ').trim();
 const normal=value=>clean(value).toLowerCase().replace(/[^a-z0-9]/g,'');
+const joinedCredits=values=>[...new Set(values.map(clean).filter(Boolean))].join(' & ')||undefined;
+const claimIds=claims=>(claims||[]).filter(claim=>claim.rank!=='deprecated').map(claim=>claim.mainsnak?.datavalue?.value?.id).filter(Boolean);
 const strip=value=>clean(String(value||'').replace(/<[^>]+>/g,' '));
 const names=value=>clean(value).replace(/\b(?:and|with)\b/gi,',').split(',').map(clean).filter(x=>/^[A-Z][A-Za-z .'-]{1,80}$/.test(x)).slice(0,3);
 const releaseYears='(?:19\\d{2}|20\\d{2})(?:\\s*[–—-]\\s*(?:19\\d{2}|20\\d{2}))?';
@@ -109,12 +111,13 @@ async function wikiMetadata(base){
    const claims=(await entity.json()).entities?.[qid]?.claims||{};
    // Television works commonly store their creator under P170 and have no
    // film-director (P57). Use the catalogued creator as the caption credit.
-   const directorId=(claims.P57?.[0]||claims.P170?.[0])?.mainsnak?.datavalue?.value?.id;
+   const directorClaims=claimIds(claims.P57);
+   const directorIds=directorClaims.length?directorClaims:claimIds(claims.P170);
    const castIds=[...(claims.P161||[]),...(claims.P725||[])].map(x=>x.mainsnak?.datavalue?.value?.id).filter(Boolean).slice(0,3);
-   const ids=[directorId,...castIds].filter(Boolean);
+   const ids=[...new Set([...directorIds,...castIds])];
    const labels=ids.length?await fetch(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&ids=${ids.join('|')}&props=labels&languages=en`,{headers,signal:AbortSignal.timeout(5000)}):null;
    const entities=labels?.ok?(await labels.json()).entities||{}:{};
-   director=entities[directorId]?.labels?.en?.value;cast=castIds.map(id=>entities[id]?.labels?.en?.value).filter(Boolean);
+   director=joinedCredits(directorIds.map(id=>entities[id]?.labels?.en?.value));cast=castIds.map(id=>entities[id]?.labels?.en?.value).filter(Boolean);
    const date=claims.P577?.[0]?.mainsnak?.datavalue?.value?.time;if(date){const match=date.match(/[+-](\d{4})/);if(match)year=Number(match[1]);}
   }
  }
@@ -219,7 +222,7 @@ export async function enrichSourceMetadata(caption,current={}){
   const places=[...(providers.flatrate||[]),...(providers.free||[]),...(providers.ads||[])].map(x=>x.provider_name).filter(Boolean);
   const title=data.title||data.name,year=Number((data.release_date||data.first_air_date||'').slice(0,4));
   if(normal(title)!==normal(base.source_title)||!Number.isInteger(year)||(base.source_year&&year!==base.source_year))return {...base,identity_error:'Catalog identity does not match source caption'};
-  const director=credits.crew?.find(x=>x.job==='Director')?.name || (type==='tv'?data.created_by?.[0]?.name:undefined);
+  const director=joinedCredits((credits.crew||[]).filter(x=>x.job==='Director').map(x=>x.name)) || (type==='tv'?joinedCredits((data.created_by||[]).map(x=>x.name)):undefined);
   const disambiguator=base.source_year?'source_year_match':base.media_type_hint===type?'source_type_match':structuredTitleMatch(caption,base.source_title)?'structured_title_match':null;
   if(!disambiguator)return {...base,identity_error:'Title needs an explicit year or media type to disambiguate it'};
   return {...base,title,year,type,director,cast:(credits.cast||[]).slice(0,3).map(x=>x.name),synopsis:clean(data.overview),availability:places.length?places.join(', '):base.availability,metadata_source:`https://www.themoviedb.org/${type}/${id}`,identity_verified:true,identity:{version:'source-catalog-identity-v2',method:'tmdb_exact_title',source_title:base.source_title,source_year:base.source_year||null,catalog_title:title,catalog_year:year,catalog_type:type,exact_matches:candidates.length,evidence:['caption_literal_title','catalog_exact_title',disambiguator]}};
