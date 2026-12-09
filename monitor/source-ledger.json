@@ -20561,6 +20561,12 @@
       "source_url": "https://www.instagram.com/ellsoriaa/reel/DgtLo2XCakO/",
       "queued_at": "2026-12-09T00:30:50.628Z",
       "asset_sha256": "da065aa2169828d62b6d35e499e4429db8e0e270a9d1c2132bc69593fea479a3"
+    },
+    "Dgs_uJ-tTRr": {
+      "source_handle": "fuckinggoodmovies",
+      "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/Dgs_uJ-tTRr/",
+      "queued_at": "2026-12-09T00:58:26.231Z",
+      "asset_sha256": "c762bd14074a1870957555a804b63b836bf5975ee65b582757497a226603d571"
     }
   },
   "checks": {
@@ -20592,19 +20598,19 @@
       "checked_at": "2026-12-09T00:30:23.435Z"
     },
     "relatedfilms": {
-      "checked_at": "2026-12-08T21:09:44.870Z"
+      "checked_at": "2026-12-09T00:35:44.992Z"
     },
     "uneedmink": {
-      "checked_at": "2026-12-08T21:14:54.646Z"
+      "checked_at": "2026-12-09T00:41:04.552Z"
     },
     "cinemoviie": {
-      "checked_at": "2026-12-08T21:20:01.845Z"
+      "checked_at": "2026-12-09T00:46:05.382Z"
     },
     "filmreelsvault": {
-      "checked_at": "2026-12-08T21:30:26.744Z"
+      "checked_at": "2026-12-09T00:50:28.477Z"
     },
     "fuckinggoodmovies": {
-      "checked_at": "2026-12-08T21:35:21.644Z"
+      "checked_at": "2026-12-09T00:56:27.749Z"
     },
     "movie_vault_4u": {
       "checked_at": "2026-12-08T21:40:36.786Z"
@@ -20620,68 +20626,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-07T17:01:21.578Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 67,
-      "attempts": 0,
-      "inventory": 4452,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-07T17:02:23.542Z"
-    },
-    {
-      "started_at": "2026-12-07T17:06:30.308Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 0,
-      "attempts": 0,
-      "inventory": 4452,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-07T17:07:37.116Z"
-    },
-    {
-      "started_at": "2026-12-07T17:11:39.680Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 88,
-      "attempts": 0,
-      "inventory": 4452,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-07T17:12:02.930Z"
-    },
-    {
-      "started_at": "2026-12-07T17:16:47.783Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/Dgp1eVetgCt/",
-          "stage": "capture_or_queue",
-          "error": "Movie is already represented in the publishing queue"
-        }
-      ],
-      "discovered": 328,
-      "attempts": 1,
-      "inventory": 4453,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-07T17:18:27.054Z"
-    },
-    {
-      "started_at": "2026-12-07T17:21:55.329Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/ellsoriaa/reel/Dgpz_ZsC0zF/",
-          "stage": "capture_or_queue",
-          "error": "Source caption has no explicit movie or television title"
-        }
-      ],
-      "discovered": 88,
-      "attempts": 1,
-      "inventory": 4453,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-07T17:22:17.109Z"
-    },
     {
       "started_at": "2026-12-07T17:27:03.954Z",
       "queued": [],
@@ -26014,9 +25958,61 @@
       "inventory": 4460,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-09T00:24:50.419Z"
+    },
+    {
+      "started_at": "2026-12-09T00:29:47.807Z",
+      "queued": [
+        "DgtLo2XCakO"
+      ],
+      "errors": [],
+      "discovered": 168,
+      "attempts": 1,
+      "inventory": 4461,
+      "status": "queued",
+      "finished_at": "2026-12-09T00:30:53.606Z"
+    },
+    {
+      "started_at": "2026-12-09T00:34:52.381Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 245,
+      "attempts": 0,
+      "inventory": 4461,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-09T00:35:45.003Z"
+    },
+    {
+      "started_at": "2026-12-09T00:39:56.974Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 67,
+      "attempts": 0,
+      "inventory": 4461,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-09T00:41:04.575Z"
+    },
+    {
+      "started_at": "2026-12-09T00:45:01.498Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 0,
+      "attempts": 0,
+      "inventory": 4461,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-09T00:46:05.395Z"
+    },
+    {
+      "started_at": "2026-12-09T00:50:06.817Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 88,
+      "attempts": 0,
+      "inventory": 4461,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-09T00:50:28.492Z"
     }
   ],
-  "next_account_index": 6,
+  "next_account_index": 11,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -61300,6 +61296,11 @@
       "handle": "ellsoriaa",
       "url": "https://www.instagram.com/ellsoriaa/reel/DgtLo2XCakO/",
       "shortcode": "DgtLo2XCakO"
+    },
+    "Dgs_uJ-tTRr": {
+      "handle": "fuckinggoodmovies",
+      "url": "https://www.instagram.com/fuckinggoodmovies/reel/Dgs_uJ-tTRr/",
+      "shortcode": "Dgs_uJ-tTRr"
     }
   },
   "discovery_depth": {
@@ -61309,11 +61310,11 @@
     "the_goodfilms": 50,
     "film.fission": 40,
     "ellsoriaa": 50,
-    "relatedfilms": 60,
-    "uneedmink": 70,
-    "cinemoviie": 80,
-    "filmreelsvault": 20,
-    "fuckinggoodmovies": 80,
+    "relatedfilms": 70,
+    "uneedmink": 80,
+    "cinemoviie": 20,
+    "filmreelsvault": 30,
+    "fuckinggoodmovies": 20,
     "movie_vault_4u": 20,
     "popcorncutzz": 20,
     "cinamagiraffe41": 20,
