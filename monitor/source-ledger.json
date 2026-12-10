@@ -20627,6 +20627,12 @@
       "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DgxQzngA9vx/",
       "queued_at": "2026-12-10T15:51:07.938Z",
       "asset_sha256": "4861b147de9a3b6e5ca4cb2b09d39620c530a4fe0c6340a6c54b4f5c1cce77df"
+    },
+    "DgxYMdmTTK7": {
+      "source_handle": "thecinemanerd.ig",
+      "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DgxYMdmTTK7/",
+      "queued_at": "2026-12-10T16:25:51.717Z",
+      "asset_sha256": "2821b467ba4d718f074afc80c02cf115233c1d57d9e953ddccb4586fa7891ebb"
     }
   },
   "checks": {
@@ -20640,10 +20646,10 @@
       "checked_at": "2026-09-08T02:48:18.115Z"
     },
     "reelgoodmovies": {
-      "checked_at": "2026-12-10T08:07:29.095Z"
+      "checked_at": "2026-12-10T16:19:37.486Z"
     },
     "thecinemanerd.ig": {
-      "checked_at": "2026-12-10T08:13:24.760Z"
+      "checked_at": "2026-12-10T16:24:37.376Z"
     },
     "theacenyc": {
       "checked_at": "2026-12-10T08:18:29.658Z"
@@ -20673,95 +20679,19 @@
       "checked_at": "2026-12-10T15:49:27.762Z"
     },
     "movie_vault_4u": {
-      "checked_at": "2026-12-10T07:45:23.249Z"
+      "checked_at": "2026-12-10T15:54:43.349Z"
     },
     "popcorncutzz": {
-      "checked_at": "2026-12-10T07:52:46.958Z"
+      "checked_at": "2026-12-10T16:04:53.799Z"
     },
     "cinamagiraffe41": {
-      "checked_at": "2026-12-10T07:57:46.928Z"
+      "checked_at": "2026-12-10T16:09:54.117Z"
     },
     "primefilmtv": {
-      "checked_at": "2026-12-10T08:02:57.389Z"
+      "checked_at": "2026-12-10T16:15:06.754Z"
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-09T09:34:13.587Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DgsE5SZtxW2/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 1,
-      "inventory": 4464,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-09T09:34:20.575Z"
-    },
-    {
-      "started_at": "2026-12-09T09:39:18.118Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 8,
-      "attempts": 0,
-      "inventory": 4464,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-09T09:39:48.291Z"
-    },
-    {
-      "started_at": "2026-12-09T09:44:22.101Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 88,
-      "attempts": 0,
-      "inventory": 4464,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-09T09:44:43.228Z"
-    },
-    {
-      "started_at": "2026-12-09T09:49:26.628Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 34,
-      "attempts": 0,
-      "inventory": 4464,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-09T09:49:48.605Z"
-    },
-    {
-      "started_at": "2026-12-09T09:54:31.243Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 128,
-      "attempts": 0,
-      "inventory": 4464,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-09T09:55:00.497Z"
-    },
-    {
-      "started_at": "2026-12-09T09:59:36.455Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 88,
-      "attempts": 0,
-      "inventory": 4464,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-09T09:59:58.068Z"
-    },
-    {
-      "started_at": "2026-12-09T10:04:41.140Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 128,
-      "attempts": 0,
-      "inventory": 4464,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-09T10:05:10.643Z"
-    },
     {
       "started_at": "2026-12-09T10:09:46.382Z",
       "queued": [],
@@ -25795,9 +25725,112 @@
       "inventory": 4473,
       "status": "candidates_on_hold",
       "finished_at": "2026-12-10T15:44:34.059Z"
+    },
+    {
+      "started_at": "2026-12-10T15:48:35.577Z",
+      "queued": [
+        "DgxQzngA9vx"
+      ],
+      "errors": [],
+      "discovered": 244,
+      "attempts": 1,
+      "inventory": 4474,
+      "status": "queued",
+      "finished_at": "2026-12-10T15:51:10.930Z"
+    },
+    {
+      "started_at": "2026-12-10T15:53:40.953Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 288,
+      "attempts": 0,
+      "inventory": 4474,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-10T15:54:43.362Z"
+    },
+    {
+      "started_at": "2026-12-10T15:58:46.453Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DCeu2jgy3BO/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/uneedmink/reel/DZbqwhnT0Uq/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DdwxMJqsBrV/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/relatedfilms/reel/DeSPbeMzok2/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/theacenyc/reel/Dfpg5SORxLK/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdoYWyWzhP3/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 6,
+      "inventory": 4474,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-10T15:59:54.932Z"
+    },
+    {
+      "started_at": "2026-12-10T16:03:51.526Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 288,
+      "attempts": 0,
+      "inventory": 4474,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-10T16:04:53.813Z"
+    },
+    {
+      "started_at": "2026-12-10T16:08:58.631Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 0,
+      "attempts": 0,
+      "inventory": 4474,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-10T16:09:54.132Z"
+    },
+    {
+      "started_at": "2026-12-10T16:14:04.029Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 288,
+      "attempts": 0,
+      "inventory": 4474,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-10T16:15:06.768Z"
+    },
+    {
+      "started_at": "2026-12-10T16:19:08.701Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 8,
+      "attempts": 0,
+      "inventory": 4474,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-10T16:19:37.502Z"
     }
   ],
-  "next_account_index": 11,
+  "next_account_index": 2,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -25814,10 +25847,10 @@
     "DCeu2jgy3BO": {
       "collector_version": 14,
       "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
-      "failed_at": "2026-12-10T12:56:15.974Z",
-      "failures": 379,
+      "failed_at": "2026-12-10T15:58:56.183Z",
+      "failures": 380,
       "terminal": false,
-      "retry_at": "2026-12-10T15:56:15.974Z"
+      "retry_at": "2026-12-10T18:58:56.183Z"
     },
     "DdEzwoeNeTI": {
       "collector_version": 7,
@@ -25942,10 +25975,10 @@
     "DZbqwhnT0Uq": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-10T12:56:48.310Z",
-      "failures": 370,
+      "failed_at": "2026-12-10T15:59:03.155Z",
+      "failures": 371,
       "terminal": false,
-      "retry_at": "2026-12-10T15:56:48.310Z"
+      "retry_at": "2026-12-10T18:59:03.155Z"
     },
     "Dcyg3cHOJWx": {
       "collector_version": 7,
@@ -26434,10 +26467,10 @@
     "DdoYWyWzhP3": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-10T12:57:55.871Z",
-      "failures": 364,
+      "failed_at": "2026-12-10T15:59:54.913Z",
+      "failures": 365,
       "terminal": false,
-      "retry_at": "2026-12-10T15:57:55.871Z"
+      "retry_at": "2026-12-10T18:59:54.914Z"
     },
     "DdoYK2ahxnK": {
       "collector_version": 12,
@@ -26528,10 +26561,10 @@
     "DdwxMJqsBrV": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-10T12:57:20.596Z",
-      "failures": 367,
+      "failed_at": "2026-12-10T15:59:21.881Z",
+      "failures": 368,
       "terminal": false,
-      "retry_at": "2026-12-10T15:57:20.596Z"
+      "retry_at": "2026-12-10T18:59:21.881Z"
     },
     "DdwymejMeG9": {
       "collector_version": 14,
@@ -27738,10 +27771,10 @@
     "DeSPbeMzok2": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-10T12:57:27.721Z",
-      "failures": 322,
+      "failed_at": "2026-12-10T15:59:28.924Z",
+      "failures": 323,
       "terminal": false,
-      "retry_at": "2026-12-10T15:57:27.721Z"
+      "retry_at": "2026-12-10T18:59:28.924Z"
     },
     "DeOZ0YzJPrY": {
       "collector_version": 14,
@@ -35914,10 +35947,10 @@
     "Dfpg5SORxLK": {
       "collector_version": 14,
       "error": "Exact source caption missing, generic or truncated; needs review",
-      "failed_at": "2026-12-10T12:57:35.783Z",
-      "failures": 170,
+      "failed_at": "2026-12-10T15:59:35.679Z",
+      "failures": 171,
       "terminal": false,
-      "retry_at": "2026-12-10T15:57:35.783Z"
+      "retry_at": "2026-12-10T18:59:35.679Z"
     },
     "DfkfcIyRHTD": {
       "collector_version": 14,
@@ -61162,11 +61195,16 @@
       "handle": "fuckinggoodmovies",
       "url": "https://www.instagram.com/fuckinggoodmovies/reel/DgxQzngA9vx/",
       "shortcode": "DgxQzngA9vx"
+    },
+    "DgxYMdmTTK7": {
+      "handle": "thecinemanerd.ig",
+      "url": "https://www.instagram.com/thecinemanerd.ig/reel/DgxYMdmTTK7/",
+      "shortcode": "DgxYMdmTTK7"
     }
   },
   "discovery_depth": {
-    "reelgoodmovies": 30,
-    "thecinemanerd.ig": 20,
+    "reelgoodmovies": 40,
+    "thecinemanerd.ig": 30,
     "theacenyc": 20,
     "the_goodfilms": 30,
     "film.fission": 20,
@@ -61176,9 +61214,9 @@
     "cinemoviie": 70,
     "filmreelsvault": 80,
     "fuckinggoodmovies": 70,
-    "movie_vault_4u": 70,
-    "popcorncutzz": 70,
-    "cinamagiraffe41": 70,
-    "primefilmtv": 70
+    "movie_vault_4u": 80,
+    "popcorncutzz": 80,
+    "cinamagiraffe41": 80,
+    "primefilmtv": 80
   }
 }
