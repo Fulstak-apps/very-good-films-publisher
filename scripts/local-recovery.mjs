@@ -93,8 +93,13 @@ if(brand.enabled&&sourceBuffered<sourceTarget){
 let runs=[],workflowError;
 try{runs=JSON.parse(ghRead(['run','list','-R',repo,'--workflow','publisher.yml','--limit','20','--json','status,conclusion,createdAt']));}
 catch(error){workflowError=String(error.message||error).slice(0,500);}
-const active=runs.some(x=>['queued','in_progress','waiting','pending','requested'].includes(x.status));
 const now=Date.now();
+// GitHub can occasionally retain a completed run in the workflow-list API as
+// `queued`.  Treating that record as active indefinitely prevents the local
+// watchdog from dispatching a due, verified clip.  A real publisher run is
+// short-lived, so only a recent active record is allowed to hold recovery.
+const activeWindow={queued:20*60_000,waiting:20*60_000,pending:20*60_000,requested:20*60_000,in_progress:45*60_000};
+const active=runs.some(x=>activeWindow[x.status]&&now-Date.parse(x.createdAt)<activeWindow[x.status]);
 const posted=memory.items.filter(x=>x.instagram_published_at);
 const last=Math.max(0,...posted.map(x=>Date.parse(x.instagram_published_at)));
 // A partial item has a confirmed delivery on at least one independent
