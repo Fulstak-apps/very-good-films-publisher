@@ -88,7 +88,7 @@ test('local recovery persists a repaired queue before dispatch',async()=>{
  assert.match(script,/const activeWindow=/);
  assert.match(script,/now-Date\.parse\(x\.createdAt\)<activeWindow\[x\.status\]/);
  assert.match(script,/const recoverableReview=/);
- assert.match(script,/inboxPending\|\|recoverableReview/);
+ assert.doesNotMatch(script,/shouldDispatch\(\{active,ready,pending,due,withinCap,discovered/);
  assert.ok(script.indexOf("spawn(process.execPath,['scripts/source-collector.mjs']")<script.indexOf('try{ghDispatch();report.action'));
 });
 
