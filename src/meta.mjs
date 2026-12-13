@@ -160,8 +160,22 @@ export async function publish(memory,brand,save){
  // next Instagram slot hostage.
  const threadsAvailable=aa.some(a=>a.name==='threads');
  let backlogQuarantined=false;
- let threadsBacklog=threadsAvailable&&memory.items.find(x=>threadsBacklogEligible(x,memory.platforms.threads));
- if(threadsBacklog){const errors=validate(threadsBacklog,true);if(errors.length){threadsBacklog.status='needs_review';threadsBacklog.review_reason=`Pre-publish validation failed: ${errors.join('; ')}`;threadsBacklog.updated_at=new Date().toISOString();threadsBacklog=null;backlogQuarantined=true;}}
+ let threadsBacklog=null;
+ if(threadsAvailable){
+  for(const pending of memory.items){
+   if(!threadsBacklogEligible(pending,memory.platforms.threads))continue;
+   const errors=validate(pending,true);
+   if(!errors.length){
+    threadsBacklog=pending;
+    if(pending.threads_review_reason){delete pending.threads_review_reason;backlogQuarantined=true;}
+    break;
+   }
+   // This is only a missing Threads delivery; existing IG/FB posts remain
+   // published and must continue to count toward pacing and duplicate checks.
+   const reason=`Pre-publish validation failed: ${errors.join('; ')}`;
+   if(pending.threads_review_reason!==reason){pending.threads_review_reason=reason;backlogQuarantined=true;}
+  }
+ }
  const selection=threadsBacklog?{item:threadsBacklog,quarantined:[]}:aa.some(a=>a.name!=='facebook')?selectPublishCandidate(memory.items,brand):{item:null,quarantined:[]};
  const item=selection.item;
  if(selection.quarantined.length||backlogQuarantined)await save();

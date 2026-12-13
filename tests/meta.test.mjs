@@ -180,3 +180,19 @@ test('Facebook caption fix targets only the expected Page and requires readback'
  assert.equal(item.facebook_caption,fix.new_caption);
  assert.equal(writes,1);
 });
+
+test('invalid Threads-only backlog preserves confirmed Instagram and Facebook publication',async t=>{
+ const previous={THREADS_USER_ID:process.env.THREADS_USER_ID,THREADS_ACCESS_TOKEN:process.env.THREADS_ACCESS_TOKEN};
+ Object.assign(process.env,{THREADS_USER_ID:'threads-id',THREADS_ACCESS_TOKEN:'threads-token'});
+ t.after(()=>{for(const [k,v] of Object.entries(previous)){if(v===undefined)delete process.env[k];else process.env[k]=v;}});
+ const item={status:'published',threads_pending:true,instagram_media_id:'ig-confirmed',facebook_media_id:'fb-confirmed',published_at:'2026-12-12T00:00:00Z'};
+ const state={items:[item],platforms:{}};
+ const req=t.mock.method(globalThis,'fetch',async(_u,init)=>{
+  assert.equal(init.method,'GET');
+  return Response.json({id:'threads-id',username:'verygood.films'});
+ });
+ const result=await publish(state,{enabled:true,threads_handle:'verygood.films',platforms:{instagram:false,facebook:false,threads:true}},async()=>{});
+ assert.equal(result.status,'no_eligible_scene');assert.equal(item.status,'published');
+ assert.equal(item.instagram_media_id,'ig-confirmed');assert.equal(item.facebook_media_id,'fb-confirmed');
+ assert.equal(item.threads_pending,true);assert.match(item.threads_review_reason,/validation failed/);assert.equal(req.mock.callCount(),1);
+});
