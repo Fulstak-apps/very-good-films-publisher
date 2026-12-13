@@ -124,3 +124,40 @@ test('Facebook Page identity mismatch blocks writes',async t=>{
  assert.match(result.errors[0],/account identity mismatch/);
  assert.equal(request.mock.callCount(),1);
 });
+test('Facebook catch-up only sends a selected historical clip after checking live inventory',async t=>{
+ facebookEnv(t,'page-id','page-token');
+ const old={...mirroredSource(),published_at:'2026-01-01T12:00:00Z',facebook_pending:undefined};
+ const browse=[{...old,key:'not-allowlisted'},old];let posts=0,reads=0;
+ t.mock.method(globalThis,'fetch',async (url,init)=>{
+  const path=new URL(url).pathname;
+  if(path.endsWith('/me'))return Response.json({id:'page-id',name:'Very Good Films'});
+  if(/\/(video_reels|published_posts)$/.test(path)){reads++;return Response.json({data:[]});}
+  assert.equal(init.method,'POST');assert.equal(reads,2);
+  posts++; return Response.json({id:'new-backfill-video'});
+ });
+ const brand={...facebookBrand,facebook_catchup:{keys:[old.key]}};
+ const memory={items:browse,platforms:{}};
+ assert.equal((await publish(memory,brand,async()=>{})).status,'facebook_published');
+ assert.equal(old.facebook_media_id,'new-backfill-video');
+ assert.equal(browse[0].facebook_media_id,undefined);
+ await publish(memory,brand,async()=>{});
+ assert.equal(posts,1);
+});
+test('Facebook catch-up fails closed when inventory is unavailable and skips a matching title',async t=>{
+ facebookEnv(t,'page-id','page-token');
+ const old={...mirroredSource(),facebook_pending:undefined}; let offline=true;
+ t.mock.method(globalThis,'fetch',async (url,init)=>{
+  const path=new URL(url).pathname;assert.equal(init.method,'GET');
+  if(path.endsWith('/me'))return Response.json({id:'page-id',name:'Very Good Films'});
+  if(path.endsWith('/published_posts'))return Response.json({data:[]});
+  if(offline)throw new Error('inventory unavailable');
+  return Response.json({data:[{id:'already-live',description:'Sunshine (2007) 🎬\nOld copy'}]});
+ });
+ const brand={...facebookBrand,facebook_catchup:{keys:[old.key]}};
+ const memory={items:[old],platforms:{}};
+ assert.equal((await publish(memory,brand,async()=>{})).status,'facebook_inventory_check_failed');
+ assert.equal(old.facebook_publish_requested_at,undefined);
+ offline=false;
+ assert.equal((await publish(memory,brand,async()=>{})).status,'facebook_duplicate_skipped');
+ assert.equal(old.facebook_catchup_duplicate_id,'already-live');
+});

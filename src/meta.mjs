@@ -17,6 +17,26 @@ export function facebookBacklogEligible(item,now=Date.now()){
  const at=Date.parse(item.published_at||'');
  return item.status==='published'&&Boolean(item.instagram_media_id)&&item.facebook_pending===true&&!item.facebook_media_id&&!item.facebook_publish_requested_at&&!item.facebook_abandoned_at&&Number.isFinite(at)&&at<=now&&now-at<24*3600_000;
 }
+export function facebookCatchupEligible(item,keys){
+ return keys.has(item.key)&&item.status==='published'&&Boolean(item.instagram_media_id)&&!item.facebook_media_id&&!item.facebook_publish_requested_at&&!item.facebook_abandoned_at;
+}
+export function facebookSlotOpen(items,brand,now=Date.now()){
+ const dates=items.map(x=>Date.parse(x.facebook_published_at||'')).filter(t=>Number.isFinite(t)&&t<=now);
+ const latest=dates.reduce((n,t)=>Math.max(n,t),0);
+ const gap=Math.max(30,Number(brand.minimum_gap_minutes)||0);
+ return (!latest||now-latest>=gap*60000)&&dates.filter(t=>now-t<86400000).length<Math.min(48,Number(brand.daily_cap)||48);
+}
+const facebookTitleLine=text=>String(text||'').split('\n')[0].normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+async function facebookCatchupDuplicate(a,item){
+ const expected=facebookTitleLine(caption(item,item.caption_style,false,'facebook').text);
+ if(!expected)throw new Error('missing title for Facebook duplicate check');
+ const [reels,posts]=await Promise.all([
+  graph(a.base,a.token,`${a.id}/video_reels`,{fields:'id,description',limit:'100'}),
+  graph(a.base,a.token,`${a.id}/published_posts`,{fields:'id,message',limit:'100'}),
+ ]);
+ if(!Array.isArray(reels.data)||!Array.isArray(posts.data))throw new Error('Facebook inventory unavailable');
+ return [...reels.data,...posts.data].find(v=>[v.description,v.message].some(t=>facebookTitleLine(t)===expected))?.id||null;
+}
 async function sendFacebookVideo(a,item,state,save){
  const text=caption(item,item.caption_style,false,'facebook').text;
  item.facebook_publish_requested_at=new Date().toISOString();
@@ -126,12 +146,24 @@ export async function publish(memory,brand,save){
  const item=selection.item;
  if(selection.quarantined.length||backlogQuarantined)await save();
  const facebook=aa.find(a=>a.name==='facebook');
+ const facebookCanPost=facebook&&facebookSlotOpen(memory.items,brand);
  if(!item){
-  // Only retry recent, explicitly queued mirrors, never infer a historical backfill.
-  const pending=facebook&&memory.items.find(x=>facebookBacklogEligible(x));
-  if(pending&&!validate(pending,true).length){
-   const delivered=await sendFacebookVideo(facebook,pending,memory.platforms.facebook,save);
-   return {status:delivered?'facebook_published':'facebook_pending',key:pending.key,errors:[...verificationErrors,...[pending.facebook_error].filter(Boolean)]};
+  const keys=new Set(brand.facebook_catchup?.keys||[]);
+  const pending=facebookCanPost&&memory.items.find(x=>facebookBacklogEligible(x)&&!validate(x,true).length);
+  const historical=facebookCanPost&&!pending&&memory.items.filter(x=>facebookCatchupEligible(x,keys)&&!x.facebook_catchup_duplicate_id&&!validate(x,true).length).sort((a,b)=>b.published_at.localeCompare(a.published_at))[0];
+  const next=pending||historical;
+  if(next){
+   if(historical){
+    let duplicate;
+    try{duplicate=await facebookCatchupDuplicate(facebook,historical);}
+    catch(e){return {status:'facebook_inventory_check_failed',errors:[...verificationErrors,e.message]};}
+    if(duplicate){
+     historical.facebook_catchup_duplicate_id=duplicate;await save();
+     return {status:'facebook_duplicate_skipped',key:historical.key,errors:verificationErrors};
+    }
+   }
+   const delivered=await sendFacebookVideo(facebook,next,memory.platforms.facebook,save);
+   return {status:delivered?'facebook_published':'facebook_pending',key:next.key,errors:[...verificationErrors,...[next.facebook_error].filter(Boolean)]};
   }
   return {status:'no_eligible_scene',quarantined:selection.quarantined,errors:verificationErrors};
  }
@@ -167,7 +199,7 @@ export async function publish(memory,brand,save){
   else delete item.threads_pending;
   if(!threadsBacklog&&fbCredentialStatus!=='disabled'&&!item.facebook_media_id&&!item.facebook_abandoned_at)item.facebook_pending=true;
   await save();
-  if(facebook&&facebookBacklogEligible(item))await sendFacebookVideo(facebook,item,memory.platforms.facebook,save);
+  if(facebookCanPost&&facebookBacklogEligible(item))await sendFacebookVideo(facebook,item,memory.platforms.facebook,save);
   const allEnabledConfirmed=configured.every(a=>item[`${a.name}_media_id`]||item[`${a.name}_abandoned_at`]);
   if(allEnabledConfirmed)await cleanupLocalMedia(item);
  }
