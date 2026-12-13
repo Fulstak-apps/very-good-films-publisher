@@ -26,3 +26,11 @@ See [Architecture](docs/ARCHITECTURE.md), [Scene feed contract](docs/SCENE_FEED.
 
 The catalog and configured scene feeds are the source of publishable clips. A title discovered from metadata alone cannot produce an authentic film scene. Browser login, API authorization, and scene supply are separate setup steps.
 Facebook Page publishing uses two additional GitHub Actions secrets: `FACEBOOK_PAGE_ID` and `FACEBOOK_PAGE_ACCESS_TOKEN`. When present, every newly confirmed Instagram clip is also published as a Facebook Page video with the same caption. Facebook delivery is tracked independently from Instagram and Threads.
+
+For Facebook recovery, store both values as GitHub Actions secrets for the
+`production` environment (or repository Actions secrets) and use a Page access
+token for **Very Good Films** with permission to publish Page videos. The
+health report shows missing credentials and the last Facebook video ID
+independently of Instagram. Recent explicitly queued mirrors can retry after
+the connection returns; old posts are not bulk-republished. Check the Page
+before retrying an upload marked as having an uncertain outcome.
