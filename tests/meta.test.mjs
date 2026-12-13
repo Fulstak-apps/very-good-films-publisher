@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {accounts,threadsBacklogEligible,selectPublishCandidate,releaseFailedItem,publish} from '../src/meta.mjs';
+import {accounts,threadsBacklogEligible,selectPublishCandidate,releaseFailedItem,publish,repairFacebookCaption} from '../src/meta.mjs';
 
 test('disabled destinations do not block an active publisher',()=>{
  const env={INSTAGRAM_USER_ID:'ig',INSTAGRAM_ACCESS_TOKEN:'igt'};
@@ -160,4 +160,23 @@ test('Facebook catch-up fails closed when inventory is unavailable and skips a m
  offline=false;
  assert.equal((await publish(memory,brand,async()=>{})).status,'facebook_duplicate_skipped');
  assert.equal(old.facebook_catchup_duplicate_id,'already-live');
+});
+
+
+test('Facebook caption fix targets only the expected Page and requires readback',async t=>{
+ const fix={key:'exact',video_id:'video',old_phrase:'old information',new_caption:'new description'};
+ const item={key:'exact',facebook_media_id:'video'};
+ const account={id:'page',base:'https://example.test/v24',token:'unused'};
+ let owner='other',description='old information',writes=0;
+ t.mock.method(globalThis,'fetch',async(url,init)=>{
+  assert.equal(new URL(url).pathname,'/v24/video');
+  if(init.method==='POST'){writes++;description=init.body.get('description');return Response.json({success:true});}
+  return Response.json({id:'video',from:{id:owner},description});
+ });
+ assert.equal(await repairFacebookCaption(account,{items:[item]},async()=>{},fix),false);
+ assert.equal(writes,0);
+ delete item.facebook_caption_repair_failed_at; owner='page';
+ assert.equal(await repairFacebookCaption(account,{items:[item]},async()=>{},fix),true);
+ assert.equal(item.facebook_caption,fix.new_caption);
+ assert.equal(writes,1);
 });
