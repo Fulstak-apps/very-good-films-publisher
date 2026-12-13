@@ -10,6 +10,7 @@ import {queuePlan} from '../src/queue.mjs';
 import {holdUnreviewed} from '../src/review.mjs';
 import {enforceSourcePolicy,approvedSource} from '../src/source-policy.mjs';
 import {importPrepared} from '../src/imports.mjs';
+import {releaseVerifiedSource} from '../src/verified-source-catalog.mjs';
 import {importClassics} from '../src/classic-imports.mjs';
 import {enrichSourceMetadata,verifiedSourceIdentity,selectSourceMetadataBatch,releasableMetadataHold} from '../src/source-metadata.mjs';
 const command=process.argv[2]||'status';
@@ -20,6 +21,12 @@ await withLock(async()=>{
  if(!readOnly&&sources.source_feed_only&&enforceSourcePolicy(memory.items))await save();
  if(!readOnly&&(await importPrepared(memory)).added)await save();
  if(!readOnly&&(await importClassics(memory)).added)await save();
+ if(!readOnly){
+  const verified=await readJSON('config/verified-source-catalog.json');
+  let released=0;
+  for(const entry of verified)if(releaseVerifiedSource(memory.items.find(x=>x.key===entry.key),entry))released++;
+  if(released){await save();console.log(JSON.stringify({verifiedCatalogReleased:released}));}
+ }
  // Older inbox imports may predate import-time movie deduplication. Sweep
  // only against confirmed publication history; never let two candidates mark
  // each other duplicate and accidentally remove the sole usable new title.
