@@ -172,3 +172,24 @@ test('Threads keeps title year and credits when synopsis is long',()=>{
  assert.doesNotMatch(text,/Available on Prime/);
  assert.doesNotMatch(text,/Scene context/);
 });
+
+test('Wikipedia cannot recycle the caption year to verify the original instead of its remake',async t=>{
+ const response=x=>Response.json(x);
+ t.mock.method(globalThis,'fetch',async url=>{
+  const u=new URL(url);
+  if(u.searchParams.get('list')==='search')return response({query:{search:[{pageid:1985,title:'Amazing Stories (TV series)'}]}});
+  if(u.searchParams.get('pageids')==='1985')return response({query:{pages:{1985:{title:'Amazing Stories (TV series)',extract:'Amazing Stories is an American anthology television series created by Steven Spielberg, that originally ran on NBC from September 29, 1985, to April 10, 1987. It stars Darnell Example.'}}}});
+  throw Error('Unexpected mocked metadata lookup');
+ });
+ const {enrichSourceMetadata}=await import('../src/source-metadata.mjs');
+ const result=await enrichSourceMetadata('📺 Amazing Stories (2020)\nAmazing Stories is a new television series.');
+ assert.notEqual(result.identity_verified,true);
+ assert.match(result.identity_error,/different release year/);
+});
+
+test('previously cached wrong-year Wikipedia descriptions are held before publishing',()=>{
+ const details={title:'Amazing Stories',year:2020,type:'tv',director:'Steven Spielberg',cast:['Actor'],synopsis:'Amazing Stories is an American anthology television series created by Steven Spielberg, that originally ran on NBC from September 29, 1985, to April 10, 1987.',metadata_source:'https://en.wikipedia.org/wiki/Amazing_Stories',identity_verified:true,identity:{version:'source-catalog-identity-v2',method:'wikipedia_exact_title',source_title:'Amazing Stories',source_year:2020,catalog_title:'Amazing Stories',catalog_year:2020,catalog_type:'tv',evidence:['caption_literal_title','catalog_exact_title','source_year_match']}};
+ assert.equal(verifiedSourceTitle(details),undefined);
+ details.synopsis='Amazing Stories is a 2020 anthology television series based on Steven Spielberg’s original.';
+ assert.equal(verifiedSourceTitle(details),'Amazing Stories');
+});

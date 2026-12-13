@@ -67,9 +67,21 @@ export function sourceDetailsComplete(details){return Boolean(details?.title&&Nu
 // source captions can mention another work, and titles such as Maverick have
 // multiple catalog matches. Publication requires an exact source-to-catalog
 // identity record produced below.
+// Release identity must come from the article/catalog, never from the
+// source caption recycled back as catalog evidence.
+function declaredIntroYear(text){
+ const lead=String(text||'').slice(0,440);
+ const explicit=lead.match(/\b(?:is|was)\s+(?:an?\s+)?(19\d{2}|20\d{2})\b[^.!?]{0,92}\b(?:film|movie|series|sitcom)\b/i);
+ if(explicit)return Number(explicit[1]);
+ const first=lead.split(/(?<=[.!?])\s+/)[0]||'';
+ const initialAiring=first.match(/\b(?:originally ran|first aired|premiered|debuted|released|aired from)\b[^.!?]{0,120}?\b(19\d{2}|20\d{2})\b/i);
+ return initialAiring?Number(initialAiring[1]):undefined;
+}
 export function verifiedSourceTitle(details){
  if(!sourceDetailsComplete(details))return undefined;
  const identity=details.identity||{};
+ const introYear=identity.method==='wikipedia_exact_title'?declaredIntroYear(details.synopsis):undefined;
+ if(introYear&&introYear!==details.year)return undefined;
  if(identity.version!=='source-catalog-identity-v2'||normal(identity.source_title)!==normal(details.title)||normal(identity.catalog_title)!==normal(details.title)||identity.catalog_year!==details.year||identity.catalog_type!==details.type)return undefined;
  if(identity.source_year!=null&&identity.source_year!==details.year)return undefined;
  // Publishing needs three separate checks: a literal title in the source
@@ -101,11 +113,12 @@ async function wikiMetadata(base){
  // Gems); accepting the first result makes a valid queued clip unrecoverable.
  const typed=matching.find(x=>base.media_type_hint==='tv'?/\([^)]*\b(?:tv|television) series\)/i.test(x.title):/\((?:\d{4}\s+)?film\)/i.test(x.title));
  const bare=matching.find(x=>normal(x.title)===normal(base.title_hint));
- const hit=typed||bare||matching.find(x=>! /\((?:soundtrack|album|novel|play|song|video game)\)/i.test(x.title));if(!hit)return base;
+ const exactYear=base.source_year&&matching.find(x=>new RegExp(`\\(${base.source_year}(?:\\s|\\))`).test(x.title)&&! /\((?:[^)]*\b)(?:soundtrack|album|novel|play|song|video game)\)/i.test(x.title));
+ const hit=exactYear||typed||bare||matching.find(x=>! /\((?:soundtrack|album|novel|play|song|video game)\)/i.test(x.title));if(!hit)return base;
  const page=new URL('https://en.wikipedia.org/w/api.php');page.search='action=query&format=json&origin=*&prop=extracts|pageprops&exintro=1&explaintext=1&pageids='+hit.pageid;
  const entry=Object.values((await (await fetch(page,{headers,signal:AbortSignal.timeout(5000)})).json()).query?.pages||{})[0];if(!entry?.title)return base;
  const qid=entry.pageprops?.wikibase_item;
- let director,cast=[],year=base.year;
+ let director,cast=[],year;
  if(qid){
   const entity=await fetch(`https://www.wikidata.org/wiki/Special:EntityData/${qid}.json`,{headers,signal:AbortSignal.timeout(5000)});if(entity.ok){
    const claims=(await entity.json()).entities?.[qid]?.claims||{};
@@ -122,6 +135,9 @@ async function wikiMetadata(base){
   }
  }
  const extract=strip(entry.extract);
+ const introYear=declaredIntroYear(extract);
+ if(introYear&&((year&&introYear!==year)||(base.source_year&&introYear!==base.source_year)))return {...base,identity_error:'Catalog introduction describes a different release year'};
+ year??=introYear;
  if(!year){
   const premiere=extract.match(/\b(?:premiered|debuted|released|aired\s+from)\b[^.]{0,120}?\b(19\d{2}|20\d{2})\b/i);
   if(premiere)year=Number(premiere[1]);
@@ -143,14 +159,14 @@ async function wikiMetadata(base){
  // identity evidence, so count only the matching result that won the
  // film/article selection above.
  const exact=normal(hit.title.replace(/\s*\([^)]*\)$/,''))===normal(base.source_title||base.title_hint)?[hit]:[];
- const yearMatches=!base.source_year||year===base.source_year;
+ const yearMatches=Number.isInteger(year)&&(!base.source_year||year===base.source_year);
  if(!director||!type||normal(title)!==normal(base.source_title||base.title_hint)||exact.length!==1||!yearMatches)return base;
  const disambiguator=base.source_year?'source_year_match':base.media_type_hint===type?'source_type_match':base.structured_title_evidence?'structured_title_match':null;
  if(!disambiguator)return {...base,identity_error:'Title needs an explicit year or media type to disambiguate it'};
  return {...base,title,year,type,director,cast:cast.length?cast:(base.cast||[]),synopsis:extract.slice(0,700),metadata_source:`https://en.wikipedia.org/wiki/${encodeURIComponent(entry.title.replace(/ /g,'_'))}`,identity_verified:true,identity:{version:'source-catalog-identity-v2',method:'wikipedia_exact_title',source_title:base.source_title,source_year:base.source_year||null,catalog_title:title,catalog_year:year,catalog_type:type,exact_matches:exact.length,evidence:['caption_literal_title','catalog_exact_title',disambiguator]}};
 }
 
-export const sourceMetadataVersion='source-caption-film-info-v8';
+export const sourceMetadataVersion='source-caption-film-info-v9';
 const metadataReviewHoldReasons=new Set([
  'Exact title, year, and media type must be verified before publishing',
  'Source identity must pass current three-way verification',

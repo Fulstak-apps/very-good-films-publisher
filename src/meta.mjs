@@ -1,3 +1,4 @@
+import {readFile} from 'node:fs/promises';
 import {advanceContainer} from './container-state.mjs';
 import {caption,eligible,validate} from './editorial.mjs';
 import {sceneFirstMetadata} from './scene-first.mjs';
@@ -16,6 +17,25 @@ export function facebookCredentialStatus(env=process.env,brand={}){
 export function facebookBacklogEligible(item,now=Date.now()){
  const at=Date.parse(item.published_at||'');
  return item.status==='published'&&Boolean(item.instagram_media_id)&&item.facebook_pending===true&&!item.facebook_media_id&&!item.facebook_publish_requested_at&&!item.facebook_abandoned_at&&Number.isFinite(at)&&at<=now&&now-at<24*3600_000;
+}
+export async function repairFacebookCaption(a,memory,save,fix){
+ const item=memory.items.find(x=>x.key===fix.key&&x.facebook_media_id===fix.video_id);
+ if(!item||item.facebook_caption_repaired_at||item.facebook_caption_repair_failed_at)return false;
+ const read=()=>graph(a.base,a.token,fix.video_id,{fields:'id,description,from'});
+ try{
+  const live=await read();
+  if(String(live.id)!==fix.video_id||String(live.from?.id)!==String(a.id))throw new Error('Facebook caption repair stopped: Page or video identity mismatch');
+  if(live.description!==fix.new_caption){
+   if(!live.description?.includes(fix.old_phrase))throw new Error('Facebook caption repair stopped: live caption changed since review');
+   const updated=await graph(a.base,a.token,fix.video_id,{description:fix.new_caption},'POST');
+   if(updated?.success!==true)throw new Error('Facebook did not confirm caption edit');
+   const check=await read();
+   if(check.description!==fix.new_caption)throw new Error('Facebook caption edit did not verify on readback');
+  }
+  item.facebook_caption=fix.new_caption;item.facebook_caption_repaired_at=new Date().toISOString();await save();return true;
+ }catch(e){
+  item.facebook_caption_repair_failed_at=new Date().toISOString();item.facebook_caption_repair_error=e.message;await save();return false;
+ }
 }
 export function facebookCatchupEligible(item,keys){
  return keys.has(item.key)&&item.status==='published'&&Boolean(item.instagram_media_id)&&!item.facebook_media_id&&!item.facebook_publish_requested_at&&!item.facebook_abandoned_at;
@@ -96,7 +116,7 @@ export function releaseFailedItem(item,platformNames,platformState,now=Date.now(
  return true;
 }
 export function classifyMetaError(error){const code=Number(error?.code),sub=Number(error?.subcode);if(code===36004&&sub===2207010)return 'caption_too_long';if(code===4||code===17||code===32||code===613||code===9||error?.rateLimited)return 'rate_limited';if(code===190)return 'auth';if(error?.definitiveRejection)return 'permanent';return 'transient';}
-export async function verifyAccount(a,handle){if(!a.id||!a.token)throw new Error(`${a.name}: missing credentials`);const fields=a.name==='facebook'?'id,name':'id,username';const me=await graph(a.base,a.token,a.name==='facebook'?'me':a.id,{fields});if(String(me.id)!==String(a.id))throw new Error(`${a.name}: account identity mismatch`);if(handle&&((a.name==='instagram'&&me.username?.toLowerCase()!==handle.toLowerCase())||(a.name==='facebook'&&me.name?.trim().toLowerCase()!==handle.trim().toLowerCase())))throw new Error(`${a.name}: account identity mismatch`);return me;}
+export async function verifyAccount(a,handle){if(!a.id||!a.token)throw new Error(`${a.name}: missing credentials`);const fields=a.name==='facebook'?'id,name':'id,username';const me=await graph(a.base,a.token,a.name==='facebook'?'me':a.id,{fields});if(String(me.id)!==String(a.id))throw new Error(`${a.name}: account identity mismatch`);if(handle&&((['instagram','threads'].includes(a.name)&&me.username?.toLowerCase()!==handle.toLowerCase())||(a.name==='facebook'&&me.name?.trim().toLowerCase()!==handle.trim().toLowerCase())))throw new Error(`${a.name}: account identity mismatch`);return me;}
 export async function publish(memory,brand,save){
  if(!brand.enabled)return {status:'paused'};
  // Verify each destination independently. A Threads outage must never prevent
@@ -113,7 +133,7 @@ export async function publish(memory,brand,save){
  for(const a of configured){
   const state=memory.platforms[a.name]??={};
   if(Date.parse(state.retry_at||'')>Date.now()){verificationErrors.push(`${a.name}: cooling down until ${state.retry_at}`);continue;}
-  try{await verifyAccount(a,brand[`${a.name}_handle`]);aa.push(a);if(a.name==='facebook'&&state.last_error){delete state.last_error;await save();}}
+  try{await verifyAccount(a,brand[`${a.name}_handle`]);aa.push(a);if(state.last_error){delete state.last_error;await save();}}
   catch(error){
    state.retry_at=new Date(Date.now()+15*60_000).toISOString();
    state.last_error=error.message;
@@ -146,6 +166,10 @@ export async function publish(memory,brand,save){
  const item=selection.item;
  if(selection.quarantined.length||backlogQuarantined)await save();
  const facebook=aa.find(a=>a.name==='facebook');
+ if(facebook&&brand.facebook_catchup){
+  const corrections=JSON.parse(await readFile(new URL('../config/facebook-caption-repairs.json',import.meta.url),'utf8'));
+  for(const fix of corrections)if(await repairFacebookCaption(facebook,memory,save,fix))return {status:'facebook_caption_repaired',key:fix.key,errors:verificationErrors};
+ }
  const facebookCanPost=facebook&&facebookSlotOpen(memory.items,brand);
  if(!item){
   const keys=new Set(brand.facebook_catchup?.keys||[]);
