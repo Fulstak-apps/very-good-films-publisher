@@ -32,6 +32,9 @@ const delivery=Object.fromEntries(['instagram','threads'].filter(p=>brand.platfo
  const headItemConfirmed=Boolean(published[0]?.[`${p}_media_id`]&&published[0]?.[`${p}_published_at`]&&hoursSinceLast!==null&&hoursSinceLast<=1);
  return [p,{mediaId:latest?.[`${p}_media_id`]||null,hoursSinceVideo:age,headItemConfirmed,healthy:age!==null&&(age<=1||headItemConfirmed)}];
 }));
+// Report Facebook separately: missing credentials require a Page admin, not watchdog dispatches.
+const facebookLatest=memory.items.filter(x=>x.facebook_media_id&&x.facebook_published_at).sort((a,b)=>Date.parse(b.facebook_published_at)-Date.parse(a.facebook_published_at))[0];
+const facebook={enabled:brand.platforms?.facebook===true,credentials:memory.platforms?.facebook?.credentials||'unknown',lastError:memory.platforms?.facebook?.last_error||null,mediaId:facebookLatest?.facebook_media_id||null,publishedAt:facebookLatest?.facebook_published_at||null,pending:memory.items.filter(x=>x.facebook_pending&&!x.facebook_publish_requested_at&&!x.facebook_abandoned_at&&now-Date.parse(x.published_at||'')<24*3600_000).length,needsReconciliation:memory.items.filter(x=>x.facebook_publish_requested_at&&!x.facebook_media_id).length};
 const queueHours=ready*brand.minimum_gap_minutes/60;
 let sourceLedger={};try{sourceLedger=JSON.parse(await fs.readFile('monitor/source-ledger.json','utf8'));}catch{}
 const sourceRecovery={restricted:Boolean(sourceLedger.session_error),reason:sourceLedger.session_error||null,retryAfter:sourceLedger.retry_after||null};
@@ -49,10 +52,11 @@ const refillNeeded=brand.enabled&&readyReserveHours<(brand.refill_warning_hours|
 const healthy=!brand.enabled||(deliveryHealthy&&refillHealthy);
 const report={at:new Date().toISOString(),healthy,ready,publishing,stalePublishing,needsReview,lastInstagramPost:published[0]?.instagram_published_at||null,lastInstagramMediaId:published[0]?.instagram_media_id||null,hoursSinceLast,sourceAccounts:JSON.parse(await fs.readFile('config/sources.json','utf8')).instagram_source_accounts.map(x=>x.handle),recentErrors};
 Object.assign(report,refillHealth(memory.items,brand,sourceLedger,now));
-Object.assign(report,{delivery,queueHours,queueLow:queueHours<2,readyReserveHours,refillNeeded,sourceRecovery,deliveryHealthy,refillHealthy});
+Object.assign(report,{delivery,facebook,queueHours,queueLow:queueHours<2,readyReserveHours,refillNeeded,sourceRecovery,deliveryHealthy,refillHealthy});
 await fs.writeFile('health-report.json',JSON.stringify(report,null,2)+'\n');
 const summary=process.env.GITHUB_STEP_SUMMARY;
 if(summary)await fs.appendFile(summary,`### Very Good Films health\n\n- Status: **${healthy?'healthy':'attention required'}**\n- Ready queue: **${ready}**\n- Publishing: **${publishing}**\n- Needs review: **${needsReview}**\n- Last Instagram post: **${report.lastInstagramPost||'none'}**\n- Hours since last post: **${hoursSinceLast===null?'n/a':hoursSinceLast.toFixed(2)}**\n`);
 console.log(JSON.stringify(report));
 if(summary)await fs.appendFile(summary,`\n- Source refill: **${sourceRecovery.restricted?'restricted':'no session restriction recorded'}**\n- Refill retry: **${sourceRecovery.retryAfter||'normal schedule'}**\n- Source detail: ${sourceRecovery.reason||'none'}\n`);
+if(summary&&facebook.enabled)await fs.appendFile(summary,`\n- Facebook credentials: **${facebook.credentials}**\n- Last Facebook video ID: **${facebook.mediaId||'none'}**\n- Facebook uploads needing manual reconciliation: **${facebook.needsReconciliation}**\n`);
 if(!healthy&&process.env.VGF_HEALTH_STRICT==='1')process.exitCode=1;

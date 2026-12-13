@@ -63,3 +63,64 @@ test('Instagram Reel creation sends and records long-form caption with the scene
  assert.equal(form.get('thumb_offset'),'1700');
  assert.equal(item.instagram_caption,text);
 });
+
+const facebookFixture=()=>({kind:'source_repost',key:'sunshine-test',status:'ready',film:{id:'instagram:sunshine'},scene:{id:'scene',start:0,end:33},source_post_url:'https://www.instagram.com/film.fission/reel/sunshine-test/',source_caption:'Sunshine (2007) #not-our-caption',source_details:{title:'Sunshine',year:2007,type:'movie',director:'Danny Boyle',cast:['Cillian Murphy'],synopsis:'A crew sets out to reignite the dying sun. The mission is humanity’s last chance to turn back a global freeze. A production note that was cut off midsente',metadata_source:'https://en.wikipedia.org/wiki/Sunshine_(2007_film)',identity_verified:true,identity:{version:'source-catalog-identity-v2',evidence:['caption_literal_title','catalog_exact_title','source_year_match'],source_title:'Sunshine',catalog_title:'Sunshine',source_year:2007,catalog_year:2007,catalog_type:'movie'}},video_url:'https://example.org/v.mp4',asset_sha256:'a'.repeat(64),qa:{source_verified:true,media_verified:true,branding:'very-good-films-only-v1',frame_preserved:true}});
+const facebookBrand={enabled:true,facebook_handle:'Very Good Films',platforms:{instagram:false,threads:false,facebook:true},daily_cap:48,minimum_gap_minutes:30};
+function facebookEnv(t,id,token){
+ for(const [key,value] of Object.entries({FACEBOOK_PAGE_ID:id,FACEBOOK_PAGE_ACCESS_TOKEN:token})){
+  const prior=process.env[key];t.after(()=>{if(prior===undefined)delete process.env[key];else process.env[key]=prior;});
+  if(value===undefined)delete process.env[key];else process.env[key]=value;
+ }
+}
+function mirroredSource(){
+ return {...facebookFixture(),status:'published',published_at:new Date(Date.now()-60000).toISOString(),instagram_media_id:'ig-id',facebook_pending:true};
+}
+test('Facebook missing secrets are reported without sending a network request',async t=>{
+ facebookEnv(t,undefined,undefined);
+ const fetch=t.mock.method(globalThis,'fetch',async()=>{throw new Error('unexpected request')});
+ const memory={items:[],platforms:{}};
+ const result=await publish(memory,facebookBrand,async()=>{});
+ assert.match(result.errors[0],/missing FACEBOOK_PAGE_ID or FACEBOOK_PAGE_ACCESS_TOKEN/);
+ assert.equal(memory.platforms.facebook.credentials,'missing_credentials');
+ assert.equal(fetch.mock.callCount(),0);
+});
+test('Facebook delivers only a recently queued mirror once and records its own ID',async t=>{
+ facebookEnv(t,'page-id','page-token');
+ let writes=0;
+ const pending=mirroredSource(), historical={...mirroredSource(),key:'historical',facebook_pending:undefined};
+ const memory={platforms:{},items:[historical,pending]};
+ t.mock.method(globalThis,'fetch',async(url,init)=>{
+  if(new URL(url).pathname.endsWith('/me'))return Response.json({id:'page-id',name:'Very Good Films'});
+  assert.equal(new URL(url).pathname,'/v24.0/page-id/videos');
+  assert.equal(init.method,'POST');
+  assert.ok(pending.facebook_publish_requested_at);
+  assert.match(init.body.get('description'),/SUNSHINE/);
+  writes++;return Response.json({id:'fb-video'});
+ });
+ assert.equal((await publish(memory,facebookBrand,async()=>{})).status,'facebook_published');
+ assert.equal(pending.facebook_media_id,'fb-video');
+ assert.equal(historical.facebook_media_id,undefined);
+ await publish(memory,facebookBrand,async()=>{});
+ assert.equal(writes,1);
+});
+test('Facebook never repeats an upload with an uncertain outcome',async t=>{
+ facebookEnv(t,'page-id','page-token');
+ const pending=mirroredSource(),memory={platforms:{},items:[pending]};
+ let attempts=0;
+ t.mock.method(globalThis,'fetch',async(url)=>{
+  if(new URL(url).pathname.endsWith('/me'))return Response.json({id:'page-id',name:'Very Good Films'});
+  attempts++;throw new Error('timeout');
+ });
+ await publish(memory,facebookBrand,async()=>{});
+ assert.ok(pending.facebook_publish_requested_at);
+ delete memory.platforms.facebook.retry_at;
+ await publish(memory,facebookBrand,async()=>{});
+ assert.equal(attempts,1);
+});
+test('Facebook Page identity mismatch blocks writes',async t=>{
+ facebookEnv(t,'page-id','page-token');
+ const request=t.mock.method(globalThis,'fetch',async()=>Response.json({id:'wrong-page',name:'Very Good Films'}));
+ const result=await publish({platforms:{},items:[mirroredSource()]},facebookBrand,async()=>{});
+ assert.match(result.errors[0],/account identity mismatch/);
+ assert.equal(request.mock.callCount(),1);
+});

@@ -9,6 +9,39 @@ export async function graph(base,token,path,params={},method='GET'){
  if(!res.ok||data.error){const detail=data.error?.error_user_msg||data.error?.message||data.error?.type||'no detail';const e=new Error(`Meta HTTP ${res.status}, code ${data.error?.code??'unknown'}, subcode ${data.error?.error_subcode??'none'}: ${detail}`);e.code=data.error?.code;e.subcode=data.error?.error_subcode;e.definitiveRejection=res.status<500&&!!data.error;e.rateLimited=res.status===429||[4,17,32,613,9].includes(data.error?.code);throw e;}return data;
 }
 export function accounts(env=process.env,brand={}){return [{name:'instagram',base:'https://graph.instagram.com',id:env.INSTAGRAM_USER_ID,token:env.INSTAGRAM_ACCESS_TOKEN},{name:'threads',base:'https://graph.threads.net/v1.0',id:env.THREADS_USER_ID,token:env.THREADS_ACCESS_TOKEN},{name:'facebook',base:'https://graph.facebook.com/v24.0',id:env.FACEBOOK_PAGE_ID,token:env.FACEBOOK_PAGE_ACCESS_TOKEN}].filter(a=>brand.platforms?.[a.name]!==false && a.id && a.token);}
+export function facebookCredentialStatus(env=process.env,brand={}){
+ if(brand.platforms?.facebook!==true)return 'disabled';
+ return env.FACEBOOK_PAGE_ID?.trim()&&env.FACEBOOK_PAGE_ACCESS_TOKEN?.trim()?'configured':'missing_credentials';
+}
+export function facebookBacklogEligible(item,now=Date.now()){
+ const at=Date.parse(item.published_at||'');
+ return item.status==='published'&&Boolean(item.instagram_media_id)&&item.facebook_pending===true&&!item.facebook_media_id&&!item.facebook_publish_requested_at&&!item.facebook_abandoned_at&&Number.isFinite(at)&&at<=now&&now-at<24*3600_000;
+}
+async function sendFacebookVideo(a,item,state,save){
+ const text=caption(item,item.caption_style,false,'facebook').text;
+ item.facebook_publish_requested_at=new Date().toISOString();
+ await save();
+ let response;
+ try{
+  response=await graph(a.base,a.token,`${a.id}/videos`,{file_url:item.video_url,description:text},'POST');
+  if(!response?.id)throw new Error('Facebook returned no video ID; check the Page before retrying');
+ }catch(error){
+  const kind=classifyMetaError(error);
+  item.facebook_error_class=kind;
+  item.facebook_error=error.message;
+  if(error.definitiveRejection){
+   delete item.facebook_publish_requested_at;
+   if(kind==='permanent'||kind==='caption_too_long')item.facebook_abandoned_at=new Date().toISOString();
+  }
+  state.retry_at=new Date(Date.now()+(kind==='rate_limited'?60:15)*60000).toISOString();
+  await save();
+  return false;
+ }
+ item.facebook_caption=text;item.facebook_media_id=response.id;item.facebook_published_at=new Date().toISOString();
+ delete item.facebook_pending;delete item.facebook_error;delete item.facebook_error_class;
+ await save();
+ return true;
+}
 export function threadsBacklogEligible(item,state={},now=Date.now()){
  if(item.status!=='published'||item.threads_pending!==true||item.threads_media_id||item.threads_abandoned_at)return false;
  if(Date.parse(state.retry_at||'')>now)return false;
@@ -43,18 +76,24 @@ export function releaseFailedItem(item,platformNames,platformState,now=Date.now(
  return true;
 }
 export function classifyMetaError(error){const code=Number(error?.code),sub=Number(error?.subcode);if(code===36004&&sub===2207010)return 'caption_too_long';if(code===4||code===17||code===32||code===613||code===9||error?.rateLimited)return 'rate_limited';if(code===190)return 'auth';if(error?.definitiveRejection)return 'permanent';return 'transient';}
-export async function verifyAccount(a,handle){if(!a.id||!a.token)throw new Error(`${a.name}: missing credentials`);const fields=a.name==='facebook'?'id,name':'id,username';const me=await graph(a.base,a.token,a.id,{fields});if(String(me.id)!==String(a.id))throw new Error(`${a.name}: account identity mismatch`);if(handle&&a.name==='instagram'&&me.username?.toLowerCase()!==handle.toLowerCase())throw new Error(`${a.name}: account identity mismatch`);return me;}
+export async function verifyAccount(a,handle){if(!a.id||!a.token)throw new Error(`${a.name}: missing credentials`);const fields=a.name==='facebook'?'id,name':'id,username';const me=await graph(a.base,a.token,a.name==='facebook'?'me':a.id,{fields});if(String(me.id)!==String(a.id))throw new Error(`${a.name}: account identity mismatch`);if(handle&&((a.name==='instagram'&&me.username?.toLowerCase()!==handle.toLowerCase())||(a.name==='facebook'&&me.name?.trim().toLowerCase()!==handle.trim().toLowerCase())))throw new Error(`${a.name}: account identity mismatch`);return me;}
 export async function publish(memory,brand,save){
  if(!brand.enabled)return {status:'paused'};
  // Verify each destination independently. A Threads outage must never prevent
  // Instagram from publishing (or vice versa); the unavailable platform will be
  // resumed from the same item on a later run.
  const configured=accounts(process.env,brand), verificationErrors=[];
+ const fbCredentialStatus=facebookCredentialStatus(process.env,brand);
+ if(fbCredentialStatus!=='disabled'){
+  const state=memory.platforms.facebook??={};
+  if(state.credentials!==fbCredentialStatus){state.credentials=fbCredentialStatus;await save();}
+  if(fbCredentialStatus==='missing_credentials')verificationErrors.push('Facebook: missing FACEBOOK_PAGE_ID or FACEBOOK_PAGE_ACCESS_TOKEN');
+ }
  const aa=[];
  for(const a of configured){
   const state=memory.platforms[a.name]??={};
   if(Date.parse(state.retry_at||'')>Date.now()){verificationErrors.push(`${a.name}: cooling down until ${state.retry_at}`);continue;}
-  try{await verifyAccount(a,brand[`${a.name}_handle`]);aa.push(a);}
+  try{await verifyAccount(a,brand[`${a.name}_handle`]);aa.push(a);if(a.name==='facebook'&&state.last_error){delete state.last_error;await save();}}
   catch(error){
    state.retry_at=new Date(Date.now()+15*60_000).toISOString();
    state.last_error=error.message;
@@ -83,10 +122,19 @@ export async function publish(memory,brand,save){
  let backlogQuarantined=false;
  let threadsBacklog=threadsAvailable&&memory.items.find(x=>threadsBacklogEligible(x,memory.platforms.threads));
  if(threadsBacklog){const errors=validate(threadsBacklog,true);if(errors.length){threadsBacklog.status='needs_review';threadsBacklog.review_reason=`Pre-publish validation failed: ${errors.join('; ')}`;threadsBacklog.updated_at=new Date().toISOString();threadsBacklog=null;backlogQuarantined=true;}}
- const selection=threadsBacklog?{item:threadsBacklog,quarantined:[]}:selectPublishCandidate(memory.items,brand);
+ const selection=threadsBacklog?{item:threadsBacklog,quarantined:[]}:aa.some(a=>a.name!=='facebook')?selectPublishCandidate(memory.items,brand):{item:null,quarantined:[]};
  const item=selection.item;
  if(selection.quarantined.length||backlogQuarantined)await save();
- if(!item)return {status:'no_eligible_scene',quarantined:selection.quarantined};
+ const facebook=aa.find(a=>a.name==='facebook');
+ if(!item){
+  // Only retry recent, explicitly queued mirrors, never infer a historical backfill.
+  const pending=facebook&&memory.items.find(x=>facebookBacklogEligible(x));
+  if(pending&&!validate(pending,true).length){
+   const delivered=await sendFacebookVideo(facebook,pending,memory.platforms.facebook,save);
+   return {status:delivered?'facebook_published':'facebook_pending',key:pending.key,errors:[...verificationErrors,...[pending.facebook_error].filter(Boolean)]};
+  }
+  return {status:'no_eligible_scene',quarantined:selection.quarantined,errors:verificationErrors};
+ }
  const existingDelivery=['instagram','threads','facebook'].some(p=>item[`${p}_container_id`]||item[`${p}_media_id`]||item[`${p}_reconcile_required`]);
  const sceneFirstSettings=brand.scene_first?.enabled&&(!existingDelivery||item.scene_first_trial)?brand.scene_first:null;
  const sceneFirst=sceneFirstMetadata(item,sceneFirstSettings);
@@ -95,6 +143,7 @@ export async function publish(memory,brand,save){
   item.status='publishing';item.updated_at=new Date().toISOString();await save();
  }
  for(const a of aa){
+  if(a.name==='facebook')continue;
   if(item[`${a.name}_media_id`]||item[`${a.name}_abandoned_at`])continue;
   memory.platforms[a.name]??={};const state=memory.platforms[a.name];if(Date.parse(state.retry_at||'')>Date.now())continue;
   try{
@@ -102,14 +151,6 @@ export async function publish(memory,brand,save){
     const q=await graph(a.base,a.token,`${a.id}/content_publishing_limit`,{fields:'quota_usage,config'});const d=q.data?.[0];if(!d||!Number.isFinite(d.quota_usage)||!d.config?.quota_total)throw new Error('Cannot verify Instagram quota');if(d.quota_usage>=d.config.quota_total){state.retry_at=new Date(Date.now()+3600000).toISOString();await save();continue;}
    }
    const text=caption(item,item.caption_style,a.name==='threads',a.name).text;
-   if(a.name==='facebook'){
-    if(!item.facebook_media_id){
-     const posted=await graph(a.base,a.token,`${a.id}/videos`,{file_url:item.video_url,description:text},'POST');
-     if(!posted?.id)throw new Error('facebook: publish response missing ID');
-     item.facebook_caption=text;item.facebook_media_id=posted.id;item.facebook_published_at=new Date().toISOString();item.updated_at=new Date().toISOString();await save();
-    }
-    continue;
-   }
    await advanceContainer({item,prefix:a.name,save,
     create:async()=>{
      const created=await graph(a.base,a.token,`${a.id}/${a.name==='instagram'?'media':'threads'}`,a.name==='instagram'?{media_type:'REELS',video_url:item.video_url,caption:text,share_to_feed:'true',...(Number.isInteger(sceneFirst?.cover_offset_ms)?{thumb_offset:String(sceneFirst.cover_offset_ms)}:{})}:{media_type:'VIDEO',video_url:item.video_url,text},'POST');
@@ -124,7 +165,9 @@ export async function publish(memory,brand,save){
   item.status='published';item.published_at??=new Date().toISOString();item.updated_at=new Date().toISOString();
   if(configured.some(a=>a.name==='threads')&&!item.threads_media_id&&!item.threads_abandoned_at)item.threads_pending=true;
   else delete item.threads_pending;
+  if(!threadsBacklog&&fbCredentialStatus!=='disabled'&&!item.facebook_media_id&&!item.facebook_abandoned_at)item.facebook_pending=true;
   await save();
+  if(facebook&&facebookBacklogEligible(item))await sendFacebookVideo(facebook,item,memory.platforms.facebook,save);
   const allEnabledConfirmed=configured.every(a=>item[`${a.name}_media_id`]||item[`${a.name}_abandoned_at`]);
   if(allEnabledConfirmed)await cleanupLocalMedia(item);
  }
