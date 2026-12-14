@@ -239424,10 +239424,15 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "ready",
+      "status": "publishing",
       "discovered_at": "2026-11-24T07:57:14.152Z",
       "key": "dc68e08224ff69b6d245fd70ae6289ee9c4bb7f67221f3d6a08bdbd2a1cf36e4",
-      "metadata_retry_at": "2026-12-14T23:23:41.171Z"
+      "metadata_retry_at": "2026-12-14T23:23:41.171Z",
+      "scene_first_trial": {
+        "lane": null,
+        "cover_offset_ms": null
+      },
+      "updated_at": "2026-12-14T18:00:39.353Z"
     },
     {
       "kind": "source_repost",
@@ -249272,7 +249277,7 @@
       "retry_at": "2026-11-08T11:09:20.850Z"
     },
     "threads": {
-      "retry_at": "2026-12-14T17:37:22.627Z",
+      "retry_at": "2026-12-14T18:15:38.501Z",
       "last_error": "Meta HTTP 401, code 190, subcode 0: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     },
     "facebook": {
