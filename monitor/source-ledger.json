@@ -20801,16 +20801,6 @@
   },
   "runs": [
     {
-      "started_at": "2026-12-13T03:24:26.120Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 88,
-      "attempts": 0,
-      "inventory": 4502,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-13T03:24:45.371Z"
-    },
-    {
       "started_at": "2026-12-13T03:29:31.016Z",
       "queued": [],
       "errors": [
@@ -26432,6 +26422,18 @@
       "inventory": 4507,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-14T15:53:12.695Z"
+    },
+    {
+      "started_at": "2026-12-14T15:58:07.506Z",
+      "queued": [
+        "Dg7Tug4AUXd"
+      ],
+      "errors": [],
+      "discovered": 128,
+      "attempts": 1,
+      "inventory": 4508,
+      "status": "queued",
+      "finished_at": "2026-12-14T15:59:09.373Z"
     }
   ],
   "next_account_index": 11,
