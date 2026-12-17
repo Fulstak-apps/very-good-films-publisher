@@ -221469,7 +221469,7 @@
         "source_title": "Home Alone",
         "source_year": 2026,
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "title_hint_verified": "Home Alone",
         "title": "Home Alone",
@@ -221492,7 +221492,8 @@
             "catalog_exact_title",
             "source_year_match"
           ]
-        }
+        },
+        "identity_error": "Catalog introduction describes a different release year"
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261113/09419ed699c1eced3df6b706712ab68d35136c5ee4a63040d5ba4fe0a436cc76.mp4?download=1",
       "asset_sha256": "09419ed699c1eced3df6b706712ab68d35136c5ee4a63040d5ba4fe0a436cc76",
@@ -221519,7 +221520,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T04:57:17.105Z",
       "key": "f372a66f0610d94505787f281f34cd5aad147f1d38c6305dca7a233732417c58",
-      "metadata_retry_at": "2026-12-12T06:22:07.563Z"
+      "metadata_retry_at": "2026-12-17T09:34:31.757Z"
     },
     {
       "kind": "source_repost",
@@ -221539,8 +221540,8 @@
         "media_type_hint": "tv",
         "source_title": "The Sopranos",
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
-        "identity_verified": true,
+        "version": "source-caption-film-info-v9",
+        "identity_verified": false,
         "title_hint_verified": "The Sopranos",
         "title": "The Sopranos",
         "type": "tv",
@@ -221592,7 +221593,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T04:57:17.751Z",
       "key": "6bc9709f4d1e8a0f460edc1fc9677a1513820877b2771ee60a52574f22c2729d",
-      "metadata_retry_at": "2026-12-12T06:22:06.874Z"
+      "metadata_retry_at": "2026-12-17T09:34:30.860Z"
     },
     {
       "kind": "source_repost",
@@ -221695,7 +221696,7 @@
         "title_hint": "Game of Thrones",
         "source_title": "Game of Thrones",
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "identity_error": "Title needs an explicit year or media type to disambiguate it"
       },
@@ -221724,7 +221725,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T05:02:22.557Z",
       "key": "0efb603f62782677582e9aae54598d0ddc7bfae984f2fc10dd62ad2cdbafb1f2",
-      "metadata_retry_at": "2026-12-12T06:22:06.159Z"
+      "metadata_retry_at": "2026-12-17T09:34:30.177Z"
     },
     {
       "kind": "source_repost",
@@ -221745,7 +221746,7 @@
         "source_title": "9-1-1",
         "source_year": 2018,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261113/ce02eb64000130017cdf3a87da2d2bd26e36752e8d940719cc63e8d013f19b04.mp4?download=1",
@@ -221773,7 +221774,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-13T05:48:14.306Z",
       "key": "ab72be437b900884f9165886980175673685296a4a72f0ce5d3c0863cfabc3c1",
-      "metadata_retry_at": "2026-12-12T06:17:04.212Z"
+      "metadata_retry_at": "2026-12-17T09:34:29.489Z"
     },
     {
       "kind": "source_repost",
@@ -221796,17 +221797,34 @@
         "source_title": "Confession",
         "source_year": 2026,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "version": "source-caption-film-info-v9",
+        "identity_verified": true,
         "cast": [
-          "James Franco",
           "Rob Lowe",
-          "Jennifer Jason Leigh",
-          "Kodi Smit-McPhee",
-          "Nick Nolte",
-          "and Emile Hirsch"
+          "James Franco",
+          "Jennifer Jason Leigh"
         ],
-        "title_hint_verified": "Confession (2026)"
+        "title_hint_verified": "Confession (2026)",
+        "title": "Confession",
+        "type": "movie",
+        "director": "Václav Marhoul",
+        "synopsis": "Confession is a 2026 American film directed by Václav Marhoul and written by Ben Shapiro.",
+        "metadata_source": "https://en.wikipedia.org/wiki/Confession_(2026_film)",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Confession",
+          "source_year": 2026,
+          "catalog_title": "Confession",
+          "catalog_year": 2026,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261113/d6bdfcdc2695d8aacf26abff9f4e6bc3eb0667a8d2a6c5438bc227b49fe9c4d7.mp4?download=1",
       "asset_sha256": "d6bdfcdc2695d8aacf26abff9f4e6bc3eb0667a8d2a6c5438bc227b49fe9c4d7",
@@ -221829,11 +221847,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-13T05:48:14.728Z",
       "key": "5b21922f80b2cec86606d3555137400c54e0bc178c8a8be9b4dfcf88dc8ef315",
-      "metadata_retry_at": "2026-12-12T06:17:03.804Z"
+      "metadata_retry_at": "2026-12-17T09:34:29.054Z"
     },
     {
       "kind": "source_repost",
