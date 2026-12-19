@@ -20819,6 +20819,12 @@
       "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DhIQ8A5AH56/",
       "queued_at": "2026-12-19T16:55:35.175Z",
       "asset_sha256": "2119f23278c84ee80ee266cda17e6e3feadca4d12c57a4f169d7900ac92b5639"
+    },
+    "DhIjxKFBmGW": {
+      "source_handle": "movie_vault_4u",
+      "source_url": "https://www.instagram.com/movie_vault_4u/reel/DhIjxKFBmGW/",
+      "queued_at": "2026-12-19T16:58:41.312Z",
+      "asset_sha256": "874d2f7a9f6c0f9c900e19c035c199175cd6954425fa15dbbabdc4859ed684f6"
     }
   },
   "checks": {
@@ -20865,7 +20871,7 @@
       "checked_at": "2026-12-19T16:52:59.197Z"
     },
     "movie_vault_4u": {
-      "checked_at": "2026-12-19T06:55:34.986Z"
+      "checked_at": "2026-12-19T16:58:14.009Z"
     },
     "popcorncutzz": {
       "checked_at": "2026-12-19T07:10:50.367Z"
@@ -20878,16 +20884,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-18T01:19:54.345Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 34,
-      "attempts": 0,
-      "inventory": 4528,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-18T01:20:35.709Z"
-    },
     {
       "started_at": "2026-12-18T01:25:00.140Z",
       "queued": [],
@@ -26081,9 +26077,21 @@
       "inventory": 4533,
       "status": "candidates_on_hold",
       "finished_at": "2026-12-19T16:48:41.051Z"
+    },
+    {
+      "started_at": "2026-12-19T16:52:39.550Z",
+      "queued": [
+        "DhIQ8A5AH56"
+      ],
+      "errors": [],
+      "discovered": 88,
+      "attempts": 1,
+      "inventory": 4534,
+      "status": "queued",
+      "finished_at": "2026-12-19T16:55:37.631Z"
     }
   ],
-  "next_account_index": 11,
+  "next_account_index": 12,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -62004,6 +62012,11 @@
       "handle": "fuckinggoodmovies",
       "url": "https://www.instagram.com/fuckinggoodmovies/reel/DhIQ8A5AH56/",
       "shortcode": "DhIQ8A5AH56"
+    },
+    "DhIjxKFBmGW": {
+      "handle": "movie_vault_4u",
+      "url": "https://www.instagram.com/movie_vault_4u/reel/DhIjxKFBmGW/",
+      "shortcode": "DhIjxKFBmGW"
     }
   },
   "discovery_depth": {
@@ -62018,7 +62031,7 @@
     "cinemoviie": 80,
     "filmreelsvault": 80,
     "fuckinggoodmovies": 30,
-    "movie_vault_4u": 30,
+    "movie_vault_4u": 40,
     "popcorncutzz": 30,
     "cinamagiraffe41": 30,
     "primefilmtv": 30
