@@ -20867,6 +20867,12 @@
       "source_url": "https://www.instagram.com/film.fission/reel/DhLoKYkybLj/",
       "queued_at": "2026-12-20T21:45:40.778Z",
       "asset_sha256": "42f5f9a9a3531f4957f3aa02b0e9f4d539dd3fe769affba3b14ae91a1937627f"
+    },
+    "DhL4WAPCpNc": {
+      "source_handle": "ellsoriaa",
+      "source_url": "https://www.instagram.com/ellsoriaa/reel/DhL4WAPCpNc/",
+      "queued_at": "2026-12-20T21:50:16.227Z",
+      "asset_sha256": "785a6d9a6fac25dee60bb3c87809c810a4fb7fd1c9d682dd996c7f1df462d015"
     }
   },
   "checks": {
@@ -20895,7 +20901,7 @@
       "checked_at": "2026-12-20T21:44:35.874Z"
     },
     "ellsoriaa": {
-      "checked_at": "2026-12-20T19:01:38.113Z"
+      "checked_at": "2026-12-20T21:49:48.601Z"
     },
     "relatedfilms": {
       "checked_at": "2026-12-20T19:07:00.944Z"
@@ -20926,22 +20932,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-19T22:05:44.676Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdoYWyWzhP3/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 1,
-      "inventory": 4541,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-19T22:06:03.293Z"
-    },
     {
       "started_at": "2026-12-19T22:10:49.960Z",
       "queued": [],
@@ -25780,9 +25770,21 @@
       "inventory": 4550,
       "status": "candidates_on_hold",
       "finished_at": "2026-12-20T21:39:56.898Z"
+    },
+    {
+      "started_at": "2026-12-20T21:43:49.621Z",
+      "queued": [
+        "DhLoKYkybLj"
+      ],
+      "errors": [],
+      "discovered": 208,
+      "attempts": 1,
+      "inventory": 4551,
+      "status": "queued",
+      "finished_at": "2026-12-20T21:45:43.228Z"
     }
   ],
-  "next_account_index": 5,
+  "next_account_index": 6,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -61860,6 +61862,11 @@
       "handle": "film.fission",
       "url": "https://www.instagram.com/film.fission/reel/DhLoKYkybLj/",
       "shortcode": "DhLoKYkybLj"
+    },
+    "DhL4WAPCpNc": {
+      "handle": "ellsoriaa",
+      "url": "https://www.instagram.com/ellsoriaa/reel/DhL4WAPCpNc/",
+      "shortcode": "DhL4WAPCpNc"
     }
   },
   "discovery_depth": {
@@ -61868,7 +61875,7 @@
     "theacenyc": 70,
     "the_goodfilms": 20,
     "film.fission": 60,
-    "ellsoriaa": 60,
+    "ellsoriaa": 70,
     "relatedfilms": 80,
     "uneedmink": 20,
     "cinemoviie": 30,
