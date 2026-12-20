@@ -250705,6 +250705,126 @@
       "discovered_at": "2026-12-20T06:50:18.792Z",
       "key": "994ad7b773b883400b604484ac6963930ecac4e9ab2ed5fb9d2cc77017d647ed",
       "metadata_retry_at": "2026-12-20T12:50:22.596Z"
+    },
+    {
+      "kind": "source_repost",
+      "film": {
+        "id": "instagram:DhL4WAPCpNc",
+        "title": "@ellsoriaa clip"
+      },
+      "scene": {
+        "id": "DhL4WAPCpNc",
+        "start": 0,
+        "end": 31.708
+      },
+      "source_post_url": "https://www.instagram.com/ellsoriaa/reel/DhL4WAPCpNc/",
+      "source_caption": "amuck, 1972 \n\n#barbarabouchet #amuck #farleygranger #fyp #rosalbaneri",
+      "source_details": {
+        "title_hint": "amuck",
+        "year": 1972,
+        "source_title": "amuck",
+        "source_year": 1972,
+        "structured_title_evidence": false,
+        "version": "source-caption-film-info-v9",
+        "identity_verified": true,
+        "title": "Amuck!",
+        "type": "movie",
+        "director": "Silvio Amadio",
+        "cast": [
+          "Farley Granger",
+          "Barbara Bouchet",
+          "Rosalba Neri"
+        ],
+        "synopsis": "Amuck! (Italian: Alla ricerca del piacere, lit. 'In Pursuit of Pleasure') is a 1972 Italian giallo film written and directed by Silvio Amadio.",
+        "metadata_source": "https://en.wikipedia.org/wiki/Amuck!",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "amuck",
+          "source_year": 1972,
+          "catalog_title": "Amuck!",
+          "catalog_year": 1972,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
+      },
+      "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261220/785a6d9a6fac25dee60bb3c87809c810a4fb7fd1c9d682dd996c7f1df462d015.mp4?download=1",
+      "asset_sha256": "785a6d9a6fac25dee60bb3c87809c810a4fb7fd1c9d682dd996c7f1df462d015",
+      "qa": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 31.624,
+        "audio": "aac",
+        "video": "h264",
+        "frame_preserved": true,
+        "layout": "full-frame-letterbox-v1",
+        "leading_black_trim_seconds": 0.0833333,
+        "first_frame_content": true,
+        "source_verified": true,
+        "media_verified": true,
+        "branding": "very-good-films-only-v1",
+        "reviewed_at": "2026-12-20T21:50:16.217Z",
+        "source_duration": 31.708332,
+        "media_match_method": "unique-complete-stream-duration-dimensions-v1"
+      },
+      "caption_style": "source_repost",
+      "metadata_pending": false,
+      "status": "ready",
+      "discovered_at": "2026-12-20T23:56:17.663Z",
+      "key": "216b09b2f3ef765e17b1af1465afed00ead8f1d787526a3120d4b8be5641ee73"
+    },
+    {
+      "kind": "source_repost",
+      "film": {
+        "id": "instagram:DhLoKYkybLj",
+        "title": "@film.fission clip"
+      },
+      "scene": {
+        "id": "DhLoKYkybLj",
+        "start": 0,
+        "end": 36.1
+      },
+      "source_post_url": "https://www.instagram.com/film.fission/reel/DhLoKYkybLj/",
+      "source_caption": "Florence Pugh and Timothée Chalamet have built one of Hollywood’s most beloved on-screen and off-screen partnerships across three major films: Little Women (2019), Dune: Part Two (2024), and Dune: Part Three (2026).\n\nFans often joke about the recurring cinematic trope connecting their characters: in every project together, Florence Pugh's character ends up marrying Timothée Chalamet's character often while audiences are still emotionally attached to his other love interest (Jo March in Little Women and Chani in the Dune saga).\n.\n.\n.\n#littlewomenmovie #TimotheeChalamet #florencepugh",
+      "source_details": {
+        "title_hint_verified": "Little Women",
+        "title_hint": "Little Women",
+        "source_title": "Little Women",
+        "structured_title_evidence": false,
+        "version": "source-caption-film-info-v9",
+        "identity_verified": false,
+        "identity_error": "Title needs an explicit year or media type to disambiguate it"
+      },
+      "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261220/42f5f9a9a3531f4957f3aa02b0e9f4d539dd3fe769affba3b14ae91a1937627f.mp4?download=1",
+      "asset_sha256": "42f5f9a9a3531f4957f3aa02b0e9f4d539dd3fe769affba3b14ae91a1937627f",
+      "qa": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 36.1,
+        "audio": "aac",
+        "video": "h264",
+        "frame_preserved": true,
+        "layout": "full-frame-letterbox-v1",
+        "leading_black_trim_seconds": 0,
+        "first_frame_content": true,
+        "source_verified": true,
+        "media_verified": true,
+        "branding": "very-good-films-only-v1",
+        "reviewed_at": "2026-12-20T21:45:40.774Z",
+        "source_duration": 36.1,
+        "media_match_method": "unique-complete-stream-duration-dimensions-v1"
+      },
+      "caption_style": "source_repost",
+      "metadata_pending": true,
+      "status": "needs_review",
+      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "discovered_at": "2026-12-20T23:56:18.354Z",
+      "key": "36712dd0e31b04a0047898aabef7d62bc1ff801c7ce5f25e433420efdc688741"
     }
   ],
   "discovery": [],
