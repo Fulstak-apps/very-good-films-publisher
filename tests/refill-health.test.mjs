@@ -17,3 +17,14 @@ test('empty queue is marked for refill while delivery health stays a separate si
  assert.equal(r.refillNeeded,true);
  assert.equal(r.readyReserveHours,0);
 });
+
+test('three inventory scans without captures are reported distinctly from failed captures',()=>{
+ const hold={status:'candidates_on_hold',attempts:0,discovered:29,queued:[]};
+ const retry={status:'no_eligible_clip',attempts:1,discovered:0,queued:[]};
+ const brand={platforms:{instagram:true},minimum_gap_minutes:30};
+ const scans=refillHealth([],brand,{runs:[hold,hold,hold]});
+ assert.equal(scans.refill.exhausted,true);
+ assert.equal(scans.refill.examined,87);
+ assert.equal(scans.refill.attempted,0);
+ assert.equal(refillHealth([],brand,{runs:[hold,hold,retry]}).refill.exhausted,false);
+});

@@ -35,7 +35,6 @@ const delivery=Object.fromEntries(['instagram','threads'].filter(p=>brand.platfo
 // Report Facebook separately: missing credentials require a Page admin, not watchdog dispatches.
 const facebookLatest=memory.items.filter(x=>x.facebook_media_id&&x.facebook_published_at).sort((a,b)=>Date.parse(b.facebook_published_at)-Date.parse(a.facebook_published_at))[0];
 const facebook={enabled:brand.platforms?.facebook===true,credentials:memory.platforms?.facebook?.credentials||'unknown',lastError:memory.platforms?.facebook?.last_error||null,mediaId:facebookLatest?.facebook_media_id||null,publishedAt:facebookLatest?.facebook_published_at||null,pending:memory.items.filter(x=>x.facebook_pending&&!x.facebook_publish_requested_at&&!x.facebook_abandoned_at&&now-Date.parse(x.published_at||'')<24*3600_000).length,needsReconciliation:memory.items.filter(x=>x.facebook_publish_requested_at&&!x.facebook_media_id).length};
-const queueHours=ready*brand.minimum_gap_minutes/60;
 let sourceLedger={};try{sourceLedger=JSON.parse(await fs.readFile('monitor/source-ledger.json','utf8'));}catch{}
 const sourceRecovery={restricted:Boolean(sourceLedger.session_error),reason:sourceLedger.session_error||null,retryAfter:sourceLedger.retry_after||null};
 // A low queue is a refill warning, not a publishing outage. Treating it as a
@@ -46,12 +45,15 @@ const sourceRecovery={restricted:Boolean(sourceLedger.session_error),reason:sour
 // outage while several hours of prepared inventory remain. Escalate it to an
 // unhealthy watchdog state only when the ready reserve falls below two hours.
 const deliveryHealthy=Object.values(delivery).every(x=>x.healthy)&&stalePublishing===0;
-const refillHealthy=!sourceRecovery.restricted||queueHours>=2;
-const readyReserveHours=ready*(brand.minimum_gap_minutes||30)/60;
-const refillNeeded=brand.enabled&&readyReserveHours<(brand.refill_warning_hours||2);
+const refillStatus=refillHealth(memory.items,brand,sourceLedger,now);
+const {readyReserveHours}=refillStatus;
+const refillNeeded=brand.enabled&&refillStatus.refillNeeded;
+const queueHours=readyReserveHours;
+const refillHealthy=!refillNeeded||(!sourceRecovery.restricted&&!refillStatus.refill.exhausted);
+const blockage=sourceRecovery.restricted?'collector_session_restricted':refillStatus.refill.exhausted?'approved_inventory_exhausted':readyReserveHours===0?'no_dispatchable_reserve':null;
 const healthy=!brand.enabled||(deliveryHealthy&&refillHealthy);
 const report={at:new Date().toISOString(),healthy,ready,publishing,stalePublishing,needsReview,lastInstagramPost:published[0]?.instagram_published_at||null,lastInstagramMediaId:published[0]?.instagram_media_id||null,hoursSinceLast,sourceAccounts:JSON.parse(await fs.readFile('config/sources.json','utf8')).instagram_source_accounts.map(x=>x.handle),recentErrors};
-Object.assign(report,refillHealth(memory.items,brand,sourceLedger,now));
+Object.assign(report,refillStatus,{blockage});
 Object.assign(report,{delivery,facebook,queueHours,queueLow:queueHours<2,readyReserveHours,refillNeeded,sourceRecovery,deliveryHealthy,refillHealthy});
 await fs.writeFile('health-report.json',JSON.stringify(report,null,2)+'\n');
 const summary=process.env.GITHUB_STEP_SUMMARY;

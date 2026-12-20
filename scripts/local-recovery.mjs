@@ -135,6 +135,7 @@ Object.assign(report,{collectorStatus,collectorError,repairError,classicsError,w
 report.health=!brand.enabled?'paused':!ready&&!pending?'source_queue_empty':due&&!active?'overdue':'waiting';
 // Deterministic dispatch only. Local model output never executes commands.
 Object.assign(report,refillHealth(memory.items,brand,JSON.parse(await fs.readFile('monitor/source-ledger.json','utf8').catch(()=>'{}'))));
+if(report.health==='source_queue_empty'&&report.refill.exhausted)report.health='approved_inventory_exhausted';
 if(brand.enabled&&shouldDispatch({active,ready,pending,due,withinCap})){
  try{ghDispatch();report.action='dispatched';}
  catch(error){report.action='dispatch_failed';report.dispatchError=String(error.message||error).slice(0,500);}
