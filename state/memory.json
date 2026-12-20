@@ -201375,9 +201375,34 @@
         "source_title": "Pinocchio",
         "source_year": 2022,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
-        "identity_verified": false,
-        "title_hint_verified": "Pinocchio (2022)"
+        "version": "source-caption-film-info-v9",
+        "identity_verified": true,
+        "title_hint_verified": "Pinocchio (2022)",
+        "title": "Pinocchio",
+        "type": "movie",
+        "director": "Robert Zemeckis",
+        "cast": [
+          "Tom Hanks",
+          "Cynthia Erivo",
+          "Luke Evans"
+        ],
+        "synopsis": "Pinocchio is a 2022 American musical fantasy film that is a live-action remake of Walt Disney's 1940 animated film, which itself is based on the 1883 book The Adventures of Pinocchio. The film was directed by Robert Zemeckis, written by Zemeckis and Chris Weitz, and stars Tom Hanks, Cynthia Erivo, Giuseppe Battiston and Luke Evans, with the voices of Benjamin Evan Ainsworth, Joseph Gordon-Levitt, Keegan-Michael Key, and Lorraine Bracco. The reimagined story follows a wooden puppet named Pinocchio, who is brought to life by a blue fairy after being crafted by an old Italian woodcarver named Geppetto. While the role of Pinocchio's conscience Jiminy Cricket attempts to guide Pinocchio in matter",
+        "metadata_source": "https://en.wikipedia.org/wiki/Pinocchio_(2022_live-action_film)",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Pinocchio",
+          "source_year": 2022,
+          "catalog_title": "Pinocchio",
+          "catalog_year": 2022,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261104/b33f41dff299d555048e9fe3332e5668e8ae2e9cc901ea942c9e118b5ffc7ea7.mp4?download=1",
       "asset_sha256": "b33f41dff299d555048e9fe3332e5668e8ae2e9cc901ea942c9e118b5ffc7ea7",
@@ -201400,11 +201425,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-04T14:13:33.865Z",
       "key": "4f852e5cceac8cd6ed30ceb8ee6e38059b1ec98a3b87d996bcf4031bbc672d8c",
-      "metadata_retry_at": "2026-12-12T08:09:10.968Z"
+      "metadata_retry_at": "2026-12-20T12:50:24.868Z"
     },
     {
       "kind": "source_repost",
@@ -201514,7 +201538,7 @@
         "source_title": "58 years later",
         "source_year": 2001,
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261104/80e34ca3c844afc9bf2b3a70a3a6779201de467226b36dd277ae22ca243e34f3.mp4?download=1",
@@ -201542,7 +201566,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-04T16:26:18.460Z",
       "key": "739b1be9d07c43e1736ac296f7cc49f0b0f962d6f9bf5f7b6ee7e085eb37ddd4",
-      "metadata_retry_at": "2026-12-12T08:09:10.502Z"
+      "metadata_retry_at": "2026-12-20T12:50:24.287Z"
     },
     {
       "kind": "source_repost",
@@ -201564,7 +201588,7 @@
         "source_title": "Las Vegas",
         "source_year": 1998,
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261104/d667cd33f4c51a8123dd7afa116c1ef4388d3475dcbef25ad843606032bde04d.mp4?download=1",
@@ -201592,7 +201616,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-04T16:26:19.034Z",
       "key": "806f19be445c9e97b479fb3a9c7d385063b600282317af311441cdb995fd6ec6",
-      "metadata_retry_at": "2026-12-12T08:09:10.373Z"
+      "metadata_retry_at": "2026-12-20T12:50:24.038Z"
     },
     {
       "kind": "source_repost",
@@ -201613,9 +201637,10 @@
         "source_title": "T2",
         "source_year": 1996,
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
-        "title_hint_verified": "T2"
+        "title_hint_verified": "T2",
+        "identity_error": "Catalog introduction describes a different release year"
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261104/e72e4477cef14c4c00561ffc8e2c36e1e6d961379c457642cc2f7d1e626945ca.mp4?download=1",
       "asset_sha256": "e72e4477cef14c4c00561ffc8e2c36e1e6d961379c457642cc2f7d1e626945ca",
@@ -201642,7 +201667,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-04T16:26:19.486Z",
       "key": "fc23c1c9dd656da0c600bca0fecb0c7a48fead018f6bc9e6548f1ecb2c6513fd",
-      "metadata_retry_at": "2026-12-12T08:09:09.870Z"
+      "metadata_retry_at": "2026-12-20T12:50:23.372Z"
     },
     {
       "kind": "source_repost",
@@ -250594,7 +250619,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-12-20T06:50:18.171Z",
-      "key": "dac646bb4b5a37db002b65fa1c779189ef70cf0bdf08f74abb21d902f72feec3"
+      "key": "dac646bb4b5a37db002b65fa1c779189ef70cf0bdf08f74abb21d902f72feec3",
+      "metadata_retry_at": "2026-12-20T12:50:22.769Z"
     },
     {
       "kind": "source_repost",
@@ -250642,7 +250668,8 @@
       "status": "needs_review",
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-12-20T06:50:18.792Z",
-      "key": "994ad7b773b883400b604484ac6963930ecac4e9ab2ed5fb9d2cc77017d647ed"
+      "key": "994ad7b773b883400b604484ac6963930ecac4e9ab2ed5fb9d2cc77017d647ed",
+      "metadata_retry_at": "2026-12-20T12:50:22.596Z"
     }
   ],
   "discovery": [],
