@@ -187129,7 +187129,7 @@
         "source_title": "Chewing Gum",
         "source_year": 2015,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "title_hint_verified": "Chewing Gum"
       },
@@ -187158,7 +187158,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-01T21:45:11.246Z",
       "key": "2312fe6baa3a1c55637351cc44fbe6cd5352afa3557982001c6bc0a828f586af",
-      "metadata_retry_at": "2026-12-12T09:30:49.657Z"
+      "metadata_retry_at": "2026-12-22T08:20:40.698Z"
     },
     {
       "kind": "source_repost",
@@ -187627,7 +187627,7 @@
         "source_title": "The Mysterious Benedict Society",
         "source_year": 2021,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "title_hint_verified": "The Mysterious Benedict Society"
       },
@@ -187656,7 +187656,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-01T22:26:05.724Z",
       "key": "36bfe20a85f8a747368b90595d907f9da13879aaa316c3417d0a16ef9f76e412",
-      "metadata_retry_at": "2026-12-12T09:30:49.254Z"
+      "metadata_retry_at": "2026-12-22T08:20:40.221Z"
     },
     {
       "kind": "source_repost",
@@ -187679,7 +187679,7 @@
         "source_title": "The Mysterious Benedict Society",
         "source_year": 2021,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "title_hint_verified": "The Mysterious Benedict Society"
       },
@@ -187708,7 +187708,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-01T22:31:09.008Z",
       "key": "22bddade4531ee70e2511da0efbd6356fab0a4368abaacd3e8ee79d6433ab417",
-      "metadata_retry_at": "2026-12-12T09:30:48.817Z"
+      "metadata_retry_at": "2026-12-22T08:20:39.489Z"
     },
     {
       "kind": "source_repost",
@@ -188270,8 +188270,33 @@
         "source_title": "Room",
         "source_year": 2015,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
-        "identity_verified": false
+        "version": "source-caption-film-info-v9",
+        "identity_verified": true,
+        "title": "Room",
+        "type": "movie",
+        "director": "Lenny Abrahamson",
+        "cast": [
+          "Brie Larson",
+          "Jacob Tremblay",
+          "Joan Allen"
+        ],
+        "synopsis": "Room is a 2015 survival psychological drama film directed by Lenny Abrahamson and written by Emma Donoghue, based on her 2010 novel. It stars Brie Larson as a young woman who has been held captive for seven years and whose five-year-old son (Jacob Tremblay) was born in captivity. Their escape allows the boy to experience the outside world for the first time. The film also stars Joan Allen, Sean Bridgers, Tom McCamus and William H. Macy. The film was a co-production of Canada, Ireland, the United Kingdom, and the United States and was shot in Toronto, with the set built at Pinewood Toronto Studios. The crew designed each part of the set of the room to be removable to provide access for the cr",
+        "metadata_source": "https://en.wikipedia.org/wiki/Room_(2015_film)",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Room",
+          "source_year": 2015,
+          "catalog_title": "Room",
+          "catalog_year": 2015,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261102/632ce85296a9fa2eae0baea27f4c4831a16bb8f7060a42c667bd8695fb182186.mp4?download=1",
       "asset_sha256": "632ce85296a9fa2eae0baea27f4c4831a16bb8f7060a42c667bd8695fb182186",
@@ -188294,11 +188319,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-11-02T00:38:31.404Z",
       "key": "bfd7b1c65c7d66290e72ae94400531489602a0ddc931f6548ab5b074834d2218",
-      "metadata_retry_at": "2026-12-12T09:30:48.283Z"
+      "metadata_retry_at": "2026-12-22T08:20:38.810Z"
     },
     {
       "kind": "source_repost",
@@ -188679,9 +188703,10 @@
         "source_title": "Hidden Figures",
         "source_year": 2016,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
-        "title_hint_verified": "Hidden Figures"
+        "title_hint_verified": "Hidden Figures",
+        "identity_error": "Catalog introduction describes a different release year"
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261102/ffdb6a75ceadbbf45f8ed115a10c782bbbc4f3e4606ebca2659b968d888e8a30.mp4?download=1",
       "asset_sha256": "ffdb6a75ceadbbf45f8ed115a10c782bbbc4f3e4606ebca2659b968d888e8a30",
@@ -188708,7 +188733,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T02:00:03.865Z",
       "key": "f8932a7659c16c327b7162aeb5119d984c515bdc1b3263d52c6db65ae4893848",
-      "metadata_retry_at": "2026-12-12T09:25:43.120Z"
+      "metadata_retry_at": "2026-12-22T08:20:38.147Z"
     },
     {
       "kind": "source_repost",
@@ -188729,7 +188754,7 @@
         "availability": "Where to Watch: Check Hulu, Netflix, Disney+, Amazon Prime Video, and Apple TV for current streaming or digital purchase availability",
         "source_title": "Grey’s Anatomy (2005–Present)",
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261102/0df63bfadf4ce29e127c3b3278b4babaa72dd07cddf6d15818efc877103dec6f.mp4?download=1",
@@ -188757,7 +188782,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-11-02T03:01:13.898Z",
       "key": "2f52d2de21376c41a1c5655ea5f44ea82ed061fa5be83cee6b808efa9dddf027",
-      "metadata_retry_at": "2026-12-12T09:25:42.680Z"
+      "metadata_retry_at": "2026-12-22T08:20:37.424Z"
     },
     {
       "kind": "source_repost",
