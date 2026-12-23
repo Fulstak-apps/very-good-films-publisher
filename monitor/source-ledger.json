@@ -20909,6 +20909,12 @@
       "source_url": "https://www.instagram.com/film.fission/reel/DhQ06UQyE_G/",
       "queued_at": "2026-12-23T05:15:29.540Z",
       "asset_sha256": "5800a22df3669ea2b23142387f789caaa8ff449732400c2bd403fe2fa5a26351"
+    },
+    "DhQ_z3CBuEn": {
+      "source_handle": "ellsoriaa",
+      "source_url": "https://www.instagram.com/ellsoriaa/reel/DhQ_z3CBuEn/",
+      "queued_at": "2026-12-23T05:20:21.373Z",
+      "asset_sha256": "4cd939477a53c971eac321097846ba699d1363f2bcc4b388a608e2ba8361a3f3"
     }
   },
   "checks": {
@@ -20937,7 +20943,7 @@
       "checked_at": "2026-12-23T05:13:40.261Z"
     },
     "ellsoriaa": {
-      "checked_at": "2026-12-22T17:52:26.461Z"
+      "checked_at": "2026-12-23T05:18:49.834Z"
     },
     "relatedfilms": {
       "checked_at": "2026-12-23T04:05:03.450Z"
@@ -20968,16 +20974,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-21T07:11:18.837Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 8,
-      "attempts": 0,
-      "inventory": 4552,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-21T07:12:07.917Z"
-    },
     {
       "started_at": "2026-12-21T07:16:24.979Z",
       "queued": [],
@@ -26177,9 +26173,21 @@
       "inventory": 4561,
       "status": "candidates_on_hold",
       "finished_at": "2026-12-23T05:07:54.395Z"
+    },
+    {
+      "started_at": "2026-12-23T05:12:22.646Z",
+      "queued": [
+        "DhQ06UQyE_G"
+      ],
+      "errors": [],
+      "discovered": 328,
+      "attempts": 1,
+      "inventory": 4562,
+      "status": "queued",
+      "finished_at": "2026-12-23T05:15:32.623Z"
     }
   ],
-  "next_account_index": 5,
+  "next_account_index": 6,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -62352,6 +62360,11 @@
       "handle": "film.fission",
       "url": "https://www.instagram.com/film.fission/reel/DhQ06UQyE_G/",
       "shortcode": "DhQ06UQyE_G"
+    },
+    "DhQ_z3CBuEn": {
+      "handle": "ellsoriaa",
+      "url": "https://www.instagram.com/ellsoriaa/reel/DhQ_z3CBuEn/",
+      "shortcode": "DhQ_z3CBuEn"
     }
   },
   "discovery_depth": {
@@ -62360,7 +62373,7 @@
     "theacenyc": 30,
     "the_goodfilms": 50,
     "film.fission": 20,
-    "ellsoriaa": 80,
+    "ellsoriaa": 20,
     "relatedfilms": 40,
     "uneedmink": 50,
     "cinemoviie": 60,
