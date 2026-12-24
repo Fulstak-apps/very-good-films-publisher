@@ -20957,6 +20957,12 @@
       "source_url": "https://www.instagram.com/uneedmink/reel/DhUhhd5R1Xe/",
       "queued_at": "2026-12-24T16:08:19.702Z",
       "asset_sha256": "b1d89a0db1a402e4f277a5b90654daccb33d7283e417e47f5054106fe8470022"
+    },
+    "DhVYj3Og4Qd": {
+      "source_handle": "fuckinggoodmovies",
+      "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DhVYj3Og4Qd/",
+      "queued_at": "2026-12-24T16:34:08.003Z",
+      "asset_sha256": "3f7ad3a14df6558fe36c0db9486fd699acd15d2ca0dadf7d064ce0a408a2b70b"
     }
   },
   "checks": {
@@ -20994,13 +21000,13 @@
       "checked_at": "2026-12-24T16:06:39.634Z"
     },
     "cinemoviie": {
-      "checked_at": "2026-12-24T04:40:27.563Z"
+      "checked_at": "2026-12-24T16:11:49.870Z"
     },
     "filmreelsvault": {
-      "checked_at": "2026-12-24T04:45:38.008Z"
+      "checked_at": "2026-12-24T16:17:01.543Z"
     },
     "fuckinggoodmovies": {
-      "checked_at": "2026-12-24T04:51:00.026Z"
+      "checked_at": "2026-12-24T16:32:41.910Z"
     },
     "movie_vault_4u": {
       "checked_at": "2026-12-24T04:56:14.818Z"
@@ -21016,62 +21022,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-22T04:37:24.753Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/DhOSJpQAngs/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 1,
-      "inventory": 4559,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-22T04:37:31.615Z"
-    },
-    {
-      "started_at": "2026-12-22T04:42:29.328Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 248,
-      "attempts": 0,
-      "inventory": 4559,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-22T04:43:21.905Z"
-    },
-    {
-      "started_at": "2026-12-22T04:47:33.031Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 288,
-      "attempts": 0,
-      "inventory": 4559,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-22T04:48:34.876Z"
-    },
-    {
-      "started_at": "2026-12-22T04:52:37.109Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 288,
-      "attempts": 0,
-      "inventory": 4559,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-22T04:53:38.258Z"
-    },
-    {
-      "started_at": "2026-12-22T04:57:41.390Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 0,
-      "attempts": 0,
-      "inventory": 4559,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-22T04:58:38.217Z"
-    },
     {
       "started_at": "2026-12-22T05:02:45.936Z",
       "queued": [],
@@ -26678,9 +26628,78 @@
       "inventory": 4575,
       "status": "candidates_on_hold",
       "finished_at": "2026-12-24T16:02:22.913Z"
+    },
+    {
+      "started_at": "2026-12-24T16:06:17.971Z",
+      "queued": [
+        "DhUhhd5R1Xe"
+      ],
+      "errors": [],
+      "discovered": 70,
+      "attempts": 1,
+      "inventory": 4576,
+      "status": "queued",
+      "finished_at": "2026-12-24T16:08:22.883Z"
+    },
+    {
+      "started_at": "2026-12-24T16:11:24.536Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 0,
+      "attempts": 0,
+      "inventory": 4576,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-24T16:11:49.882Z"
+    },
+    {
+      "started_at": "2026-12-24T16:16:31.897Z",
+      "queued": [],
+      "errors": [],
+      "discovered": 128,
+      "attempts": 0,
+      "inventory": 4576,
+      "status": "candidates_on_hold",
+      "finished_at": "2026-12-24T16:17:01.555Z"
+    },
+    {
+      "started_at": "2026-12-24T16:21:37.743Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DhVWuSiyq0Z/",
+          "stage": "capture_or_queue",
+          "error": "Source caption has no explicit movie or television title"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 1,
+      "inventory": 4576,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-24T16:21:41.540Z"
+    },
+    {
+      "started_at": "2026-12-24T16:26:44.010Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DhVhfaWy0zi/",
+          "stage": "capture_or_queue",
+          "error": "Source caption has no explicit movie or television title"
+        },
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DhVgdDsSPaH/",
+          "stage": "capture_or_queue",
+          "error": "Source caption has no explicit movie or television title"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 2,
+      "inventory": 4576,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-24T16:26:48.494Z"
     }
   ],
-  "next_account_index": 8,
+  "next_account_index": 11,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -40069,26 +40088,26 @@
     "DhVWuSiyq0Z": {
       "collector_version": 14,
       "error": "Source caption has no explicit movie or television title",
-      "failed_at": "2026-12-24T15:47:28.367Z",
-      "failures": 1,
-      "terminal": false,
-      "retry_at": "2026-12-24T16:17:28.367Z"
+      "failed_at": "2026-12-24T16:21:41.525Z",
+      "failures": 2,
+      "terminal": true,
+      "retry_at": null
     },
     "DhVhfaWy0zi": {
       "collector_version": 14,
       "error": "Source caption has no explicit movie or television title",
-      "failed_at": "2026-12-24T15:52:12.022Z",
-      "failures": 1,
-      "terminal": false,
-      "retry_at": "2026-12-24T16:22:12.022Z"
+      "failed_at": "2026-12-24T16:26:46.827Z",
+      "failures": 2,
+      "terminal": true,
+      "retry_at": null
     },
     "DhVgdDsSPaH": {
       "collector_version": 14,
       "error": "Source caption has no explicit movie or television title",
-      "failed_at": "2026-12-24T15:52:34.056Z",
-      "failures": 1,
-      "terminal": false,
-      "retry_at": "2026-12-24T16:22:34.056Z"
+      "failed_at": "2026-12-24T16:26:48.461Z",
+      "failures": 2,
+      "terminal": true,
+      "retry_at": null
     }
   },
   "candidates": {
@@ -62971,6 +62990,11 @@
       "handle": "uneedmink",
       "url": "https://www.instagram.com/uneedmink/reel/DhUhhd5R1Xe/",
       "shortcode": "DhUhhd5R1Xe"
+    },
+    "DhVYj3Og4Qd": {
+      "handle": "fuckinggoodmovies",
+      "url": "https://www.instagram.com/fuckinggoodmovies/reel/DhVYj3Og4Qd/",
+      "shortcode": "DhVYj3Og4Qd"
     }
   },
   "discovery_depth": {
@@ -62982,9 +63006,9 @@
     "ellsoriaa": 60,
     "relatedfilms": 20,
     "uneedmink": 30,
-    "cinemoviie": 30,
-    "filmreelsvault": 30,
-    "fuckinggoodmovies": 50,
+    "cinemoviie": 40,
+    "filmreelsvault": 40,
+    "fuckinggoodmovies": 60,
     "movie_vault_4u": 60,
     "popcorncutzz": 60,
     "cinamagiraffe41": 60,
