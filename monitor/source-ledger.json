@@ -20945,6 +20945,12 @@
       "source_url": "https://www.instagram.com/film.fission/reel/DhUuVG0B1U3/",
       "queued_at": "2026-12-24T15:53:42.629Z",
       "asset_sha256": "98385b21bfdb7c82ccc9fca0f6977f50951776ddd7dbb87cb60790b1e9b973ca"
+    },
+    "DhUsOsuIqOT": {
+      "source_handle": "ellsoriaa",
+      "source_url": "https://www.instagram.com/ellsoriaa/reel/DhUsOsuIqOT/",
+      "queued_at": "2026-12-24T15:58:27.041Z",
+      "asset_sha256": "04218f8a96d94ea1e15ab1e3f078eb1b9ae1664005e1a3034da70cbdb8728213"
     }
   },
   "checks": {
@@ -20973,7 +20979,7 @@
       "checked_at": "2026-12-24T15:51:43.764Z"
     },
     "ellsoriaa": {
-      "checked_at": "2026-12-24T04:20:16.766Z"
+      "checked_at": "2026-12-24T15:56:49.014Z"
     },
     "relatedfilms": {
       "checked_at": "2026-12-24T04:25:45.601Z"
@@ -21004,16 +21010,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-22T04:22:11.723Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 69,
-      "attempts": 0,
-      "inventory": 4559,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-22T04:22:44.407Z"
-    },
     {
       "started_at": "2026-12-22T04:27:15.870Z",
       "queued": [],
@@ -26651,9 +26647,32 @@
       "inventory": 4571,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-24T15:47:28.470Z"
+    },
+    {
+      "started_at": "2026-12-24T15:50:50.047Z",
+      "queued": [
+        "DhUuVG0B1U3"
+      ],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DhVhfaWy0zi/",
+          "stage": "capture_or_queue",
+          "error": "Source caption has no explicit movie or television title"
+        },
+        {
+          "source_url": "https://www.instagram.com/film.fission/reel/DhVgdDsSPaH/",
+          "stage": "capture_or_queue",
+          "error": "Source caption has no explicit movie or television title"
+        }
+      ],
+      "discovered": 208,
+      "attempts": 3,
+      "inventory": 4574,
+      "status": "queued",
+      "finished_at": "2026-12-24T15:53:46.018Z"
     }
   ],
-  "next_account_index": 5,
+  "next_account_index": 6,
   "failed": {
     "DdHGUHpMrHH": {
       "collector_version": 7,
@@ -62934,6 +62953,11 @@
       "handle": "film.fission",
       "url": "https://www.instagram.com/film.fission/reel/DhUuVG0B1U3/",
       "shortcode": "DhUuVG0B1U3"
+    },
+    "DhUsOsuIqOT": {
+      "handle": "ellsoriaa",
+      "url": "https://www.instagram.com/ellsoriaa/reel/DhUsOsuIqOT/",
+      "shortcode": "DhUsOsuIqOT"
     }
   },
   "discovery_depth": {
@@ -62942,7 +62966,7 @@
     "theacenyc": 70,
     "the_goodfilms": 20,
     "film.fission": 60,
-    "ellsoriaa": 50,
+    "ellsoriaa": 60,
     "relatedfilms": 80,
     "uneedmink": 20,
     "cinemoviie": 30,
