@@ -126189,9 +126189,10 @@
         "source_title": "Gridiron Gang",
         "source_year": 2006,
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
-        "title_hint_verified": "Gridiron Gang (2006)"
+        "title_hint_verified": "Gridiron Gang (2006)",
+        "identity_error": "Catalog introduction describes a different release year"
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261021/bc6b3ebc33c22cd58e9328070f9d90960530fdb579e4ec7ced1d86307f275d95.mp4?download=1",
       "asset_sha256": "bc6b3ebc33c22cd58e9328070f9d90960530fdb579e4ec7ced1d86307f275d95",
@@ -126218,7 +126219,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T08:12:25.221Z",
       "key": "3405e56cafed1c5538134fc51461464d2573f9ed60c535f06af563bf2f111df3",
-      "metadata_retry_at": "2026-12-12T01:28:23.120Z"
+      "metadata_retry_at": "2026-12-28T20:02:44.804Z"
     },
     {
       "kind": "source_repost",
@@ -126554,7 +126555,7 @@
         "source_title": "1992 (2024) — Crime / Thriller",
         "source_year": 2024,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261021/e8295569ec59f9e8d81f8e2acd79b07ecaad67ba3020d2749a34f1d5e218cf6e.mp4?download=1",
@@ -126582,7 +126583,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T08:23:49.223Z",
       "key": "bbfdd8fdaf4920818ff7e1d3c8ac758ad4ffa217041c2708fb555687c4c22fc7",
-      "metadata_retry_at": "2026-12-12T01:28:23.296Z"
+      "metadata_retry_at": "2026-12-28T20:02:44.218Z"
     },
     {
       "kind": "source_repost",
@@ -127028,17 +127029,34 @@
         "source_title": "Power",
         "source_year": 2014,
         "structured_title_evidence": true,
-        "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "version": "source-caption-film-info-v9",
+        "identity_verified": true,
         "cast": [
-          "Omari Hardwick as James “Ghost” St. Patrick",
-          "a powerful New York nightclub owner who secretly runs one of the city's largest drug operations. To the outside world",
-          "Ghost appears to have everything—a successful business",
-          "money",
-          "a beautiful family",
-          "and influence. But behind that lifestyle is a dangerous criminal empire that could collapse at any moment"
+          "Ravi Teja",
+          "Regina Cassandra",
+          "Hansika Motwani"
         ],
-        "title_hint_verified": "Power (2014)"
+        "title_hint_verified": "Power (2014)",
+        "title": "Power",
+        "type": "movie",
+        "director": "K. S. Ravindra",
+        "synopsis": "Power is a 2014 Indian Telugu-language action comedy film directed by debutante Bobby Kolli (credited as K. S. Ravindra) and produced by Rockline Venkatesh under the banner Rockline Entertainments, both marking their debut in Telugu cinema. The film stars Ravi Teja, Hansika Motwani and Regina Cassandra. S. Thaman composed the music. The film revolves around two similar looking people, Baldev Sahay - a corrupt ACP in Kolkata and Tirupathi - a person aspiring to become a police officer in Hyderabad. The home minister of Bengal recruits Tirupathi to play Baldev to catch a gangster rescued by Baldev. Rest of the story is all about why Baldev became corrupt and how Tirupathi executed the unfinish",
+        "metadata_source": "https://en.wikipedia.org/wiki/Power_(2014_Telugu_film)",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Power",
+          "source_year": 2014,
+          "catalog_title": "Power",
+          "catalog_year": 2014,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261021/908c8e36d62aa60c499a06b1ad896b16f9bd00e40ee95c92db2e36ef368f7444.mp4?download=1",
       "asset_sha256": "908c8e36d62aa60c499a06b1ad896b16f9bd00e40ee95c92db2e36ef368f7444",
@@ -127061,11 +127079,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-21T10:23:45.067Z",
       "key": "256b98c050e1c995470e299a3a79255f82572e599427337478d33535b4f5144d",
-      "metadata_retry_at": "2026-12-12T01:28:23.710Z"
+      "metadata_retry_at": "2026-12-28T20:02:43.951Z"
     },
     {
       "kind": "source_repost",
@@ -127963,7 +127980,7 @@
         "source_title": "Generation Kill",
         "source_year": 2008,
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "title_hint_verified": "Generation Kill"
       },
@@ -127992,7 +128009,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T12:19:23.415Z",
       "key": "312b77ae032186916cf904c4448288703bca84ef0b6e4554a1b071a3a326cf49",
-      "metadata_retry_at": "2026-12-12T01:28:24.032Z"
+      "metadata_retry_at": "2026-12-28T20:02:43.390Z"
     },
     {
       "kind": "source_repost",
@@ -128285,7 +128302,7 @@
         "title_hint": "The Rookie",
         "source_title": "The Rookie",
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "title_hint_verified": "The Rookie",
         "identity_error": "Title needs an explicit year or media type to disambiguate it"
@@ -128315,7 +128332,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-21T12:43:14.023Z",
       "key": "0ade213d51aea918c9160f28aada3e0ae61ca4cc210312b9067f0ab96c876b51",
-      "metadata_retry_at": "2026-12-12T01:33:30.931Z"
+      "metadata_retry_at": "2026-12-28T20:02:42.960Z"
     },
     {
       "kind": "source_repost",
