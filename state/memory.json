@@ -102902,22 +102902,35 @@
         "media_type_hint": "movie",
         "source_title": "Star Wars",
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
-        "identity_verified": false,
+        "version": "source-caption-film-info-v9",
+        "identity_verified": true,
         "cast": [
-          "Mark Hamill",
           "Harrison Ford",
-          "Carrie Fisher. A legendary space opera spanning generations of heroes",
-          "villains",
-          "rebels",
-          "Jedi",
-          "and Sith",
-          "blending myth",
-          "adventure",
-          "family legacy",
-          "and galactic conflict into one of the most influential franchises in film history"
+          "Alec Guinness",
+          "Carrie Fisher"
         ],
-        "identity_error": "Title needs an explicit year or media type to disambiguate it"
+        "identity_error": "Title needs an explicit year or media type to disambiguate it",
+        "year": 1977,
+        "title": "Star Wars",
+        "type": "movie",
+        "director": "George Lucas",
+        "synopsis": "Star Wars (later retitled Star Wars: Episode IV – A New Hope) is a 1977 American epic space opera film written and directed by George Lucas. Produced by Lucasfilm Ltd. and distributed by Twentieth Century-Fox, it is the first film in the Star Wars franchise and the fourth chronological chapter of the \"Skywalker Saga\". Set in a fictional galaxy far far away ruled by the tyrannical Galactic Empire, the film follows a resistance movement called the Rebel Alliance that aims to destroy the Empire's ultimate weapon, the Death Star. The film stars Mark Hamill, Harrison Ford, Carrie Fisher, Peter Cushing, Alec Guinness, Anthony Daniels, Kenny Baker, Peter Mayhew, David Prowse, and James Earl Jones. ",
+        "metadata_source": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Star Wars",
+          "source_year": null,
+          "catalog_title": "Star Wars",
+          "catalog_year": 1977,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_type_match"
+          ]
+        }
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261018/89eba845f81ff4cb63b08d58b5e41f55896ef33547170910b70470556d3e13e2.mp4?download=1",
       "asset_sha256": "89eba845f81ff4cb63b08d58b5e41f55896ef33547170910b70470556d3e13e2",
@@ -102940,11 +102953,10 @@
       },
       "caption_style": "source_repost",
       "metadata_pending": true,
-      "status": "needs_review",
-      "review_reason": "Exact title, year, and media type must be verified before publishing",
+      "status": "ready",
       "discovered_at": "2026-10-18T04:32:30.935Z",
       "key": "86d4488b946106baf344bb18014e9b47f929ee3271cf197a128f1cb1d2562ee1",
-      "metadata_retry_at": "2026-12-12T00:10:54.701Z"
+      "metadata_retry_at": "2026-12-29T04:34:16.134Z"
     },
     {
       "kind": "source_repost",
@@ -106713,7 +106725,7 @@
         "source_title": "La La Land",
         "source_year": 2016,
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "cast": [
           "Ryan Gosling",
@@ -106723,7 +106735,8 @@
           "love",
           "and the sacrifices required to chase your dreams in Los Angeles"
         ],
-        "title_hint_verified": "La La Land"
+        "title_hint_verified": "La La Land",
+        "identity_error": "Catalog introduction describes a different release year"
       },
       "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261018/85f6678c45074265eb61fa37056dc73489aa85dd7096b1fb03f486f8be162d38.mp4?download=1",
       "asset_sha256": "85f6678c45074265eb61fa37056dc73489aa85dd7096b1fb03f486f8be162d38",
@@ -106750,7 +106763,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-18T20:10:23.450Z",
       "key": "efd169215c86f9cf05b570b000be9375c4f62a7de1fc8124eb44ce70a76a17e3",
-      "metadata_retry_at": "2026-12-12T00:10:55.225Z"
+      "metadata_retry_at": "2026-12-29T04:34:15.603Z"
     },
     {
       "kind": "source_repost",
@@ -107687,7 +107700,7 @@
         "media_type_hint": "movie",
         "source_title": "Summer",
         "structured_title_evidence": false,
-        "version": "source-caption-film-info-v8",
+        "version": "source-caption-film-info-v9",
         "identity_verified": false,
         "cast": [
           "Joseph Gordon-Levitt",
@@ -107725,7 +107738,7 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-10-19T00:05:08.523Z",
       "key": "5e0b20cc650fc3c0849d65f0ce3903f54e32fbbed1060a89e99e81cba4640b5c",
-      "metadata_retry_at": "2026-12-12T00:10:55.527Z"
+      "metadata_retry_at": "2026-12-29T04:34:15.068Z"
     },
     {
       "kind": "source_repost",
