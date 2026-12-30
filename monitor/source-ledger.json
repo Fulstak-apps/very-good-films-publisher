@@ -21155,6 +21155,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdLNz0Pt9U8/",
       "queued_at": "2026-12-30T17:09:23.922Z",
       "asset_sha256": "5478c72a7d02b777af56eb254db337d97f469851c137614743a9306ab3deb85a"
+    },
+    "DdLNwlVtVrt": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdLNwlVtVrt/",
+      "queued_at": "2026-12-30T17:18:01.651Z",
+      "asset_sha256": "6d3d7e8ffeac00ccca9e3e481a8e073941e465076c819520bb3394cd13800e8b"
     }
   },
   "checks": {
@@ -21214,22 +21220,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-28T14:54:13.850Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdoYWyWzhP3/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 1,
-      "inventory": 4593,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-28T14:54:32.878Z"
-    },
     {
       "started_at": "2026-12-28T14:59:21.788Z",
       "queued": [],
@@ -26649,6 +26639,18 @@
       "inventory": 4873,
       "status": "queued",
       "finished_at": "2026-12-30T17:01:29.615Z"
+    },
+    {
+      "started_at": "2026-12-30T17:02:17.558Z",
+      "queued": [
+        "DdLNz0Pt9U8"
+      ],
+      "errors": [],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 1,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-30T17:09:27.773Z"
     }
   ],
   "next_account_index": 0,
