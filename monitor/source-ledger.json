@@ -21143,6 +21143,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdLOkzKNQzd/",
       "queued_at": "2026-12-30T16:50:54.971Z",
       "asset_sha256": "6b5363e1b8f6698aeb3a55fc55b619d4a1a960d2342f13b0f11a0dac8b658755"
+    },
+    "DdLOBzitd4Q": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdLOBzitd4Q/",
+      "queued_at": "2026-12-30T17:01:25.422Z",
+      "asset_sha256": "b34c618a9fcad82e05bf4ff50a4d938bcee23ad37cebe06a13aefa77d5c2bb0f"
     }
   },
   "checks": {
@@ -21202,16 +21208,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-28T14:43:44.576Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 88,
-      "attempts": 0,
-      "inventory": 4593,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-28T14:44:04.344Z"
-    },
     {
       "started_at": "2026-12-28T14:49:04.482Z",
       "queued": [],
@@ -26625,6 +26621,20 @@
       "inventory": 4873,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-30T16:39:50.513Z"
+    },
+    {
+      "started_at": "2026-12-30T16:41:04.834Z",
+      "queued": [
+        "DdLPHJMNGHd",
+        "DdLPFEdtwXr",
+        "DdLOkzKNQzd"
+      ],
+      "errors": [],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 3,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-30T16:50:59.485Z"
     }
   ],
   "next_account_index": 0,
@@ -40201,6 +40211,14 @@
       "collector_version": 14,
       "error": "Movie is already represented in the publishing queue",
       "failed_at": "2026-12-30T16:39:50.504Z",
+      "failures": 1,
+      "terminal": true,
+      "retry_at": null
+    },
+    "DdLOhevNhX_": {
+      "collector_version": 14,
+      "error": "Movie is already represented in the publishing queue",
+      "failed_at": "2026-12-30T16:55:42.997Z",
       "failures": 1,
       "terminal": true,
       "retry_at": null
