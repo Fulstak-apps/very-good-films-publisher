@@ -21041,6 +21041,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdNq-zrNSVl/",
       "queued_at": "2026-12-30T15:14:47.952Z",
       "asset_sha256": "b6488e4825a3d8d6d31a676d119ef45baef682d60c4f10231a03ba7a18b6be80"
+    },
+    "DdLQD49t6Jc": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdLQD49t6Jc/",
+      "queued_at": "2026-12-30T15:19:33.373Z",
+      "asset_sha256": "a727cf1262ae7c0ec1ee52c09224b57cf0e416fec8cb158b2a4b8944411cdc3d"
     }
   },
   "checks": {
@@ -21100,42 +21106,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-28T04:29:05.573Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/uneedmink/reel/DZbqwhnT0Uq/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DdwxMJqsBrV/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/relatedfilms/reel/DeSPbeMzok2/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/theacenyc/reel/Dfpg5SORxLK/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdoYWyWzhP3/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 5,
-      "inventory": 4593,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-28T04:40:24.203Z"
-    },
     {
       "started_at": "2026-12-28T06:59:45.120Z",
       "queued": [],
@@ -26650,6 +26620,26 @@
       "inventory": 4873,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-30T15:03:04.290Z"
+    },
+    {
+      "started_at": "2026-12-30T15:07:19.090Z",
+      "queued": [
+        "DdNrVkENO4p",
+        "DdNrCZLtz1P",
+        "DdNq-zrNSVl"
+      ],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DdNrHHyN4Xh/",
+          "stage": "capture_or_queue",
+          "error": "Movie is already represented in the publishing queue"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 4,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-30T15:14:52.738Z"
     }
   ],
   "next_account_index": 0,
