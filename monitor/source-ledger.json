@@ -21095,6 +21095,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdLPeYVt6_2/",
       "queued_at": "2026-12-30T15:45:13.876Z",
       "asset_sha256": "cebfcc248848059c6371932fb40894b1979417e09542c8c86701e1de60430f73"
+    },
+    "DdLPcNGNYe5": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdLPcNGNYe5/",
+      "queued_at": "2026-12-30T15:53:10.977Z",
+      "asset_sha256": "d91189c18f4977e60759bfdd8590ddc4284476058961021bde4d6453dd36e23b"
     }
   },
   "checks": {
@@ -21154,42 +21160,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-28T11:33:20.154Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DCeu2jgy3BO/",
-          "stage": "capture_or_queue",
-          "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.instagram.com/thecinemanerd.ig/reel/DCeu2jgy3BO/\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DdwxMJqsBrV/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/relatedfilms/reel/DeSPbeMzok2/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/theacenyc/reel/Dfpg5SORxLK/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        },
-        {
-          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdoYWyWzhP3/",
-          "stage": "capture_or_queue",
-          "error": "browserType.launchPersistentContext: Timeout 180000ms exceeded.\nCall log:\n  - <launching> /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --disable-gpu --disable-extensions --disable-background-networking --disable-software-rasterizer --user-data-dir=/Users/dw/Library/Application Support/VeryGoodFilms/InstagramSourceProfile --remote-debugging-pipe about:blank\n  - <launched> pid=29839\n  - [pid=29839][err] Trying to load the allocator multiple times. This is *not* supported.\n"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 5,
-      "inventory": 4593,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-28T11:52:49.688Z"
-    },
     {
       "started_at": "2026-12-28T14:02:15.724Z",
       "queued": [],
@@ -26695,6 +26665,21 @@
       "inventory": 4873,
       "status": "queued",
       "finished_at": "2026-12-30T15:34:13.272Z"
+    },
+    {
+      "started_at": "2026-12-30T15:38:19.504Z",
+      "queued": [
+        "DdLPrzTtIoE",
+        "DdLPqH9tfI8",
+        "DdLPgT2NKyf",
+        "DdLPeYVt6_2"
+      ],
+      "errors": [],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 4,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-30T15:45:18.259Z"
     }
   ],
   "next_account_index": 0,
@@ -27428,10 +27413,10 @@
     "DdwxMJqsBrV": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-30T12:47:54.567Z",
-      "failures": 497,
+      "failed_at": "2026-12-30T15:49:01.361Z",
+      "failures": 498,
       "terminal": false,
-      "retry_at": "2026-12-30T15:47:54.567Z"
+      "retry_at": "2026-12-30T18:49:01.361Z"
     },
     "DdwymejMeG9": {
       "collector_version": 14,
