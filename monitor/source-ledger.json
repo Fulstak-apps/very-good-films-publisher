@@ -21023,6 +21023,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdNrg5DtLev/",
       "queued_at": "2026-12-30T14:54:52.723Z",
       "asset_sha256": "054b14e0caeb63491205b403e552cefea447fd9927a60afdc7eaef09d48fcffc"
+    },
+    "DdNrVkENO4p": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdNrVkENO4p/",
+      "queued_at": "2026-12-30T15:09:26.999Z",
+      "asset_sha256": "d5987b24e1f03531d74705c55327e0648078f07054112dee086ecf2b2a51ed30"
     }
   },
   "checks": {
@@ -21082,26 +21088,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-28T03:31:57.975Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 208,
-      "attempts": 0,
-      "inventory": 4593,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-28T03:32:42.430Z"
-    },
-    {
-      "started_at": "2026-12-28T03:37:08.382Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 88,
-      "attempts": 0,
-      "inventory": 4593,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-28T03:37:27.958Z"
-    },
     {
       "started_at": "2026-12-28T04:29:05.573Z",
       "queued": [],
@@ -26613,6 +26599,45 @@
       "inventory": 4597,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-30T14:42:48.445Z"
+    },
+    {
+      "started_at": "2026-12-30T14:46:23.346Z",
+      "queued": [
+        "DdSpAwBNJ6r",
+        "DdNrg5DtLev"
+      ],
+      "errors": [],
+      "discovered": 276,
+      "attempts": 2,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-30T14:54:56.639Z"
+    },
+    {
+      "started_at": "2026-12-30T14:56:59.943Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DdNrdOPNAaM/",
+          "stage": "capture_or_queue",
+          "error": "Movie is already represented in the publishing queue"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DdNrMzHtpxw/",
+          "stage": "capture_or_queue",
+          "error": "Movie is already represented in the publishing queue"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DdNrNz-t5_r/",
+          "stage": "capture_or_queue",
+          "error": "Movie is already represented in the publishing queue"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 3,
+      "inventory": 4873,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-30T15:03:04.290Z"
     }
   ],
   "next_account_index": 0,
@@ -40128,6 +40153,30 @@
       "failures": 1,
       "terminal": false,
       "retry_at": "2026-12-30T05:20:48.748Z"
+    },
+    "DdNrdOPNAaM": {
+      "collector_version": 14,
+      "error": "Movie is already represented in the publishing queue",
+      "failed_at": "2026-12-30T14:58:36.081Z",
+      "failures": 1,
+      "terminal": true,
+      "retry_at": null
+    },
+    "DdNrMzHtpxw": {
+      "collector_version": 14,
+      "error": "Movie is already represented in the publishing queue",
+      "failed_at": "2026-12-30T15:01:29.767Z",
+      "failures": 1,
+      "terminal": true,
+      "retry_at": null
+    },
+    "DdNrNz-t5_r": {
+      "collector_version": 14,
+      "error": "Movie is already represented in the publishing queue",
+      "failed_at": "2026-12-30T15:03:04.282Z",
+      "failures": 1,
+      "terminal": true,
+      "retry_at": null
     }
   },
   "candidates": {
