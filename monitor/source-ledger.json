@@ -21125,6 +21125,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdLPM8VNi3a/",
       "queued_at": "2026-12-30T16:27:38.246Z",
       "asset_sha256": "5ffcafc8555af5aeae808e65672afdba49c8099218297d76c197608697b6e5ec"
+    },
+    "DdLPHJMNGHd": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdLPHJMNGHd/",
+      "queued_at": "2026-12-30T16:43:35.529Z",
+      "asset_sha256": "807a95bd5ea5ad28a66a5d2b52a2f074a37616b16e86d91a9955872fbb0f6bb4"
     }
   },
   "checks": {
@@ -21184,53 +21190,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-28T14:33:25.907Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJik6cN8Is/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 1,
-      "inventory": 4593,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-28T14:33:44.540Z"
-    },
-    {
-      "started_at": "2026-12-28T14:38:33.741Z",
-      "queued": [],
-      "errors": [
-        {
-          "source_url": "https://www.instagram.com/thecinemanerd.ig/reel/DCeu2jgy3BO/",
-          "stage": "capture_or_queue",
-          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
-        },
-        {
-          "source_url": "https://www.instagram.com/the_goodfilms/reel/DdwxMJqsBrV/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/relatedfilms/reel/DeSPbeMzok2/",
-          "stage": "capture_or_queue",
-          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
-        },
-        {
-          "source_url": "https://www.instagram.com/theacenyc/reel/Dfpg5SORxLK/",
-          "stage": "capture_or_queue",
-          "error": "Exact source caption missing, generic or truncated; needs review"
-        }
-      ],
-      "discovery_skipped": "eligible_inventory_available",
-      "attempts": 4,
-      "inventory": 4593,
-      "status": "no_eligible_clip",
-      "finished_at": "2026-12-28T14:39:28.577Z"
-    },
     {
       "started_at": "2026-12-28T14:43:44.576Z",
       "queued": [],
@@ -26559,6 +26518,101 @@
       "inventory": 4873,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-30T16:15:45.490Z"
+    },
+    {
+      "started_at": "2026-12-30T16:20:14.673Z",
+      "queued": [
+        "DdLPQsYNuut",
+        "DdLPM8VNi3a"
+      ],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DXNS7YXDEy6/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/popcorncutzz/reel/DbeTAW6CfGT/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/De68xAPIpC0/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DdLPPPjtyTt/",
+          "stage": "capture_or_queue",
+          "error": "Movie is already represented in the publishing queue"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 6,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-30T16:27:42.577Z"
+    },
+    {
+      "started_at": "2026-12-30T16:30:35.169Z",
+      "queued": [],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdB8F3vBd5g/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdB8F3vBd5g-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/Dc_xA94z9gC/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DfTphLrNZNH/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DQHl8mSjPIW/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DQFBYYcAgcg/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DPzCA8UAtIN/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DPhI3OzAZsO/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DOq37Irgmsm/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/ellsoriaa/reel/DOOr5R8ggVS/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DdLPK59tO1L/",
+          "stage": "capture_or_queue",
+          "error": "Movie is already represented in the publishing queue"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 10,
+      "inventory": 4873,
+      "status": "no_eligible_clip",
+      "finished_at": "2026-12-30T16:39:50.513Z"
     }
   ],
   "next_account_index": 0,
@@ -32262,10 +32316,10 @@
     "DdB8F3vBd5g": {
       "collector_version": 14,
       "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdB8F3vBd5g-capture-diagnostic.json",
-      "failed_at": "2026-12-30T13:21:03.941Z",
-      "failures": 334,
+      "failed_at": "2026-12-30T16:32:34.143Z",
+      "failures": 335,
       "terminal": false,
-      "retry_at": "2026-12-30T16:21:03.941Z"
+      "retry_at": "2026-12-30T19:32:34.143Z"
     },
     "DdBxH3KhOfS": {
       "collector_version": 14,
@@ -32277,11 +32331,11 @@
     },
     "Dc_xA94z9gC": {
       "collector_version": 14,
-      "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect Dc_xA94z9gC-capture-diagnostic.json",
-      "failed_at": "2026-12-30T13:23:56.492Z",
-      "failures": 334,
+      "error": "No unambiguous matching audio stream; refusing silent or unrelated audio",
+      "failed_at": "2026-12-30T16:34:53.776Z",
+      "failures": 335,
       "terminal": false,
-      "retry_at": "2026-12-30T16:23:56.492Z"
+      "retry_at": "2026-12-30T19:34:53.776Z"
     },
     "Dc-evxuhvsp": {
       "collector_version": 14,
@@ -34989,11 +35043,11 @@
     },
     "DfTphLrNZNH": {
       "collector_version": 14,
-      "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.instagram.com/primefilmtv/reel/DfTphLrNZNH/\", waiting until \"domcontentloaded\"\n",
-      "failed_at": "2026-12-30T13:24:17.135Z",
-      "failures": 311,
+      "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
+      "failed_at": "2026-12-30T16:35:12.596Z",
+      "failures": 312,
       "terminal": false,
-      "retry_at": "2026-12-30T16:24:17.135Z"
+      "retry_at": "2026-12-30T19:35:12.596Z"
     },
     "DfTpcGgtRZ-": {
       "collector_version": 14,
@@ -35829,35 +35883,35 @@
     },
     "DQHl8mSjPIW": {
       "collector_version": 14,
-      "error": "page.goto: net::ERR_CONNECTION_REFUSED at https://www.instagram.com/ellsoriaa/reel/DQHl8mSjPIW/\nCall log:\n  - navigating to \"https://www.instagram.com/ellsoriaa/reel/DQHl8mSjPIW/\", waiting until \"domcontentloaded\"\n",
-      "failed_at": "2026-12-30T13:24:17.841Z",
-      "failures": 297,
+      "error": "Exact source caption missing, generic or truncated; needs review",
+      "failed_at": "2026-12-30T16:35:19.967Z",
+      "failures": 298,
       "terminal": false,
-      "retry_at": "2026-12-30T16:24:17.841Z"
+      "retry_at": "2026-12-30T19:35:19.967Z"
     },
     "DQFBYYcAgcg": {
       "collector_version": 14,
-      "error": "page.goto: net::ERR_CONNECTION_REFUSED at https://www.instagram.com/ellsoriaa/reel/DQFBYYcAgcg/\nCall log:\n  - navigating to \"https://www.instagram.com/ellsoriaa/reel/DQFBYYcAgcg/\", waiting until \"domcontentloaded\"\n",
-      "failed_at": "2026-12-30T13:24:19.264Z",
-      "failures": 297,
+      "error": "Exact source caption missing, generic or truncated; needs review",
+      "failed_at": "2026-12-30T16:35:27.284Z",
+      "failures": 298,
       "terminal": false,
-      "retry_at": "2026-12-30T16:24:19.264Z"
+      "retry_at": "2026-12-30T19:35:27.284Z"
     },
     "DPzCA8UAtIN": {
       "collector_version": 14,
-      "error": "page.goto: net::ERR_CONNECTION_REFUSED at https://www.instagram.com/ellsoriaa/reel/DPzCA8UAtIN/\nCall log:\n  - navigating to \"https://www.instagram.com/ellsoriaa/reel/DPzCA8UAtIN/\", waiting until \"domcontentloaded\"\n",
-      "failed_at": "2026-12-30T13:24:20.012Z",
-      "failures": 297,
+      "error": "Exact source caption missing, generic or truncated; needs review",
+      "failed_at": "2026-12-30T16:35:34.313Z",
+      "failures": 298,
       "terminal": false,
-      "retry_at": "2026-12-30T16:24:20.012Z"
+      "retry_at": "2026-12-30T19:35:34.313Z"
     },
     "DPhI3OzAZsO": {
       "collector_version": 14,
-      "error": "page.goto: net::ERR_CONNECTION_REFUSED at https://www.instagram.com/ellsoriaa/reel/DPhI3OzAZsO/\nCall log:\n  - navigating to \"https://www.instagram.com/ellsoriaa/reel/DPhI3OzAZsO/\", waiting until \"domcontentloaded\"\n",
-      "failed_at": "2026-12-30T13:24:22.524Z",
-      "failures": 297,
+      "error": "Exact source caption missing, generic or truncated; needs review",
+      "failed_at": "2026-12-30T16:35:41.448Z",
+      "failures": 298,
       "terminal": false,
-      "retry_at": "2026-12-30T16:24:22.524Z"
+      "retry_at": "2026-12-30T19:35:41.448Z"
     },
     "DPMXTYdgkTN": {
       "collector_version": 14,
@@ -35877,11 +35931,11 @@
     },
     "DOq37Irgmsm": {
       "collector_version": 14,
-      "error": "page.goto: net::ERR_CONNECTION_REFUSED at https://www.instagram.com/ellsoriaa/reel/DOq37Irgmsm/\nCall log:\n  - navigating to \"https://www.instagram.com/ellsoriaa/reel/DOq37Irgmsm/\", waiting until \"domcontentloaded\"\n",
-      "failed_at": "2026-12-30T13:24:23.950Z",
-      "failures": 297,
+      "error": "Exact source caption missing, generic or truncated; needs review",
+      "failed_at": "2026-12-30T16:35:48.480Z",
+      "failures": 298,
       "terminal": false,
-      "retry_at": "2026-12-30T16:24:23.950Z"
+      "retry_at": "2026-12-30T19:35:48.480Z"
     },
     "DOl8uDdAo2i": {
       "collector_version": 14,
@@ -35901,11 +35955,11 @@
     },
     "DOOr5R8ggVS": {
       "collector_version": 14,
-      "error": "page.goto: net::ERR_CONNECTION_REFUSED at https://www.instagram.com/ellsoriaa/reel/DOOr5R8ggVS/\nCall log:\n  - navigating to \"https://www.instagram.com/ellsoriaa/reel/DOOr5R8ggVS/\", waiting until \"domcontentloaded\"\n",
-      "failed_at": "2026-12-30T13:24:25.429Z",
-      "failures": 295,
+      "error": "Exact source caption missing, generic or truncated; needs review",
+      "failed_at": "2026-12-30T16:35:55.472Z",
+      "failures": 296,
       "terminal": false,
-      "retry_at": "2026-12-30T16:24:25.429Z"
+      "retry_at": "2026-12-30T19:35:55.472Z"
     },
     "DOL90tsghly": {
       "collector_version": 14,
@@ -40127,6 +40181,14 @@
       "collector_version": 14,
       "error": "Movie is already represented in the publishing queue",
       "failed_at": "2026-12-30T16:24:54.174Z",
+      "failures": 1,
+      "terminal": true,
+      "retry_at": null
+    },
+    "DdLPK59tO1L": {
+      "collector_version": 14,
+      "error": "Movie is already represented in the publishing queue",
+      "failed_at": "2026-12-30T16:39:50.504Z",
       "failures": 1,
       "terminal": true,
       "retry_at": null
