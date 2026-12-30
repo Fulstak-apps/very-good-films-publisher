@@ -21149,6 +21149,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdLOBzitd4Q/",
       "queued_at": "2026-12-30T17:01:25.422Z",
       "asset_sha256": "b34c618a9fcad82e05bf4ff50a4d938bcee23ad37cebe06a13aefa77d5c2bb0f"
+    },
+    "DdLNz0Pt9U8": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdLNz0Pt9U8/",
+      "queued_at": "2026-12-30T17:09:23.922Z",
+      "asset_sha256": "5478c72a7d02b777af56eb254db337d97f469851c137614743a9306ab3deb85a"
     }
   },
   "checks": {
@@ -21208,16 +21214,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-28T14:49:04.482Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 200,
-      "attempts": 0,
-      "inventory": 4593,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-28T14:49:48.875Z"
-    },
     {
       "started_at": "2026-12-28T14:54:13.850Z",
       "queued": [],
@@ -26635,6 +26631,24 @@
       "inventory": 4873,
       "status": "queued",
       "finished_at": "2026-12-30T16:50:59.485Z"
+    },
+    {
+      "started_at": "2026-12-30T16:51:52.616Z",
+      "queued": [
+        "DdLOBzitd4Q"
+      ],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DdLOhevNhX_/",
+          "stage": "capture_or_queue",
+          "error": "Movie is already represented in the publishing queue"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 2,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-30T17:01:29.615Z"
     }
   ],
   "next_account_index": 0,
