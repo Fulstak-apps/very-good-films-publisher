@@ -21263,6 +21263,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdInlGctOVL/",
       "queued_at": "2026-12-31T05:40:45.060Z",
       "asset_sha256": "23589a2b4eef19d56d0f75403b8ab10cb600046d92ab2d48953c7cc534720ba6"
+    },
+    "DdIneOKt91y": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdIneOKt91y/",
+      "queued_at": "2026-12-31T05:46:59.769Z",
+      "asset_sha256": "1d25324b95777efb08ee644c62b4fafd8e45ddfc9e5bb8e7084e0fbfeb1621e5"
     }
   },
   "checks": {
@@ -21322,16 +21328,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-29T01:23:55.163Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 168,
-      "attempts": 0,
-      "inventory": 4596,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-29T01:24:31.650Z"
-    },
     {
       "started_at": "2026-12-29T01:29:08.474Z",
       "queued": [],
@@ -27487,6 +27483,35 @@
       "inventory": 4873,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-31T05:28:35.084Z"
+    },
+    {
+      "started_at": "2026-12-31T05:33:48.156Z",
+      "queued": [
+        "DdInpuMtGa4",
+        "DdInlGctOVL"
+      ],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJlId3txg1/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJlDpxNZvI/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DgJik6cN8Is/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 5,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-31T05:40:48.951Z"
     }
   ],
   "next_account_index": 0,
