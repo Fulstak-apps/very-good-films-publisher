@@ -21227,6 +21227,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdInu9eNpFQ/",
       "queued_at": "2026-12-31T04:44:41.851Z",
       "asset_sha256": "f1cd12df44484292c3509bbed761ffda848cfeca6d366319031d015026bc6b0f"
+    },
+    "DdInuQntouH": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdInuQntouH/",
+      "queued_at": "2026-12-31T04:54:47.857Z",
+      "asset_sha256": "9aee1364123b5fce9210d24c94eb374c7a80c980f8f19b2373bfe881ef68b41a"
     }
   },
   "checks": {
@@ -21286,16 +21292,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-29T00:57:33.766Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 71,
-      "attempts": 0,
-      "inventory": 4596,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-29T00:58:34.494Z"
-    },
     {
       "started_at": "2026-12-29T01:03:19.765Z",
       "queued": [],
@@ -27305,6 +27301,34 @@
       "inventory": 4873,
       "status": "no_eligible_clip",
       "finished_at": "2026-12-31T04:34:07.781Z"
+    },
+    {
+      "started_at": "2026-12-31T04:38:26.178Z",
+      "queued": [
+        "DdInu9eNpFQ"
+      ],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/fuckinggoodmovies/reel/De68xAPIpC0/",
+          "stage": "capture_or_queue",
+          "error": "Exact source caption missing, generic or truncated; needs review"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/DdB8F3vBd5g/",
+          "stage": "capture_or_queue",
+          "error": "Captured media cannot be uniquely matched to the visible source video (0 matches); refusing unrelated media; inspect DdB8F3vBd5g-capture-diagnostic.json"
+        },
+        {
+          "source_url": "https://www.instagram.com/movie_vault_4u/reel/Dc_xA94z9gC/",
+          "stage": "capture_or_queue",
+          "error": "No unambiguous matching audio stream; refusing silent or unrelated audio"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 4,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-31T04:44:47.055Z"
     }
   ],
   "next_account_index": 0,
