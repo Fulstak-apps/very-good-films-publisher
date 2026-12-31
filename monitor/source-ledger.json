@@ -21239,6 +21239,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdIntQ3Nc8W/",
       "queued_at": "2026-12-31T04:58:50.326Z",
       "asset_sha256": "0e9df4a9275e36d1768c4b2bf0589b03b8540e36a55ff0852fc5fb418d166b05"
+    },
+    "DdInsmmNmEh": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdInsmmNmEh/",
+      "queued_at": "2026-12-31T05:04:10.219Z",
+      "asset_sha256": "06287385e1998d52139654575c7e4e4b152c11db6ff468956dc21748fc2c37d1"
     }
   },
   "checks": {
@@ -21298,16 +21304,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-29T01:03:19.765Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 0,
-      "attempts": 0,
-      "inventory": 4596,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-29T01:04:23.051Z"
-    },
     {
       "started_at": "2026-12-29T01:08:29.523Z",
       "queued": [],
@@ -27335,6 +27331,19 @@
       "inventory": 4873,
       "status": "queued",
       "finished_at": "2026-12-31T04:44:47.055Z"
+    },
+    {
+      "started_at": "2026-12-31T04:50:04.006Z",
+      "queued": [
+        "DdInuQntouH",
+        "DdIntQ3Nc8W"
+      ],
+      "errors": [],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 2,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-31T04:58:55.425Z"
     }
   ],
   "next_account_index": 0,
