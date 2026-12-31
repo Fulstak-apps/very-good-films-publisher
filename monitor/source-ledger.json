@@ -21311,6 +21311,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdIm7-TtYYo/",
       "queued_at": "2026-12-31T06:15:50.341Z",
       "asset_sha256": "7416f6bcb495c5e70ce7f63bbe75a6b71aa41ad5e622587946ae11f6e159aa4f"
+    },
+    "DdImtVPNm2l": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdImtVPNm2l/",
+      "queued_at": "2026-12-31T06:24:15.763Z",
+      "asset_sha256": "08059ba09e8c327437b28d30708cc1cc124a1e124702453b61a6a39481d03527"
     }
   },
   "checks": {
@@ -21370,16 +21376,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-29T01:39:34.065Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 8,
-      "attempts": 0,
-      "inventory": 4596,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-29T01:40:37.972Z"
-    },
     {
       "started_at": "2026-12-29T01:44:53.456Z",
       "queued": [],
@@ -27561,6 +27557,31 @@
       "inventory": 4873,
       "status": "queued",
       "finished_at": "2026-12-31T06:05:57.395Z"
+    },
+    {
+      "started_at": "2026-12-31T06:10:59.692Z",
+      "queued": [
+        "DdLL7x6tOuy",
+        "DdInUhHtOef",
+        "DdIm7-TtYYo"
+      ],
+      "errors": [
+        {
+          "source_url": "https://www.instagram.com/the_goodfilms/reel/DdwxMJqsBrV/",
+          "stage": "capture_or_queue",
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n"
+        },
+        {
+          "source_url": "https://www.instagram.com/primefilmtv/reel/DdIm1LUt0T4/",
+          "stage": "capture_or_queue",
+          "error": "Movie is already represented in the publishing queue"
+        }
+      ],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 5,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-31T06:17:31.850Z"
     }
   ],
   "next_account_index": 0,
@@ -41233,6 +41254,14 @@
       "collector_version": 14,
       "error": "Movie is already represented in the publishing queue",
       "failed_at": "2026-12-31T03:11:42.003Z",
+      "failures": 1,
+      "terminal": true,
+      "retry_at": null
+    },
+    "DdIm1LUt0T4": {
+      "collector_version": 14,
+      "error": "Movie is already represented in the publishing queue",
+      "failed_at": "2026-12-31T06:17:31.841Z",
       "failures": 1,
       "terminal": true,
       "retry_at": null
