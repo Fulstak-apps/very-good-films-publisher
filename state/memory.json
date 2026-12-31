@@ -256508,6 +256508,80 @@
       "review_reason": "Exact title, year, and media type must be verified before publishing",
       "discovered_at": "2026-12-31T06:48:07.813Z",
       "key": "f8710696553b80ae94c457e77ba33f5f221efbd8b70f8c389f499c2b55794fea"
+    },
+    {
+      "kind": "source_repost",
+      "film": {
+        "id": "instagram:DdIljU6tAwk",
+        "title": "@primefilmtv clip"
+      },
+      "scene": {
+        "id": "DdIljU6tAwk",
+        "start": 0,
+        "end": 65.8
+      },
+      "source_post_url": "https://www.instagram.com/primefilmtv/reel/DdIljU6tAwk/",
+      "source_caption": "🪖 Major Payne (1995)\n\nGenre: Comedy • Family • Military\nRuntime: 1h 37m\nRating: PG-13\n\n📖 Premise:\nMajor Payne follows Major Benson Winifred Payne, a tough Marine who struggles to adjust to civilian life after leaving active duty. He soon takes a job leading the junior ROTC program at a private school.\n\nPayne brings his intense military attitude to a group of young cadets who are far from disciplined. While his extreme training methods create plenty of hilarious situations, he gradually learns how to become a better mentor and connect with the kids.\n\n⭐ Starring: Damon Wayans, Karyn Parsons, Michael Ironside, Steven Martini, Orlando Brown\n\n🎬 Directed by: Nick Castle\n\n📅 Release: March 24, 1995\n\n📺 Where to Watch: Streaming availability varies by region and service; digital rental or purchase options may also be available.",
+      "source_details": {
+        "title_hint": "Major Payne",
+        "year": 1995,
+        "availability": "Where to Watch: Streaming availability varies by region and service; digital rental or purchase options may also be available",
+        "source_title": "Major Payne",
+        "source_year": 1995,
+        "structured_title_evidence": true,
+        "version": "source-caption-film-info-v9",
+        "identity_verified": true,
+        "cast": [
+          "Damon Wayans",
+          "Karyn Parsons",
+          "William Hickey"
+        ],
+        "title_hint_verified": "Major Payne",
+        "title": "Major Payne",
+        "type": "movie",
+        "director": "Nick Castle",
+        "synopsis": "Major Payne is a 1995 American military comedy film directed by Nick Castle and starring Damon Wayans, who wrote with Dean Lorey and Gary Rosen. The film co-stars Karyn Parsons, Steven Martini, and Michael Ironside. It is a loose remake of the 1955 film The Private War of Major Benson, starring Charlton Heston. Major Payne was released in the United States on March 24 and grossed $30 million. Wayans plays a hardened military officer who, after being discharged, attempts to lead a dysfunctional group of youth cadets to victory in a competition.",
+        "metadata_source": "https://en.wikipedia.org/wiki/Major_Payne",
+        "identity": {
+          "version": "source-catalog-identity-v2",
+          "method": "wikipedia_exact_title",
+          "source_title": "Major Payne",
+          "source_year": 1995,
+          "catalog_title": "Major Payne",
+          "catalog_year": 1995,
+          "catalog_type": "movie",
+          "exact_matches": 1,
+          "evidence": [
+            "caption_literal_title",
+            "catalog_exact_title",
+            "source_year_match"
+          ]
+        }
+      },
+      "video_url": "https://github.com/Fulstak-apps/very-good-films-publisher/releases/download/media-20261231/4fea619c3f94cecfaf5ec3b9c7a1d48bd61b00227e2ac864cbcda485c6811365.mp4?download=1",
+      "asset_sha256": "4fea619c3f94cecfaf5ec3b9c7a1d48bd61b00227e2ac864cbcda485c6811365",
+      "qa": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 65.8,
+        "audio": "aac",
+        "video": "h264",
+        "frame_preserved": true,
+        "layout": "full-frame-letterbox-v1",
+        "leading_black_trim_seconds": 0,
+        "first_frame_content": true,
+        "source_verified": true,
+        "media_verified": true,
+        "branding": "very-good-films-only-v1",
+        "reviewed_at": "2026-12-31T06:50:03.117Z",
+        "source_duration": 65.8,
+        "media_match_method": "unique-complete-stream-duration-dimensions-v1"
+      },
+      "caption_style": "source_repost",
+      "metadata_pending": false,
+      "status": "ready",
+      "discovered_at": "2026-12-31T06:53:14.197Z",
+      "key": "674659ec9aeb75ce169075c81a7b14dde3d78cee5e79c77db70407cb41eae274"
     }
   ],
   "discovery": [],
