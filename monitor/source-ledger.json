@@ -21293,6 +21293,12 @@
       "source_url": "https://www.instagram.com/primefilmtv/reel/DdLMArtNSXj/",
       "queued_at": "2026-12-31T06:05:53.529Z",
       "asset_sha256": "e29be6228988711a8422cc5dc2e8a7313e8af1efcbb9f5e237e530bd7cdf58b1"
+    },
+    "DdLL7x6tOuy": {
+      "source_handle": "primefilmtv",
+      "source_url": "https://www.instagram.com/primefilmtv/reel/DdLL7x6tOuy/",
+      "queued_at": "2026-12-31T06:11:25.241Z",
+      "asset_sha256": "68c3b528cfb18dd526b6a8c293e6b73b3a74f8277b62e680b260820ea09ac094"
     }
   },
   "checks": {
@@ -21352,16 +21358,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-29T01:34:18.488Z",
-      "queued": [],
-      "errors": [],
-      "discovered": 168,
-      "attempts": 0,
-      "inventory": 4596,
-      "status": "candidates_on_hold",
-      "finished_at": "2026-12-29T01:34:59.364Z"
-    },
     {
       "started_at": "2026-12-29T01:39:34.065Z",
       "queued": [],
@@ -27540,6 +27536,19 @@
       "inventory": 4873,
       "status": "queued",
       "finished_at": "2026-12-31T05:52:13.521Z"
+    },
+    {
+      "started_at": "2026-12-31T05:54:51.650Z",
+      "queued": [
+        "DdLMFnDNlUI",
+        "DdLMArtNSXj"
+      ],
+      "errors": [],
+      "discovery_skipped": "eligible_inventory_available",
+      "attempts": 2,
+      "inventory": 4873,
+      "status": "queued",
+      "finished_at": "2026-12-31T06:05:57.395Z"
     }
   ],
   "next_account_index": 0,
@@ -28273,10 +28282,10 @@
     "DdwxMJqsBrV": {
       "collector_version": 14,
       "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('video:visible').first() to be visible\n",
-      "failed_at": "2026-12-31T02:59:26.948Z",
-      "failures": 501,
+      "failed_at": "2026-12-31T06:11:18.674Z",
+      "failures": 502,
       "terminal": false,
-      "retry_at": "2026-12-31T05:59:26.948Z"
+      "retry_at": "2026-12-31T09:11:18.674Z"
     },
     "DdwymejMeG9": {
       "collector_version": 14,
